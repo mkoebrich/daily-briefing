@@ -127,11 +127,12 @@ export function buildTopics(fetched, existing, cfg, today) {
       date: today,
       area: g.area,
       kind: 'topic',
+      ...(members[0].sub ? { sub: members[0].sub } : {}),
       title: members[0].title,
       perspectives: members.map((m) => ({
         p: m.perspective, source: m.source, url: m.link, text: clip(m.summary || m.title), published: m.published
       }))
-    };
+    }; /* sub optional */
   });
 }
 
@@ -163,7 +164,8 @@ async function main() {
   const cfg = await readJson('data/sources.json', null);
   if (!cfg) throw new Error('data/sources.json fehlt');
   const manual = (await readJson('data/manual.json', { topics: [] })).topics || [];
-  const previous = (await readJson('data/content.json', { topics: [] })).topics || [];
+  const previous = ((await readJson('data/content.json', { topics: [] })).topics || [])
+    .map((t) => (t.area === 'kulturwiss' ? { ...t, area: 'kultur' } : t)); /* alte Bereichs-ID */
   const today = berlinDate();
 
   const fetched = [];
@@ -175,7 +177,7 @@ async function main() {
         const items = (await fetchFeed(f))
           .filter((i) => !include || include.test(i.title + ' ' + i.summary))
           .slice(0, f.limit || 4)
-          .map((i) => ({ ...i, area: f.area, perspective: f.perspective, source: f.name }));
+          .map((i) => ({ ...i, area: f.area, sub: f.sub, perspective: f.perspective, source: f.name }));
         console.log(`- ${f.id}: ${items.length} Einträge`);
         fetched.push(...items);
       } catch (e) {

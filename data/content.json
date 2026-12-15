@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:51:46.851Z",
+ "generated": "2026-12-15T19:49:00.441Z",
  "today": "2026-12-15",
  "topics": [
   {
@@ -129,7 +129,7 @@
   {
    "id": "seed-kw-lethen",
    "date": "2026-12-15",
-   "area": "kulturwiss",
+   "area": "kultur",
    "kind": "topic",
    "title": "Helmut Lethen: Der Schatten des Fotografen",
    "seed": true,
@@ -145,7 +145,7 @@
   {
    "id": "seed-kw-signa",
    "date": "2026-12-15",
-   "area": "kulturwiss",
+   "area": "kultur",
    "kind": "topic",
    "title": "Ausstellung in Hamburg: Signa",
    "seed": true,
@@ -161,7 +161,7 @@
   {
    "id": "seed-kw-erinnerung",
    "date": "2026-12-15",
-   "area": "kulturwiss",
+   "area": "kultur",
    "kind": "topic",
    "title": "Erinnerung und Familiengeschichte",
    "seed": true,
@@ -188,7 +188,8 @@
      "url": "https://www.visitberlin.de/",
      "text": "Die Galerie f³ zeigt vom 05.12.2026 bis 28.02.2027 Fotografie."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-fotografiska",
@@ -204,7 +205,8 @@
      "url": "https://www.visitberlin.de/",
      "text": "Fotografiska Berlin ist bis 13.01.2027 geöffnet, mit Ausstellungen zu Fotografie, Kunst und Kultur."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-materialitaeten",
@@ -220,7 +222,8 @@
      "url": "https://www.smb.museum/",
      "text": "Im Museum für Fotografie in Berlin läuft vom 04.12.2026 bis 18.04.2027 die Ausstellung Materialitäten der Fotografie."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-platzhalter4",
@@ -236,7 +239,8 @@
      "url": "https://www.co-berlin.org/",
      "text": "Platzhalter. Aktuelle Ausstellung von Hand in data/manual.json eintragen."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-platzhalter5",
@@ -252,7 +256,8 @@
      "url": "https://berlinischegalerie.de/",
      "text": "Platzhalter. Aktuelle Ausstellung von Hand in data/manual.json eintragen."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-musik-punk",
@@ -405,436 +410,6 @@
     }
    ],
    "bg": "essay"
-  },
-  {
-   "id": "f-a0c45b2ffb",
-   "date": "2026-12-15",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
-     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
-     "published": "2026-12-15T16:55:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-1d1e64b4bc",
-   "date": "2026-12-15",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Streit um Corona-Masken: Bundesgerichtshof hebt Urteile gegen den Bund auf",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1701596.html",
-     "text": "Die Bundesregierung kaufte zu Beginn der Corona-Pandemie 2020 im großen Stil Masken, löste einige Verträge jedoch wegen Verspätung oder Mängeln kurzfristig wieder auf. Zahlreiche Firmen klagten. In vier Fällen hat heute der Bundesgerichtshof entschieden.",
-     "published": "2026-12-15T14:40:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-24469e894a",
-   "date": "2026-12-15",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Regierungserklärung in Sachsen-Anhalt: Politikwissenschaftler analysiert Siegmunds Kurs",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1701478.html",
-     "text": "Regierungserklärung in Sachsen-Anhalt: Politikwissenschaftler analysiert Siegmunds Kurs",
-     "published": "2026-12-15T11:59:07.000Z"
-    },
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Haushaltssperre-in-Sachsen-Anhalt/!6238919/",
-     "text": "Auch Frauenhäuser und Beratungsstellen sind von der Haushaltssperre der neuen AfD-Landesregierung betroffen. Schon für Januar droht die Schließung. mehr...",
-     "published": "2026-12-15T18:31:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6819059b70",
-   "date": "2026-12-15",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Abschluss des ersten G20-Gipfeltages: Viel Kritik am russischen Angriffskrieg",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1701530.html",
-     "text": "Abschluss des ersten G20-Gipfeltages: Viel Kritik am russischen Angriffskrieg",
-     "published": "2026-12-15T13:17:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0493bd3e4b",
-   "date": "2026-12-15",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
-     "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
-     "published": "2026-12-15T16:55:38.000Z"
-    },
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-     "text": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry.",
-     "published": "2026-12-15T18:10:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-3789275a7b",
-   "date": "2026-12-15",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Dobrindts Anti-Vergesellschaftungs-Plan: Der Union ist nicht mehr zu helfen",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Dobrindts-Anti-Vergesellschaftungs-Plan/!6238841/",
-     "text": "Der Bundesinnenminister will Vergesellschaftungen großer Immobilienkonzerne gesetzlich unmöglich machen. Damit macht die Union wieder nur Klientelpolitik. mehr...",
-     "published": "2026-12-15T17:12:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-9874f458e9",
-   "date": "2026-12-15",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Ukrainische Minderjährige in Berlin: Jung und unsichtbar",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Ukrainische-Minderjaehrige-in-Berlin/!6236986/",
-     "text": "Minderjährige Ukrai­ne­r:in­nen leben in der EU oft unbemerkt auf sich gestellt. Sie sind Ausbeutung, Sucht und psychischen Problemen ausgeliefert. mehr...",
-     "published": "2026-12-15T13:38:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6ea4fd7bd6",
-   "date": "2026-12-15",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Berlin-Bashing von Ulrich Tukur: Berlin braucht keinen König",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Sinnfreies-Berlin-Bashing/!6238695/",
-     "text": "Der Schauspieler und Monarchie-Versteher Ulrich Tukur findet Berlin nicht exzellent genug. Es zieht ihn in den Süden. Gut so! mehr...",
-     "published": "2026-12-15T13:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c814ed2df0",
-   "date": "2026-12-15",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Gesetz gegen Enteignungen: Dobrindt macht Tempo gegen Rot-Grün-Rot",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Gesetz-gegen-Enteignungen/!6238616/",
-     "text": "Noch während in Berlin über eine Koalition verhandelt wird, bekämpft die Bundesregierung die dortigen Vergesellschaftungspläne mit großem Elan. mehr...",
-     "published": "2026-12-15T08:18:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-3dba724c66",
-   "date": "2026-12-15",
-   "area": "kulturwiss",
-   "kind": "topic",
-   "title": "Roy-Lichtenstein-Ausstellung Basel: Wie die Ben-Day-Dots salonfähig wurden",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Roy-Lichtenstein-Ausstellung-Basel/!6238589/",
-     "text": "Eine Ausstellung in Basel zeigt das grafische Werk des großen Pop-Art-Künstlers Roy Lichtenstein – und bietet US-amerikanische Kunstdruckgeschichte. mehr...",
-     "published": "2026-12-15T17:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e151d602fd",
-   "date": "2026-12-15",
-   "area": "kulturwiss",
-   "kind": "topic",
-   "title": "Fotoausstellung über Hunde in Berlin: Wo der Rottweiler aus dem Fenster schaut",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Fotoausstellung-ueber-Hunde-in-Berlin/!6238349/",
-     "text": "Das Kottbusser Tor in Berlin wird oft als Problemort wahrgenommen. Der Fotograf Sandy Kaltenborn zeigt ihn nun aus der Perspektive von 28 dort lebenden Hunden. mehr...",
-     "published": "2026-12-14T18:33:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-bb95d7c782",
-   "date": "2026-12-15",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Komödie am Kurfürstendamm wird im Mai wiedereröffnet",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/komoedie-kurfuerstendamm-berlin-wiedereroeffnung-mai-2027.html",
-     "text": "Komödie am Kurfürstendamm wird im Mai wiedereröffnet",
-     "published": "2026-12-15T18:42:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f1f8a891eb",
-   "date": "2026-12-15",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Teilräumung der Rigaer Straße 94 in Bildern",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/teilraeumung-rigaer-strasse-94-besetztes-haus-polizei-berlin.html",
-     "text": "In der Rigaer Straße in Berlin-Friedrichshain stehen sich Polizisten und Bewohner des Hauses 94 gegenüber: Mehrere Wohnungen in dem teilbesetzten Haus sollen mithilfe der Polizei geräumt werden. Der Einsatz in Bildern.",
-     "published": "2026-12-15T18:26:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f533055046",
-   "date": "2026-12-15",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Rigaer Straße 94: Vier Wohnungen geräumt - Polizei durchsucht Gebäude",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/termin-raeumung-wohnungen-rigaer-strasse-94-polizei-berlin.html",
-     "text": "In dem teilbesetzten Haus in der Rigaer Straße 94 sollten am Dienstag mehrere Wohnungen geräumt werden - bei einem Teil ist das auch geschehen. Begleitet wurde die Gerichtsvollzieherin von einem Großaufgebot der Polizei. Diese durchsucht nach Angriffen das gesamte Gebäude.",
-     "published": "2026-12-15T17:54:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-cbb4dbaa7e",
-   "date": "2026-12-15",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Probability has become a menace - but I refuse to be predicted | Julia Carrie Wong",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/15/prediction-markets-probability-ai-future",
-     "text": "From prediction markets and LLMs to Spotify and p(doom), probabilistic thinking is everywhere – and I resent it I’m not sure when it happened, but at some point this year, I started to feel like there was simply too much probability going on everywhere.",
-     "published": "2026-12-15T13:00:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-9fc80ffa60",
-   "date": "2026-12-15",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Ella Baron on Trump and Xi’s meeting at the G20 summit – cartoon",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/15/ella-baron-donald-trump-xi-jinping-meeting-g20-cartoon",
-     "text": "Continue reading...",
-     "published": "2026-12-15T18:17:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-931057697b",
-   "date": "2026-12-15",
-   "area": "ai",
-   "kind": "topic",
-   "title": "The judgement bubble",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/the-judgement-bubble",
-     "text": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-     "published": "2026-12-15T18:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5638c4c905",
-   "date": "2026-12-15",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Dynamic Weird Machine Programming",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/dynamic-weird-machine-programming",
-     "text": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-     "published": "2026-12-15T18:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-43f80645bd",
-   "date": "2026-12-15",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Northern uproar! Ian Macdonald’s dazzling images of daily life – in pictures",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/artanddesign/gallery/2026/dec/15/northern-uproar-ian-macdonald-images-of-daily-life-in-pictures",
-     "text": "Martin Parr called him ‘the quiet man of British documentary photography’, but his images of social change in the north-east of England came across loud and clear Continue reading...",
-     "published": "2026-12-15T07:00:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-96631debd5",
-   "date": "2026-12-15",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Riding waves and roasting chestnuts – readers’ best photographs",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/community/gallery/2026/dec/15/riding-waves-and-roasting-chestnuts-readers-best-photographs",
-     "text": "Click here to submit a picture for publication in these online galleries and/or on the Guardian letters page Continue reading...",
-     "published": "2026-12-15T16:00:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-9db0ccdca2",
-   "date": "2026-12-15",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Pilgrims, protesters and tea-pickers: photos of the day – Tuesday",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/world/gallery/2026/dec/15/pilgrims-protesters-and-tea-pickers-photos-of-the-day-tuesday",
-     "text": "The Guardian’s picture editors select photographs, updated throughout the day, from around the world Continue reading...",
-     "published": "2026-12-15T13:10:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-39047fab6f",
-   "date": "2026-12-15",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Modest Mouse’s Isaac Brock Announces Solo Tour With Kevin Morby",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/modest-mouses-isaac-brock-announces-solo-tour-with-kevin-morby/",
-     "text": "Mr. Brock will hit theaters across the U.S. in March",
-     "published": "2026-12-15T17:02:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-bc1a4d8c24",
-   "date": "2026-12-15",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Alabama Shakes Line Up 2027 Tour",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/alabama-shakes-line-up-2027-tour/",
-     "text": "Their jaunt across the American South comes with support from Riley Downing",
-     "published": "2026-12-15T15:31:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-d3ae91b3d2",
-   "date": "2026-12-15",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Sophia Stel Covers Justin Bieber’s “Mistletoe”",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/sophia-stel-covers-justin-biebers-mistletoe/",
-     "text": "Biebs’ reggae-infused Christmas classic gets a crying-in-the-club revamp from the electro-pop artist",
-     "published": "2026-12-15T14:48:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6cb6ea17fb",
-   "date": "2026-12-15",
-   "area": "musik",
-   "kind": "topic",
-   "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
-     "text": "After 2018’s muted Honey, Robyn returned to pop’s centre with a playful, curious record about becoming a single mother by day and a champion shagger by night • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of 2026 …",
-     "published": "2026-12-15T14:00:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-04c27943ee",
-   "date": "2026-12-15",
-   "area": "musik",
-   "kind": "topic",
-   "title": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
-     "text": "Originally released in 1994, Mariah Carey’s festive anthem is in its 24th week at No 1 in the US The bags of bite-size Halloween candy had barely hit the clearance shelves but as I walked into Target the day after Halloween, I was suddenly surrounded by all manner of Christmas flotsam and jetsam.",
-     "published": "2026-12-15T11:00:07.000Z"
-    }
-   ]
   }
  ]
 }

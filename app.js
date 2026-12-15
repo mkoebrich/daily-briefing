@@ -2,6 +2,7 @@
 (function () {
   'use strict';
 
+  var APP_VERSION = '1.1.0';
   var BUDGET_MS = 30 * 60 * 1000;
   var STATE_KEY = 'briefing.state.v1';
   var CONTENT_KEY = 'briefing.content.v1';
@@ -12,21 +13,25 @@
     { id: 'allgemein', name: 'Allgemeine Nachrichten' },
     { id: 'berlin', name: 'Berlin' },
     { id: 'ai', name: 'AI' },
-    { id: 'kulturwiss', name: 'Kulturwissenschaft' },
-    { id: 'kultur', name: 'Kultur (Fotografie)' },
+    { id: 'kultur', name: 'Kultur' },
     { id: 'musik', name: 'Musik' }
   ];
   var PERSPECTIVES = ['Mitte', 'Konservativ', 'Links', 'Fachlich', 'International'];
+  var THEME_KEY = 'briefing.theme';
   var BG_LABEL = { analyse: 'Lesenswerte Analyse', essay: 'Essay' };
 
   var $ = function (id) { return document.getElementById(id); };
   var els = {
     date: $('date'), reset: $('reset'), timer: document.querySelector('.timer'),
+    top: $('top'), gear: $('gear'), chips: $('chips'), settings: $('settings'), setClose: $('set-close'),
+    theme: $('theme'), ver: $('ver'), gen: $('gen'),
     clock: $('clock'), bar: $('bar'), barwrap: $('barwrap'), note: $('note'),
     nav: $('nav'), status: $('status'), content: $('content'), done: $('done')
   };
 
   var view = 'today';
+  var prevView = 'today';
+  var filter = null;
   var content = { topics: [], generated: null };
   var state = loadState();
   var tickTimer = null;
@@ -132,6 +137,7 @@
 
   function usableTopics() {
     return (content.topics || []).filter(function (t) {
+      if (t && t.area === 'kulturwiss') t.area = 'kultur'; /* alte Daten */
       return t && t.id && t.title && t.date && validPerspectives(t).length > 0;
     });
   }
@@ -152,6 +158,7 @@
 
     var tags = el('div', 'tags');
     tags.appendChild(el('span', 'tag a-' + areaId, tagLabel));
+    if (topic.sub) tags.appendChild(el('span', 'tag sub', topic.sub));
     if (topic.seed) tags.appendChild(el('span', 'tag seed', 'Platzhalter'));
     card.appendChild(tags);
     card.appendChild(el('h2', 'hd', topic.title));
@@ -212,6 +219,7 @@
     var total = 0, readCount = 0;
 
     AREAS.forEach(function (a) {
+      if (filter && filter !== a.id) return;
       var list = dayTopics.filter(function (t) { return t.area === a.id && t.kind !== 'background'; });
       if (!list.length) return;
       frag.appendChild(el('div', 'sec', a.name));
@@ -221,7 +229,7 @@
       });
     });
 
-    var bg = dayTopics.filter(function (t) { return t.kind === 'background'; }).slice(0, 2);
+    var bg = (filter && filter !== 'hintergrund') ? [] : dayTopics.filter(function (t) { return t.kind === 'background'; }).slice(0, 2);
     if (bg.length) {
       frag.appendChild(el('div', 'sec', 'Hintergrund'));
       bg.forEach(function (t) {
@@ -235,7 +243,11 @@
 
   function renderArchive(topics, day) {
     var frag = document.createDocumentFragment();
-    var older = topics.filter(function (t) { return t.date < day; });
+    var older = topics.filter(function (t) {
+      if (t.date >= day) return false;
+      if (!filter) return true;
+      return filter === 'hintergrund' ? t.kind === 'background' : (t.kind !== 'background' && t.area === filter);
+    });
     var dates = [];
     older.forEach(function (t) { if (dates.indexOf(t.date) < 0) dates.push(t.date); });
     dates.sort().reverse();
@@ -284,18 +296,56 @@
     }
   }
 
+  function renderChips() {
+    els.chips.textContent = '';
+    var defs = [{ id: null, name: 'Alle' }].concat(AREAS, [{ id: 'hintergrund', name: 'Hintergrund' }]);
+    defs.forEach(function (d) {
+      var b = el('button', 'chip ' + (d.id ? 'a-' + d.id : 'all'), d.name);
+      b.type = 'button';
+      b.setAttribute('data-filter', d.id || '');
+      b.setAttribute('aria-pressed', filter === d.id ? 'true' : 'false');
+      els.chips.appendChild(b);
+    });
+  }
+
+  function applyTheme(mode) {
+    var root = document.documentElement;
+    if (mode === 'light' || mode === 'dark') root.setAttribute('data-theme', mode); else root.removeAttribute('data-theme');
+    try { localStorage.setItem(THEME_KEY, mode); } catch (e) { /* ignorieren */ }
+    var metas = document.querySelectorAll('meta[name="theme-color"]');
+    Array.prototype.forEach.call(metas, function (m, i) {
+      var auto = i === 0 ? '#f6f6f4' : '#111214';
+      m.setAttribute('content', mode === 'dark' ? '#111214' : mode === 'light' ? '#f6f6f4' : auto);
+    });
+    Array.prototype.forEach.call(els.theme.children, function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-theme') === mode ? 'true' : 'false');
+    });
+  }
+  function currentTheme() {
+    try { var t = localStorage.getItem(THEME_KEY); if (t === 'light' || t === 'dark') return t; } catch (e) { /* ignorieren */ }
+    return 'auto';
+  }
+
   function renderAll() {
     els.date.textContent = new Date().toLocaleDateString('de-DE', { weekday: 'long', day: 'numeric', month: 'long' });
     renderTimer();
     var done = isDone();
-    els.done.hidden = !done;
-    els.content.hidden = done;
-    els.nav.hidden = done;
-    els.status.hidden = done ? true : els.status.hidden;
-    if (!done) renderContent();
+    var inSettings = view === 'settings';
+    els.settings.hidden = !inSettings;
+    els.done.hidden = !(done && !inSettings);
+    els.content.hidden = done || inSettings;
+    els.nav.hidden = done || inSettings;
+    els.chips.hidden = done || inSettings;
+    els.gear.setAttribute('aria-pressed', inSettings ? 'true' : 'false');
+    if (done || inSettings) els.status.hidden = true; else { renderChips(); renderContent(); }
+    var navView = view === 'archive' ? 'archive' : 'today';
     Array.prototype.forEach.call(els.nav.children, function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-view') === view ? 'true' : 'false');
+      b.setAttribute('aria-pressed', b.getAttribute('data-view') === navView ? 'true' : 'false');
     });
+    if (inSettings) {
+      els.ver.textContent = APP_VERSION;
+      els.gen.textContent = content.generated ? new Date(content.generated).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : '–';
+    }
   }
 
   /* ---------- Laden (Netzwerk, sonst letzter Stand) ---------- */
@@ -326,12 +376,33 @@
     renderAll();
     window.scrollTo(0, 0);
   });
+  els.chips.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-filter]');
+    if (!b) return;
+    var f = b.getAttribute('data-filter') || null;
+    filter = (f === filter) ? null : f;
+    renderAll();
+  });
+  els.gear.addEventListener('click', function () {
+    if (view === 'settings') { view = prevView; } else { prevView = view; view = 'settings'; }
+    renderAll();
+    window.scrollTo(0, 0);
+  });
+  els.setClose.addEventListener('click', function () { view = prevView; renderAll(); window.scrollTo(0, 0); });
+  els.theme.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-theme]');
+    if (b) applyTheme(b.getAttribute('data-theme'));
+  });
+  window.addEventListener('scroll', function () {
+    els.top.classList.toggle('scrolled', window.scrollY > 2);
+  }, { passive: true });
   els.reset.addEventListener('click', function () {
     if (!window.confirm('Heute zurücksetzen? Die 30 Minuten beginnen von vorn.')) return;
     stopTimer();
     state = freshState();
     saveState();
     view = 'today';
+    filter = null;
     renderAll();
     startTimer();
   });
@@ -348,6 +419,7 @@
   window.addEventListener('pageshow', function () { startTimer(); });
 
   /* ---------- Start ---------- */
+  applyTheme(currentTheme());
   renderAll();
   loadContent();
   startTimer();

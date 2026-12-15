@@ -82,7 +82,7 @@
    "id": "taz-kultur",
    "name": "taz",
    "perspective": "Links",
-   "area": "kulturwiss",
+   "area": "kultur",
    "url": "https://taz.de/!p4608;rss/",
    "limit": 2,
    "free": true,
@@ -134,7 +134,8 @@
    "url": "https://www.theguardian.com/artanddesign/photography/rss",
    "limit": 3,
    "free": true,
-   "verify": true
+   "verify": true,
+   "sub": "Fotografie"
   },
   {
    "id": "pitchfork",

@@ -128,7 +128,7 @@
   {
    "id": "seed-kw-lethen",
    "date": "2026-12-15",
-   "area": "kulturwiss",
+   "area": "kultur",
    "kind": "topic",
    "title": "Helmut Lethen: Der Schatten des Fotografen",
    "seed": true,
@@ -144,7 +144,7 @@
   {
    "id": "seed-kw-signa",
    "date": "2026-12-15",
-   "area": "kulturwiss",
+   "area": "kultur",
    "kind": "topic",
    "title": "Ausstellung in Hamburg: Signa",
    "seed": true,
@@ -160,7 +160,7 @@
   {
    "id": "seed-kw-erinnerung",
    "date": "2026-12-15",
-   "area": "kulturwiss",
+   "area": "kultur",
    "kind": "topic",
    "title": "Erinnerung und Familiengeschichte",
    "seed": true,
@@ -187,7 +187,8 @@
      "url": "https://www.visitberlin.de/",
      "text": "Die Galerie f³ zeigt vom 05.12.2026 bis 28.02.2027 Fotografie."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-fotografiska",
@@ -203,7 +204,8 @@
      "url": "https://www.visitberlin.de/",
      "text": "Fotografiska Berlin ist bis 13.01.2027 geöffnet, mit Ausstellungen zu Fotografie, Kunst und Kultur."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-materialitaeten",
@@ -219,7 +221,8 @@
      "url": "https://www.smb.museum/",
      "text": "Im Museum für Fotografie in Berlin läuft vom 04.12.2026 bis 18.04.2027 die Ausstellung Materialitäten der Fotografie."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-platzhalter4",
@@ -235,7 +238,8 @@
      "url": "https://www.co-berlin.org/",
      "text": "Platzhalter. Aktuelle Ausstellung von Hand in data/manual.json eintragen."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-kultur-platzhalter5",
@@ -251,7 +255,8 @@
      "url": "https://berlinischegalerie.de/",
      "text": "Platzhalter. Aktuelle Ausstellung von Hand in data/manual.json eintragen."
     }
-   ]
+   ],
+   "sub": "Fotografie"
   },
   {
    "id": "seed-musik-punk",
