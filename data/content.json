@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:57:48.114Z",
+ "generated": "2026-12-15T20:22:01.935Z",
  "today": "2026-12-15",
  "topics": [
   {
@@ -726,6 +726,38 @@
      "url": "https://www.theguardian.com/music/2026/dec/15/mariah-carey-all-i-want-for-christmas-is-you-holiday-classic",
      "text": "Originally released in 1994, Mariah Carey’s festive anthem is in its 24th week at No 1 in the US The bags of bite-size Halloween candy had barely hit the clearance shelves but as I walked into Target the day after Halloween, I was suddenly surrounded by all manner of Christmas flotsam and jetsam.",
      "published": "2026-12-15T11:00:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-736a8ad534",
+   "date": "2026-12-15",
+   "area": "ai",
+   "kind": "topic",
+   "title": "No 10 rejects Trump’s ‘two to tango’ comments on Ukraine as UK’s military chief says Russia policy is unchanged – as it happened",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+     "text": "No 10 says ‘only one aggressor in this situation’ as head of the armed forces says ‘we are seeking the defeat of Russia in Ukraine’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chinese foreign ministry.",
+     "published": "2026-12-15T18:10:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f759289373",
+   "date": "2026-12-15",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse | Arwa Mahdawi",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+     "text": "The billionaire owner of AI firm Anthropic, just named Time’s person of the year, likes to talk through business decisions with his trusty steed. I have some questions for Calypso, too If you’re worried about an imminent cyberpocalypse, don’t be.",
+     "published": "2026-12-15T16:00:52.000Z"
     }
    ]
   }
