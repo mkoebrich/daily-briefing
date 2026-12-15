@@ -159,16 +159,28 @@
    "_hinweis": "Vorlage: HANDLE ersetzen, enabled auf true setzen. perspective/area anpassen."
   },
   {
-   "id": "mastodon-beispiel",
-   "name": "Mastodon @USER",
+   "id": "mastodon-heise",
+   "name": "heise online (Mastodon)",
    "perspective": "Fachlich",
-   "area": "allgemein",
-   "url": "https://INSTANZ/@USER.rss",
+   "area": "ai",
+   "url": "https://social.heise.de/@heiseonline.rss",
    "limit": 2,
    "free": true,
-   "enabled": false,
+   "verify": true,
    "requireLink": true,
-   "_hinweis": "Vorlage: INSTANZ und USER ersetzen, enabled auf true setzen."
+   "include": "\\b(KI|Künstliche Intelligenz|AI|Algorithmus|Algorithmen|Chatbot|ChatGPT|OpenAI)\\b"
+  },
+  {
+   "id": "mastodon-netzpolitik",
+   "name": "netzpolitik.org (Mastodon)",
+   "perspective": "Fachlich",
+   "area": "ai",
+   "url": "https://digitalcourage.social/@netzpolitik_feed.rss",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "requireLink": true,
+   "include": "\\b(KI|Künstliche Intelligenz|AI|Algorithmus|Algorithmen|Chatbot|ChatGPT|OpenAI)\\b"
   }
  ],
  "maxPerAreaPerDay": 5
