@@ -1,0 +1,410 @@
+{
+ "generated": "2026-12-15T06:04:51.132Z",
+ "today": "2026-12-15",
+ "topics": [
+  {
+   "id": "seed-allg-sachsenanhalt",
+   "date": "2026-12-15",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Sachsen-Anhalt: Haushaltssperre der AfD-Regierung",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/",
+     "text": "Die taz berichtet, die Regierung nimmt Ausnahmen von der Haushaltssperre an. Die Opposition warnt trotzdem, das treffe die Zivilgesellschaft."
+    }
+   ]
+  },
+  {
+   "id": "seed-allg-europa",
+   "date": "2026-12-15",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Beispiel: Europapolitik",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/",
+     "text": "Beispieltext für die neutrale Einordnung."
+    },
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/world",
+     "text": "Beispieltext für die Sicht aus dem Ausland."
+    }
+   ]
+  },
+  {
+   "id": "seed-berlin-vergesellschaftung",
+   "date": "2026-12-15",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Vergesellschaftung von Wohnraum",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/",
+     "text": "Die taz berichtet über ein wohnpolitisches Maßnahmenbündel und nennt Mieten eine normalisierte Abzocke."
+    }
+   ]
+  },
+  {
+   "id": "seed-berlin-besetzt",
+   "date": "2026-12-15",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Besetztes Haus: Räumung erwartet",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/",
+     "text": "Platzhalter: Meldung zu einer erwarteten Teilräumung eines besetzten Hauses in Berlin. Bitte durch eine echte, frei lesbare Quelle ersetzen."
+    }
+   ]
+  },
+  {
+   "id": "seed-ai-characterai",
+   "date": "2026-12-15",
+   "area": "ai",
+   "kind": "topic",
+   "title": "KI-Chatbots: Insolvenz von Character.AI",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/",
+     "text": "Die Tagesschau meldet die Insolvenz des Anbieters Character.AI. Ein US-Gericht entscheidet, ob die Chatverläufe von Millionen Nutzern verkauft werden dürfen."
+    }
+   ]
+  },
+  {
+   "id": "seed-ai-g20",
+   "date": "2026-12-15",
+   "area": "ai",
+   "kind": "topic",
+   "title": "AI-Regulierung: G20-Abkommen",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/artificialintelligenceai",
+     "text": "Der Guardian meldet, der britische Premier arbeitet an einem G20-Abkommen zu Schutzmaßnahmen für KI. USA und China sind noch nicht eingebunden."
+    },
+    {
+     "p": "Konservativ",
+     "source": "Cicero Podcast",
+     "url": "https://www.cicero.de/",
+     "text": "Im Cicero-Podcast spricht der KI-Forscher Antonio Krüger über KI-Tests und die Frage, ob die ganze Welt als Testlabor dient. Audio/Video, frei zugänglich."
+    }
+   ]
+  },
+  {
+   "id": "seed-ai-verstaendnis",
+   "date": "2026-12-15",
+   "area": "ai",
+   "kind": "topic",
+   "title": "KI und menschliches Verständnis",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "OpenAI News",
+     "url": "https://openai.com/news/",
+     "text": "OpenAI veröffentlicht einen Beitrag darüber, wie menschliches Verständnis im Zeitalter der Superintelligenz erhalten bleiben kann."
+    }
+   ]
+  },
+  {
+   "id": "seed-kw-lethen",
+   "date": "2026-12-15",
+   "area": "kulturwiss",
+   "kind": "topic",
+   "title": "Helmut Lethen: Der Schatten des Fotografen",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Universität Wien, Podcast",
+     "url": "https://www.univie.ac.at/",
+     "text": "Im Podcast der Universität Wien spricht Helmut Lethen über sein Buch „Der Schatten des Fotografen“ und das Verhältnis von Bildern zur Wirklichkeit. Die Folge ist frei zugänglich."
+    }
+   ]
+  },
+  {
+   "id": "seed-kw-signa",
+   "date": "2026-12-15",
+   "area": "kulturwiss",
+   "kind": "topic",
+   "title": "Ausstellung in Hamburg: Signa",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/",
+     "text": "Die taz berichtet über eine Signa-Ausstellung in Hamburg."
+    }
+   ]
+  },
+  {
+   "id": "seed-kw-erinnerung",
+   "date": "2026-12-15",
+   "area": "kulturwiss",
+   "kind": "topic",
+   "title": "Erinnerung und Familiengeschichte",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "bpb-Podcast „gestern ist jetzt“",
+     "url": "https://www.bpb.de/",
+     "text": "Der bpb-Podcast „gestern ist jetzt“ behandelt, wie Familien die NS-Zeit aufarbeiten. Die Folgen sind frei zugänglich."
+    }
+   ]
+  },
+  {
+   "id": "seed-kultur-f3",
+   "date": "2026-12-15",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Fotogalerie: f³ freiraum für fotografie",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "visitBerlin",
+     "url": "https://www.visitberlin.de/",
+     "text": "Die Galerie f³ zeigt vom 05.12.2026 bis 28.02.2027 Fotografie."
+    }
+   ]
+  },
+  {
+   "id": "seed-kultur-fotografiska",
+   "date": "2026-12-15",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Fotografiska Berlin",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "visitBerlin",
+     "url": "https://www.visitberlin.de/",
+     "text": "Fotografiska Berlin ist bis 13.01.2027 geöffnet, mit Ausstellungen zu Fotografie, Kunst und Kultur."
+    }
+   ]
+  },
+  {
+   "id": "seed-kultur-materialitaeten",
+   "date": "2026-12-15",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Ausstellung: Materialitäten der Fotografie",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Staatliche Museen zu Berlin",
+     "url": "https://www.smb.museum/",
+     "text": "Im Museum für Fotografie in Berlin läuft vom 04.12.2026 bis 18.04.2027 die Ausstellung Materialitäten der Fotografie."
+    }
+   ]
+  },
+  {
+   "id": "seed-kultur-platzhalter4",
+   "date": "2026-12-15",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Platzhalter: Fotografie-Ausstellung 4",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "C/O Berlin",
+     "url": "https://www.co-berlin.org/",
+     "text": "Platzhalter. Aktuelle Ausstellung von Hand in data/manual.json eintragen."
+    }
+   ]
+  },
+  {
+   "id": "seed-kultur-platzhalter5",
+   "date": "2026-12-15",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Platzhalter: Fotografie-Ausstellung 5",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Berlinische Galerie",
+     "url": "https://berlinischegalerie.de/",
+     "text": "Platzhalter. Aktuelle Ausstellung von Hand in data/manual.json eintragen."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-punk",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Konzerte: Punk",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "berlin.de",
+     "url": "https://www.berlin.de/",
+     "text": "Buster Shuffle, Punk-Hymnen, im Festsaal Kreuzberg am 23.01.2027, 20:00 Uhr."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-hardcore",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Konzerte: Hardcore-Punk",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "regioactive.de",
+     "url": "https://www.regioactive.de/",
+     "text": "Pain of Truth mit Big Boy und Head Bussa am 05.02.2027 im SO36 in Berlin."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-ska",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Konzerte: Ska",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "berlin.de",
+     "url": "https://www.berlin.de/",
+     "text": "The Busters (Ska, Reggae, Punk) in Berlin am 04.03.2027."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-jazz",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Konzerte: Jazz",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "visitBerlin",
+     "url": "https://www.visitberlin.de/",
+     "text": "Jazz goes Synagogue am 18.12.2026, 19:30 Uhr, an mehreren Orten in Berlin."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-alternative",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Konzerte: Alternative",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "regioactive.de",
+     "url": "https://www.regioactive.de/",
+     "text": "Platzhalter. Muff Potter spielte am 28.11.2026 im Festsaal Kreuzberg, das ist vorbei. Ein neuer Berliner Termin ist noch nicht bestätigt."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-hiphop",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Konzerte: Hip-Hop",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "mvp.de",
+     "url": "https://www.mvp.de/",
+     "text": "SIDO, Weihnachtsshow 2026, Columbiahalle, 02.12. bis 22.12.2026."
+    },
+    {
+     "p": "Fachlich",
+     "source": "BR-Podcast „50 Jahre HipHop“",
+     "url": "https://www.br.de/",
+     "text": "Der BR-Podcast „50 Jahre HipHop – Mit Songs in die Geschichte“ geht mit Alba Wilczek und Falk Schacht fünf Jahrzehnte Rap-Geschichte durch."
+    }
+   ]
+  },
+  {
+   "id": "seed-musik-shygirl",
+   "date": "2026-12-15",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Shygirl: erste Filmmusik",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/",
+     "text": "Pitchfork meldet, Shygirl übernimmt ihre erste Filmmusik. Außerdem gibt es eine Playlist mit Oklou und MIKE."
+    }
+   ]
+  },
+  {
+   "id": "seed-bg-analyse",
+   "date": "2026-12-15",
+   "area": "allgemein",
+   "kind": "background",
+   "title": "KI-Benchmarks sagen wenig über echte Leistung aus",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "MIT Technology Review, über t3n",
+     "url": "https://t3n.de/",
+     "text": "Kommentar vom 11.04.2026. Platzhalter: Link auf den konkreten Artikel setzen."
+    }
+   ],
+   "bg": "analyse"
+  },
+  {
+   "id": "seed-bg-essay",
+   "date": "2026-12-15",
+   "area": "allgemein",
+   "kind": "background",
+   "title": "Essay: Bilder und ihre Wirklichkeit",
+   "seed": true,
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Deutschlandfunk Kultur",
+     "url": "https://www.deutschlandfunkkultur.de/",
+     "text": "Platzhalter für den Essay der Woche. Link auf den konkreten Beitrag setzen."
+    }
+   ],
+   "bg": "essay"
+  }
+ ]
+}

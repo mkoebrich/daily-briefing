@@ -1,1 +1,26 @@
-# daily-briefing
+# Dein Briefing
+
+Endliches Tagesbriefing als iPhone-PWA: 30 Minuten, dann „Du bist durch“. Vanilla HTML/CSS/JS, keine Abhängigkeiten, kein Konto, kein Sync.
+
+## Verhalten
+- Timer zählt nur, solange die App sichtbar ist (pausiert im Hintergrund). Stand liegt mit Datum in `localStorage`, neuer Tag = neuer Start.
+- Nach 30 Minuten ersetzt der feste Zustand „Du bist durch“ alle Inhalte. „Heute zurücksetzen“ ist immer sichtbar.
+- Perspektiv-Tabs entstehen nur aus echten Quellen (Perspektive, Quellenname und https-Link nötig). Ohne Quelle kein Tab.
+- Archiv: 5 Tage. Offline: zuletzt geladene Inhalte (Service Worker + localStorage).
+
+## Inhalte pflegen
+- `data/manual.json`: von Hand gepflegte Themen (`seed: true` = Platzhalter mit Badge, bitte ersetzen).
+- `data/sources.json`: Feeds, Blocklisten (Junge Freiheit, Tichys Einblick u. a.), Themenfilter (Wetter, Klima, Sport, Lotto), Paywall-Muster. Feeds mit `verify: true` sind ungeprüfte URLs.
+- `node tools/update.mjs` erzeugt `data/content.json` (`--offline` nur Handpflege). `node --test tools/update.test.mjs` führt die Tests aus.
+- `.github/workflows/update.yml` läuft morgens und abends (05:00/16:00 UTC) und committet `content.json`.
+
+## Hosting
+Statisch, z. B. GitHub Pages. Auf dem iPhone in Safari öffnen, Teilen, „Zum Home-Bildschirm“.
+Nach Änderungen an Shell-Dateien `VERSION` in `sw.js` erhöhen.
+
+## GitHub Pages einrichten
+1. Neues Repo anlegen und den Inhalt dieses Ordners ins Wurzelverzeichnis pushen.
+2. Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
+3. Settings → Actions → General → Workflow permissions: „Read and write permissions“.
+4. Actions → „Inhalte aktualisieren“ → „Run workflow“. Das Log zeigt, welche Feeds antworten (`verify: true` = ungeprüft).
+5. Die App unter `https://<name>.github.io/<repo>/` in Safari öffnen, dann „Zum Home-Bildschirm“.

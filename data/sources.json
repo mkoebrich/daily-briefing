@@ -1,0 +1,158 @@
+{
+ "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft.",
+ "archiveDays": 5,
+ "maxItemAgeDays": 3,
+ "maxNewPerArea": 6,
+ "blockedDomains": [
+  "jungefreiheit.de",
+  "tichyseinblick.de",
+  "anti-spiegel.ru",
+  "compact-online.de",
+  "pi-news.net",
+  "epochtimes.de",
+  "deutsche-stimme.de"
+ ],
+ "blockedUrlPatterns": [
+  "/plus/",
+  "paywall",
+  "/bezahl",
+  "/abo/",
+  "plus.",
+  "+plus"
+ ],
+ "blockedTopics": [
+  "wetter",
+  "klima",
+  "sport",
+  "fußball",
+  "fussball",
+  "bundesliga",
+  "olympi",
+  "lotto",
+  "eurojackpot",
+  "weather",
+  "climate",
+  "football",
+  "premier league",
+  "nba",
+  "nfl"
+ ],
+ "feeds": [
+  {
+   "id": "tagesschau",
+   "name": "Tagesschau",
+   "perspective": "Mitte",
+   "area": "allgemein",
+   "url": "https://www.tagesschau.de/index~rss2.xml",
+   "limit": 5,
+   "free": true
+  },
+  {
+   "id": "tagesschau-ai",
+   "name": "Tagesschau",
+   "perspective": "Mitte",
+   "area": "ai",
+   "url": "https://www.tagesschau.de/index~rss2.xml",
+   "limit": 2,
+   "free": true,
+   "include": "\\b(KI|Künstliche Intelligenz|OpenAI|Chatbot|ChatGPT)\\b"
+  },
+  {
+   "id": "taz",
+   "name": "taz",
+   "perspective": "Links",
+   "area": "allgemein",
+   "url": "https://taz.de/!p4608;rss/",
+   "limit": 4,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "taz-berlin",
+   "name": "taz",
+   "perspective": "Links",
+   "area": "berlin",
+   "url": "https://taz.de/!p4608;rss/",
+   "limit": 3,
+   "free": true,
+   "verify": true,
+   "include": "\\bBerlin"
+  },
+  {
+   "id": "taz-kultur",
+   "name": "taz",
+   "perspective": "Links",
+   "area": "kulturwiss",
+   "url": "https://taz.de/!p4608;rss/",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "include": "Ausstellung|Kulturwissenschaft|Gedenk|Erinnerung"
+  },
+  {
+   "id": "rbb24",
+   "name": "rbb24",
+   "perspective": "Mitte",
+   "area": "berlin",
+   "url": "https://www.rbb24.de/aktuell/index.xml/feed=rss.xml",
+   "limit": 4,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "guardian-world",
+   "name": "Guardian",
+   "perspective": "International",
+   "area": "allgemein",
+   "url": "https://www.theguardian.com/world/rss",
+   "limit": 4,
+   "free": true
+  },
+  {
+   "id": "guardian-ai",
+   "name": "Guardian",
+   "perspective": "International",
+   "area": "ai",
+   "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+   "limit": 3,
+   "free": true
+  },
+  {
+   "id": "openai",
+   "name": "OpenAI News",
+   "perspective": "Fachlich",
+   "area": "ai",
+   "url": "https://openai.com/news/rss.xml",
+   "limit": 2,
+   "free": true
+  },
+  {
+   "id": "guardian-photo",
+   "name": "Guardian",
+   "perspective": "International",
+   "area": "kultur",
+   "url": "https://www.theguardian.com/artanddesign/photography/rss",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "pitchfork",
+   "name": "Pitchfork",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "https://pitchfork.com/feed/feed-news/rss",
+   "limit": 3,
+   "free": true
+  },
+  {
+   "id": "guardian-music",
+   "name": "Guardian",
+   "perspective": "International",
+   "area": "musik",
+   "url": "https://www.theguardian.com/music/rss",
+   "limit": 2,
+   "free": true
+  }
+ ]
+}

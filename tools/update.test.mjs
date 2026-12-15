@@ -1,0 +1,76 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { parseFeed, plain, clip, isBlocked, cluster, buildTopics, merge, daysBetween } from './update.mjs';
+
+const RSS = `<?xml version="1.0"?><rss><channel>
+<item><title><![CDATA[Haushaltssperre in Sachsen-Anhalt &amp; Folgen]]></title><link>https://example.org/a</link>
+<description><![CDATA[<p>Die Regierung nimmt <b>Ausnahmen</b> an.</p>]]></description><pubDate>Mon, 14 Dec 2026 10:00:00 +0100</pubDate></item>
+<item><title>Wetter: Sturm am Wochenende</title><link>https://example.org/w</link><description>Sturm</description></item>
+</channel></rss>`;
+const ATOM = `<feed><entry><title>Haushaltssperre Sachsen-Anhalt Regierung</title><link href="https://example.com/b"/><summary>Kurz</summary><updated>2026-12-14T09:00:00Z</updated></entry></feed>`;
+
+const cfg = {
+  blockedDomains: ['jungefreiheit.de', 'tichyseinblick.de'],
+  blockedUrlPatterns: ['/plus/'],
+  blockedTopics: ['wetter', 'klima', 'sport', 'lotto'],
+  maxItemAgeDays: 3, maxNewPerArea: 6
+};
+
+test('RSS: CDATA, Entities, HTML werden bereinigt', () => {
+  const [a] = parseFeed(RSS);
+  assert.equal(a.title, 'Haushaltssperre in Sachsen-Anhalt & Folgen');
+  assert.equal(a.summary, 'Die Regierung nimmt Ausnahmen an.');
+  assert.equal(a.link, 'https://example.org/a');
+});
+test('Atom wird gelesen', () => {
+  const [a] = parseFeed(ATOM);
+  assert.equal(a.link, 'https://example.com/b');
+  assert.ok(a.published);
+});
+test('plain/clip', () => {
+  assert.equal(plain('a&nbsp;&amp;&nbsp;&#228;'), 'a & ä');
+  assert.ok(clip('Wort '.repeat(100), 50).length <= 55);
+});
+test('Blockliste: Domains, Paywall, Themen', () => {
+  const mk = (link, title = 'Titel') => ({ link, title, summary: '' });
+  assert.equal(isBlocked(mk('https://www.jungefreiheit.de/x'), cfg), 'domain');
+  assert.equal(isBlocked(mk('https://tichyseinblick.de/x'), cfg), 'domain');
+  assert.equal(isBlocked(mk('https://a.de/plus/x'), cfg), 'paywall');
+  assert.equal(isBlocked(mk('https://a.de/x', 'Wetter morgen'), cfg), 'thema');
+  assert.equal(isBlocked(mk('https://a.de/x', 'Klimagipfel'), cfg), 'thema');
+  assert.equal(isBlocked(mk('https://a.de/x', 'Sportplatz gesperrt'), cfg), 'thema');
+  assert.equal(isBlocked(mk('https://a.de/x', 'Lottogewinn'), cfg), 'thema');
+  assert.equal(isBlocked(mk('https://a.de/x', 'Haushalt'), cfg), null);
+});
+test('Cluster: gleiche Meldung, andere Perspektive, ein Thema', () => {
+  const items = [
+    { title: 'Haushaltssperre in Sachsen-Anhalt', area: 'allgemein', perspective: 'Mitte', link: 'u1', source: 'A', summary: '' },
+    { title: 'Sachsen-Anhalt: Regierung verhängt Haushaltssperre', area: 'allgemein', perspective: 'Links', link: 'u2', source: 'B', summary: '' },
+    { title: 'Ganz anderes Thema hier', area: 'allgemein', perspective: 'Mitte', link: 'u3', source: 'A', summary: '' }
+  ];
+  const g = cluster(items);
+  assert.equal(g.length, 2);
+  assert.equal(g[0].members.length, 2);
+});
+test('buildTopics: neue Items, keine Dubletten, Tabs nur für echte Quellen', () => {
+  const fetched = [
+    { title: 'Haushaltssperre in Sachsen-Anhalt', area: 'allgemein', perspective: 'Mitte', link: 'https://x.de/1', source: 'A', summary: 'Text', published: '2026-12-14T10:00:00.000Z' },
+    { title: 'Alt', area: 'allgemein', perspective: 'Mitte', link: 'https://x.de/old', source: 'A', summary: '', published: '2026-11-01T10:00:00.000Z' },
+    { title: 'Lotto Jackpot', area: 'allgemein', perspective: 'Mitte', link: 'https://x.de/l', source: 'A', summary: '' }
+  ];
+  const t = buildTopics(fetched, [], cfg, '2026-12-15');
+  assert.equal(t.length, 1);
+  assert.equal(t[0].perspectives.length, 1);
+  assert.deepEqual(buildTopics(fetched, t, cfg, '2026-12-15'), []);
+});
+test('merge: 5 Tage Archiv, Handpflege gewinnt', () => {
+  const mk = (id, date, title = id) => ({ id, date, title, perspectives: [] });
+  const out = merge({
+    manual: [mk('m', '2026-12-15', 'manuell')],
+    previous: [mk('m', '2026-12-15', 'alt'), mk('d11', '2026-12-11'), mk('d10', '2026-12-10'), mk('d14', '2026-12-14')],
+    fresh: [], today: '2026-12-15', archiveDays: 5
+  });
+  assert.deepEqual(out.map((t) => t.id).sort(), ['d11', 'd14', 'm']);
+  assert.equal(out.find((t) => t.id === 'm').title, 'manuell');
+  assert.equal(daysBetween('2026-12-10', '2026-12-15'), 5);
+});

@@ -1,0 +1,196 @@
+#!/usr/bin/env node
+/* Baut data/content.json aus data/manual.json + frei abrufbaren Feeds.
+ * Keine Abhängigkeiten (Node >= 18). Aufruf: node tools/update.mjs [--offline]
+ * Läuft zweimal täglich per GitHub Action (.github/workflows/update.yml). */
+import { readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const PERSPECTIVES = ['Mitte', 'Konservativ', 'Links', 'Fachlich', 'International'];
+const STOP = new Set(['nicht', 'wegen', 'nach', 'über', 'ihre', 'seine', 'sagt', 'neue', 'neuer', 'neues', 'about', 'after', 'their', 'there', 'which', 'would', 'could', 'where', 'while', 'with', 'from', 'this', 'that', 'have', 'will']);
+
+/* ---------- Datum ---------- */
+export function berlinDate(d = new Date()) {
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(d);
+}
+export function daysBetween(a, b) {
+  return Math.round((Date.parse(b + 'T00:00:00Z') - Date.parse(a + 'T00:00:00Z')) / 86400000);
+}
+
+/* ---------- Feed-Parser (RSS 2.0 und Atom) ---------- */
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', auml: 'ä', ouml: 'ö', uuml: 'ü', Auml: 'Ä', Ouml: 'Ö', Uuml: 'Ü', szlig: 'ß' };
+export function decode(s) {
+  return s
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n))
+    .replace(/&([a-zA-Z]+);/g, (m, n) => (n in ENT ? ENT[n] : m));
+}
+export function plain(s) {
+  /* Erst Entities auflösen (CDATA/escaped HTML), dann Tags entfernen, dann nochmals Entities. */
+  return decode(decode(s || '').replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+function tag(block, name) {
+  const m = block.match(new RegExp('<' + name + '(?:\\s[^>]*)?>([\\s\\S]*?)</' + name + '>', 'i'));
+  return m ? m[1] : '';
+}
+export function parseFeed(xml) {
+  const out = [];
+  const re = /<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi;
+  let m;
+  while ((m = re.exec(xml))) {
+    const b = m[2];
+    let link = plain(tag(b, 'link'));
+    if (!link) {
+      const h = b.match(/<link[^>]*?href=["']([^"']+)["'][^>]*>/i);
+      link = h ? decode(h[1]) : '';
+    }
+    const dateRaw = plain(tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated') || tag(b, 'dc:date'));
+    const t = Date.parse(dateRaw);
+    out.push({
+      title: plain(tag(b, 'title')),
+      link,
+      summary: plain(tag(b, 'description') || tag(b, 'summary') || tag(b, 'content:encoded') || tag(b, 'content')),
+      published: Number.isNaN(t) ? null : new Date(t).toISOString()
+    });
+  }
+  return out.filter((i) => i.title && /^https?:\/\//i.test(i.link));
+}
+export function clip(s, max = 300) {
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+  return end > max * 0.5 ? cut.slice(0, end + 1) : cut.replace(/\s+\S*$/, '') + ' …';
+}
+
+/* ---------- Filter ---------- */
+function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } }
+export function isBlocked(item, cfg) {
+  const host = hostOf(item.link);
+  if (cfg.blockedDomains.some((d) => host === d || host.endsWith('.' + d))) return 'domain';
+  const url = item.link.toLowerCase();
+  if (cfg.blockedUrlPatterns.some((p) => url.includes(p))) return 'paywall';
+  const text = (item.title + ' ' + item.summary).toLowerCase();
+  if (cfg.blockedTopics.some((w) => new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'u').test(text))) return 'thema';
+  return null;
+}
+
+/* ---------- Clustering: gleiche Meldung aus verschiedenen Perspektiven ---------- */
+export function tokens(s) {
+  const set = new Set();
+  for (const w of s.toLowerCase().split(/[^\p{L}\p{N}]+/u)) {
+    if (w.length >= 5 && !STOP.has(w)) set.add(w.slice(0, 6));
+  }
+  return set;
+}
+export function cluster(items) {
+  const groups = [];
+  for (const it of items) {
+    const tk = tokens(it.title);
+    let hit = null;
+    for (const g of groups) {
+      if (g.area !== it.area || g.members.some((m) => m.perspective === it.perspective)) continue;
+      let shared = 0;
+      for (const t of tk) if (g.tokens.has(t)) shared++;
+      if (shared >= 2) { hit = g; break; }
+    }
+    if (hit) { hit.members.push(it); tk.forEach((t) => hit.tokens.add(t)); }
+    else groups.push({ area: it.area, tokens: new Set(tk), members: [it] });
+  }
+  return groups;
+}
+
+/* ---------- Zusammenbau ---------- */
+const shortId = (s) => createHash('sha1').update(s).digest('hex').slice(0, 10);
+
+export function buildTopics(fetched, existing, cfg, today) {
+  const known = new Set();
+  existing.forEach((t) => (t.perspectives || []).forEach((p) => known.add(p.url)));
+
+  const fresh = [];
+  const perArea = {};
+  for (const it of fetched) {
+    if (known.has(it.link)) continue;
+    if (isBlocked(it, cfg)) continue;
+    if (it.published && daysBetween(it.published.slice(0, 10), today) > cfg.maxItemAgeDays) continue;
+    perArea[it.area] = (perArea[it.area] || 0) + 1;
+    if (perArea[it.area] > cfg.maxNewPerArea) continue;
+    fresh.push(it);
+  }
+
+  return cluster(fresh).map((g) => {
+    const members = g.members.slice().sort((a, b) => PERSPECTIVES.indexOf(a.perspective) - PERSPECTIVES.indexOf(b.perspective));
+    return {
+      id: 'f-' + shortId(g.area + members[0].link),
+      date: today,
+      area: g.area,
+      kind: 'topic',
+      title: members[0].title,
+      perspectives: members.map((m) => ({
+        p: m.perspective, source: m.source, url: m.link, text: clip(m.summary || m.title), published: m.published
+      }))
+    };
+  });
+}
+
+export function merge({ manual, previous, fresh, today, archiveDays }) {
+  const byId = new Map();
+  /* Reihenfolge: bisherige Feed-Themen, neue Feed-Themen, dann Handpflege (gewinnt bei gleicher id). */
+  for (const t of [...previous, ...fresh, ...manual]) byId.set(t.id, t);
+  return [...byId.values()]
+    .filter((t) => t.date && daysBetween(t.date, today) >= 0 && daysBetween(t.date, today) < archiveDays)
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+/* ---------- Netzwerk ---------- */
+async function fetchFeed(f) {
+  const res = await fetch(f.url, {
+    headers: { 'user-agent': 'briefing-pwa/1.0 (personal feed reader)', accept: 'application/rss+xml, application/atom+xml, text/xml, */*' },
+    signal: AbortSignal.timeout(15000)
+  });
+  if (!res.ok) throw new Error('HTTP ' + res.status);
+  return parseFeed(await res.text());
+}
+
+async function readJson(file, fallback) {
+  try { return JSON.parse(await readFile(path.join(ROOT, file), 'utf8')); } catch { return fallback; }
+}
+
+async function main() {
+  const offline = process.argv.includes('--offline');
+  const cfg = await readJson('data/sources.json', null);
+  if (!cfg) throw new Error('data/sources.json fehlt');
+  const manual = (await readJson('data/manual.json', { topics: [] })).topics || [];
+  const previous = (await readJson('data/content.json', { topics: [] })).topics || [];
+  const today = berlinDate();
+
+  const fetched = [];
+  if (!offline) {
+    for (const f of cfg.feeds) {
+      if (f.free !== true) { console.log(`- ${f.id}: übersprungen (nicht frei)`); continue; }
+      try {
+        const include = f.include ? new RegExp(f.include, 'iu') : null;
+        const items = (await fetchFeed(f))
+          .filter((i) => !include || include.test(i.title + ' ' + i.summary))
+          .slice(0, f.limit || 4)
+          .map((i) => ({ ...i, area: f.area, perspective: f.perspective, source: f.name }));
+        console.log(`- ${f.id}: ${items.length} Einträge`);
+        fetched.push(...items);
+      } catch (e) {
+        console.log(`- ${f.id}: FEHLER ${e.message}${f.verify ? ' (URL ungeprüft)' : ''}`);
+      }
+    }
+  }
+
+  const fresh = buildTopics(fetched, previous, cfg, today);
+  const topics = merge({ manual, previous, fresh, today, archiveDays: cfg.archiveDays || 5 });
+  const out = { generated: new Date().toISOString(), today, topics };
+  await writeFile(path.join(ROOT, 'data/content.json'), JSON.stringify(out, null, 1) + '\n');
+  console.log(`content.json: ${topics.length} Themen (${fresh.length} neu aus Feeds)`);
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((e) => { console.error(e); process.exit(1); });
+}

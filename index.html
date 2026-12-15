@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dein Briefing</title>
+<meta name="description" content="Endliches Tagesbriefing: 30 Minuten, dann bist du durch.">
+<meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Dein Briefing</h1>
+      <div class="date" id="date"></div>
+    </div>
+    <button class="ghost" id="reset" type="button">Heute zurücksetzen</button>
+  </header>
+
+  <section class="timer" aria-label="Tagesbudget">
+    <div class="tline"><span id="tlabel">Tagesbudget</span><span class="tval" id="clock" role="timer">30:00</span></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="1800" id="barwrap"><i id="bar"></i></div>
+    <div class="note" id="note">Läuft nur, solange die App offen ist. Der Stand bleibt beim Schließen erhalten.</div>
+  </section>
+
+  <nav class="seg" id="nav" aria-label="Ansicht">
+    <button type="button" data-view="today" aria-pressed="true">Heute</button>
+    <button type="button" data-view="archive" aria-pressed="false">Archiv</button>
+  </nav>
+
+  <div class="status" id="status" hidden></div>
+  <main id="content"></main>
+
+  <section class="done" id="done" hidden aria-live="polite">
+    <div class="done-mark" aria-hidden="true">✓</div>
+    <h2>Du bist durch.</h2>
+    <p>Heute sind 30 Minuten um. Das nächste Briefing gibt es morgen.</p>
+  </section>
+
+  <noscript><p class="status">Diese App braucht JavaScript.</p></noscript>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
