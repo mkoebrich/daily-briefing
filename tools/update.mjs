@@ -56,6 +56,8 @@ export function parseFeed(xml) {
       published: Number.isNaN(t) ? null : new Date(t).toISOString()
     });
   }
+  /* Social-Posts (Bluesky/Mastodon) haben oft keinen Titel: Anfang des Textes nehmen. */
+  for (const i of out) if (!i.title && i.summary) i.title = clip(i.summary, 90);
   return out.filter((i) => i.title && /^https?:\/\//i.test(i.link));
 }
 export function clip(s, max = 300) {
@@ -171,11 +173,13 @@ async function main() {
   const fetched = [];
   if (!offline) {
     for (const f of cfg.feeds) {
+      if (f.enabled === false) continue;
       if (f.free !== true) { console.log(`- ${f.id}: übersprungen (nicht frei)`); continue; }
       try {
         const include = f.include ? new RegExp(f.include, 'iu') : null;
         const items = (await fetchFeed(f))
           .filter((i) => !include || include.test(i.title + ' ' + i.summary))
+          .filter((i) => !f.requireLink || /https?:\/\//.test(i.summary))
           .slice(0, f.limit || 4)
           .map((i) => ({ ...i, area: f.area, sub: f.sub, perspective: f.perspective, source: f.name }));
         console.log(`- ${f.id}: ${items.length} Einträge`);

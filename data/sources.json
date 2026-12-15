@@ -154,6 +154,30 @@
    "url": "https://www.theguardian.com/music/rss",
    "limit": 2,
    "free": true
+  },
+  {
+   "id": "bluesky-beispiel",
+   "name": "Bluesky @HANDLE",
+   "perspective": "Fachlich",
+   "area": "allgemein",
+   "url": "https://bsky.app/profile/HANDLE.bsky.social/rss",
+   "limit": 2,
+   "free": true,
+   "enabled": false,
+   "requireLink": true,
+   "_hinweis": "Vorlage: HANDLE ersetzen, enabled auf true setzen. perspective/area anpassen."
+  },
+  {
+   "id": "mastodon-beispiel",
+   "name": "Mastodon @USER",
+   "perspective": "Fachlich",
+   "area": "allgemein",
+   "url": "https://INSTANZ/@USER.rss",
+   "limit": 2,
+   "free": true,
+   "enabled": false,
+   "requireLink": true,
+   "_hinweis": "Vorlage: INSTANZ und USER ersetzen, enabled auf true setzen."
   }
  ]
 }

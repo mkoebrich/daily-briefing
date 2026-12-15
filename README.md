@@ -24,3 +24,10 @@ Nach Änderungen an Shell-Dateien `VERSION` in `sw.js` erhöhen.
 3. Settings → Actions → General → Workflow permissions: „Read and write permissions“.
 4. Actions → „Inhalte aktualisieren“ → „Run workflow“. Das Log zeigt, welche Feeds antworten (`verify: true` = ungeprüft).
 5. Die App unter `https://<name>.github.io/<repo>/` in Safari öffnen, dann „Zum Home-Bildschirm“.
+
+## Social-Konten (Bluesky, Mastodon)
+Einzelne Konten laufen wie normale Feeds in `data/sources.json`, nur die ausgewählten, kein Timeline-Feed:
+- Bluesky: `https://bsky.app/profile/<handle>/rss`
+- Mastodon: `https://<instanz>/@<name>.rss`
+
+Vorlagen mit `enabled: false` sind schon eingetragen. Handle eintragen, `enabled` auf `true`, Perspektive und Bereich setzen. Mit `requireLink: true` erscheinen nur Posts mit Link auf einen Artikel. X hat keine freien Feeds und ist nicht angebunden.

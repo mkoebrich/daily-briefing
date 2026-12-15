@@ -27,6 +27,10 @@ test('Atom wird gelesen', () => {
   assert.equal(a.link, 'https://example.com/b');
   assert.ok(a.published);
 });
+test('Social-Post ohne Titel bekommt Textanfang als Titel', () => {
+  const x = '<rss><channel><item><link>https://bsky.app/profile/a/post/1</link><description>Kurzer Post über Berlin.</description></item></channel></rss>';
+  assert.equal(parseFeed(x)[0].title, 'Kurzer Post über Berlin.');
+});
 test('plain/clip', () => {
   assert.equal(plain('a&nbsp;&amp;&nbsp;&#228;'), 'a & ä');
   assert.ok(clip('Wort '.repeat(100), 50).length <= 55);
