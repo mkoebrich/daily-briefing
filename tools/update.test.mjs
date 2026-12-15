@@ -67,6 +67,14 @@ test('buildTopics: neue Items, keine Dubletten, Tabs nur für echte Quellen', ()
   assert.equal(t[0].perspectives.length, 1);
   assert.deepEqual(buildTopics(fetched, t, cfg, '2026-12-15'), []);
 });
+test('Tageslimit pro Bereich und kein Artikel in zwei Bereichen', () => {
+  const mk = (n, area) => ({ title: 'Thema ' + n, area, perspective: 'Mitte', link: 'https://x.de/' + n, source: 'A', summary: '' });
+  const c = { ...cfg, maxPerAreaPerDay: 2 };
+  const fetched = [mk(1, 'ai'), { ...mk(1, 'allgemein') }, mk(2, 'ai'), mk(3, 'ai')];
+  const t = buildTopics(fetched, [{ id: 'f-old', date: '2026-12-15', area: 'ai', perspectives: [] }], c, '2026-12-15');
+  assert.equal(t.filter((x) => x.area === 'ai').length, 1);
+  assert.equal(t.filter((x) => x.area === 'allgemein').length, 0);
+});
 test('merge: 5 Tage Archiv, Handpflege gewinnt', () => {
   const mk = (id, date, title = id) => ({ id, date, title, perspectives: [] });
   const out = merge({

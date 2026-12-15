@@ -113,12 +113,17 @@ export function buildTopics(fetched, existing, cfg, today) {
 
   const fresh = [];
   const perArea = {};
+  /* Tageslimit: schon heute übernommene Feed-Themen zählen mit (zwei Läufe pro Tag). */
+  for (const t of existing) if (t.date === today && String(t.id).startsWith('f-')) perArea[t.area] = (perArea[t.area] || 0) + 1;
+  const maxDay = cfg.maxPerAreaPerDay ?? Infinity;
+  const seen = new Set();
   for (const it of fetched) {
-    if (known.has(it.link)) continue;
+    if (known.has(it.link) || seen.has(it.link)) continue; /* ein Artikel nur in einem Bereich */
     if (isBlocked(it, cfg)) continue;
     if (it.published && daysBetween(it.published.slice(0, 10), today) > cfg.maxItemAgeDays) continue;
+    if ((perArea[it.area] || 0) >= maxDay) continue;
     perArea[it.area] = (perArea[it.area] || 0) + 1;
-    if (perArea[it.area] > cfg.maxNewPerArea) continue;
+    seen.add(it.link);
     fresh.push(it);
   }
 
@@ -177,8 +182,10 @@ async function main() {
       if (f.free !== true) { console.log(`- ${f.id}: übersprungen (nicht frei)`); continue; }
       try {
         const include = f.include ? new RegExp(f.include, 'iu') : null;
+        const exclude = f.exclude ? new RegExp(f.exclude, 'iu') : null;
         const items = (await fetchFeed(f))
           .filter((i) => !include || include.test(i.title + ' ' + i.summary))
+          .filter((i) => !exclude || !exclude.test(i.title))
           .filter((i) => !f.requireLink || /https?:\/\//.test(i.summary))
           .slice(0, f.limit || 4)
           .map((i) => ({ ...i, area: f.area, sub: f.sub, perspective: f.perspective, source: f.name }));

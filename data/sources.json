@@ -1,5 +1,5 @@
 {
- "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft.",
+ "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel.",
  "archiveDays": 5,
  "maxItemAgeDays": 3,
  "maxNewPerArea": 6,
@@ -106,7 +106,8 @@
    "area": "allgemein",
    "url": "https://www.theguardian.com/world/rss",
    "limit": 4,
-   "free": true
+   "free": true,
+   "exclude": "cartoon|quiz|crossword"
   },
   {
    "id": "guardian-ai",
@@ -115,7 +116,8 @@
    "area": "ai",
    "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
    "limit": 3,
-   "free": true
+   "free": true,
+   "exclude": "cartoon"
   },
   {
    "id": "openai",
@@ -179,5 +181,6 @@
    "requireLink": true,
    "_hinweis": "Vorlage: INSTANZ und USER ersetzen, enabled auf true setzen."
   }
- ]
+ ],
+ "maxPerAreaPerDay": 5
 }
