@@ -129,17 +129,6 @@
    "free": true
   },
   {
-   "id": "guardian-photo",
-   "name": "Guardian",
-   "perspective": "International",
-   "area": "kultur",
-   "url": "https://www.theguardian.com/artanddesign/photography/rss",
-   "limit": 3,
-   "free": true,
-   "verify": true,
-   "sub": "Fotografie"
-  },
-  {
    "id": "pitchfork",
    "name": "Pitchfork",
    "perspective": "Fachlich",
