@@ -9,7 +9,7 @@ Endliches Tagesbriefing als iPhone-PWA: 30 Minuten, dann „Du bist durch“. Va
 - Archiv: 5 Tage. Offline: zuletzt geladene Inhalte (Service Worker + localStorage).
 
 ## Inhalte pflegen
-- `data/manual.json`: von Hand gepflegte Themen (`seed: true` = Platzhalter mit Badge, bitte ersetzen).
+- `data/manual.json`: von Hand gepflegte Themen (aktuell leer, Beispiel im Feld `_hinweis`). Platzhalter (`seed: true`) werden nie angezeigt.
 - `data/sources.json`: Feeds, Blocklisten (Junge Freiheit, Tichys Einblick u. a.), Themenfilter (Wetter, Klima, Sport, Lotto), Paywall-Muster. Feeds mit `verify: true` sind ungeprüfte URLs.
 - `node tools/update.mjs` erzeugt `data/content.json` (`--offline` nur Handpflege). `node --test tools/update.test.mjs` führt die Tests aus.
 - `.github/workflows/update.yml` läuft morgens und abends (05:00/16:00 UTC) und committet `content.json`.
@@ -31,3 +31,9 @@ Einzelne Konten laufen wie normale Feeds in `data/sources.json`, nur die ausgew�
 - Mastodon: `https://<instanz>/@<name>.rss`
 
 Vorlagen mit `enabled: false` sind schon eingetragen. Handle eintragen, `enabled` auf `true`, Perspektive und Bereich setzen. Mit `requireLink: true` erscheinen nur Posts mit Link auf einen Artikel. X hat keine freien Feeds und ist nicht angebunden.
+
+## Bewertung (👍/👎)
+An jedem Thema gibt es 👍 und 👎. Die Wahl gilt für die **Quelle** der gerade gewählten Perspektive und liegt nur lokal auf dem Gerät (`localStorage`, bleibt über Tage erhalten, wird von „Heute zurücksetzen“ nicht gelöscht):
+- 👍: Karten dieser Quelle erscheinen im Bereich weiter oben.
+- 👎 → „Weniger davon“: höchstens eine Karte dieser Quelle pro Bereich, ganz unten.
+- 👎 → „Nicht mehr zeigen“: Quelle wird ausgeblendet. Einstellungen → „Deine Auswahl“ macht das rückgängig.

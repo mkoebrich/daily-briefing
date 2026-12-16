@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.1.0';
+  var APP_VERSION = '1.2.0';
   var BUDGET_MS = 30 * 60 * 1000;
   var STATE_KEY = 'briefing.state.v1';
   var CONTENT_KEY = 'briefing.content.v1';
@@ -18,13 +18,15 @@
   ];
   var PERSPECTIVES = ['Mitte', 'Konservativ', 'Links', 'Fachlich', 'International'];
   var THEME_KEY = 'briefing.theme';
+  var PREFS_KEY = 'briefing.prefs.v1';
+  var MAX_VOTES = 300;
   var BG_LABEL = { analyse: 'Lesenswerte Analyse', essay: 'Essay' };
 
   var $ = function (id) { return document.getElementById(id); };
   var els = {
     date: $('date'), reset: $('reset'), timer: document.querySelector('.timer'),
     top: $('top'), gear: $('gear'), chips: $('chips'), settings: $('settings'), setClose: $('set-close'),
-    theme: $('theme'), ver: $('ver'), gen: $('gen'),
+    theme: $('theme'), ver: $('ver'), gen: $('gen'), prefsList: $('prefs-list'),
     clock: $('clock'), bar: $('bar'), barwrap: $('barwrap'), note: $('note'),
     nav: $('nav'), status: $('status'), content: $('content'), done: $('done')
   };
@@ -34,6 +36,7 @@
   var filter = null;
   var content = { topics: [], generated: null };
   var state = loadState();
+  var prefs = loadPrefs();
   var tickTimer = null;
   var lastTick = null;
   var lastFetch = 0;
@@ -74,6 +77,31 @@
   }
   function saveState() {
     try { localStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) { /* voll/privat */ }
+  }
+  /* ---------- Vorlieben (bleiben über Tage erhalten, nur lokal) ---------- */
+  function loadPrefs() {
+    try {
+      var p = JSON.parse(localStorage.getItem(PREFS_KEY));
+      if (p && p.sources && p.votes) return p;
+    } catch (e) { /* ignorieren */ }
+    return { sources: {}, votes: {} };
+  }
+  function savePrefs() {
+    var keys = Object.keys(prefs.votes);
+    while (keys.length > MAX_VOTES) delete prefs.votes[keys.shift()];
+    try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (e) { /* voll/privat */ }
+  }
+  /* srcPref liest nur; srcEdit legt bei Bedarf einen Eintrag an. */
+  function srcPref(name) {
+    return Object.prototype.hasOwnProperty.call(prefs.sources, name) ? prefs.sources[name] : { up: 0, level: 'normal' };
+  }
+  function srcEdit(name) {
+    if (!Object.prototype.hasOwnProperty.call(prefs.sources, name)) prefs.sources[name] = { up: 0, level: 'normal' };
+    return prefs.sources[name];
+  }
+  function srcScore(name) {
+    var s = srcPref(name);
+    return s.level === 'less' ? -1 : Math.min(s.up, 3);
   }
   function isDone() { return state.usedMs >= BUDGET_MS; }
 
@@ -135,10 +163,23 @@
     return out;
   }
 
+  /* Ausgeblendete Quellen (👎 „nicht mehr zeigen“) fallen heraus. Ohne Quelle bleibt kein Tab und keine Karte. */
+  function visiblePerspectives(topic) {
+    return validPerspectives(topic).filter(function (p) { return srcPref(p.source).level !== 'muted'; });
+  }
+  function cardScore(t) {
+    var m = -9;
+    visiblePerspectives(t).forEach(function (p) { m = Math.max(m, srcScore(p.source)); });
+    return m;
+  }
+  function lessOnly(t) {
+    return visiblePerspectives(t).every(function (p) { return srcPref(p.source).level === 'less'; });
+  }
+
   function usableTopics() {
     return (content.topics || []).filter(function (t) {
       if (t && t.area === 'kulturwiss') t.area = 'kultur'; /* alte Daten */
-      return t && t.id && t.title && t.date && validPerspectives(t).length > 0;
+      return t && t.id && t.title && t.date && !t.seed && visiblePerspectives(t).length > 0;
     });
   }
 
@@ -151,15 +192,31 @@
     return dates.length ? dates[dates.length - 1] : today;
   }
 
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  function thumbBtn(dir, pressed) {
+    var b = el('button', 'thumb ' + dir);
+    b.type = 'button';
+    b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+    b.setAttribute('aria-label', dir === 'up' ? 'Daumen hoch: gefällt mir' : 'Daumen runter: weniger oder gar nicht mehr');
+    var svg = document.createElementNS(SVG_NS, 'svg');
+    ['viewBox:0 0 24 24', 'width:20', 'height:20', 'fill:none', 'stroke:currentColor', 'stroke-width:1.8', 'stroke-linecap:round', 'stroke-linejoin:round', 'aria-hidden:true']
+      .forEach(function (kv) { var i = kv.indexOf(':'); svg.setAttribute(kv.slice(0, i), kv.slice(i + 1)); });
+    var path = document.createElementNS(SVG_NS, 'path');
+    path.setAttribute('d', 'M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3');
+    svg.appendChild(path);
+    b.appendChild(svg);
+    return b;
+  }
+
   function buildCard(topic, areaId, tagLabel) {
-    var persp = validPerspectives(topic);
+    var persp = visiblePerspectives(topic);
+    var cur = persp[0];
     var read = state.read.indexOf(topic.id) >= 0;
     var card = el('article', 'card' + (read ? ' read' : ''));
 
     var tags = el('div', 'tags');
     tags.appendChild(el('span', 'tag a-' + areaId, tagLabel));
     if (topic.sub) tags.appendChild(el('span', 'tag sub', topic.sub));
-    if (topic.seed) tags.appendChild(el('span', 'tag seed', 'Platzhalter'));
     card.appendChild(tags);
     card.appendChild(el('h2', 'hd', topic.title));
 
@@ -169,6 +226,7 @@
     link.rel = 'noopener noreferrer';
 
     function show(p) {
+      cur = p;
       panel.textContent = '';
       panel.appendChild(el('div', null, p.text));
       panel.appendChild(el('div', 'who', 'Quelle: ' + p.source + ' · ' + p.p));
@@ -199,7 +257,46 @@
 
     var actions = el('div', 'actions');
     actions.appendChild(link);
-    var rb = el('button', null, read ? 'Gelesen ✓' : 'Als gelesen markieren');
+    var vote = prefs.votes[topic.id];
+    var thumbs = el('div', 'thumbs');
+    var up = thumbBtn('up', vote === 'up');
+    var down = thumbBtn('down', vote === 'down');
+    thumbs.appendChild(up);
+    thumbs.appendChild(down);
+    actions.appendChild(thumbs);
+    var choice = null;
+    up.addEventListener('click', function () {
+      var sp = srcEdit(cur.source);
+      var v = prefs.votes[topic.id];
+      if (v === 'up') { delete prefs.votes[topic.id]; sp.up = Math.max(0, sp.up - 1); }
+      else { prefs.votes[topic.id] = 'up'; sp.up += 1; if (sp.level === 'less') sp.level = 'normal'; }
+      savePrefs();
+      renderContent();
+    });
+    down.addEventListener('click', function () {
+      if (choice) { choice.remove(); choice = null; return; }
+      choice = el('div', 'choice');
+      choice.appendChild(el('div', 'src', 'Quelle: ' + cur.source));
+      [['Weniger davon', 'less'], ['Nicht mehr zeigen', 'muted']].forEach(function (o) {
+        var b = el('button', null, o[0]);
+        b.type = 'button';
+        b.addEventListener('click', function () {
+          var sp = srcEdit(cur.source);
+          if (prefs.votes[topic.id] === 'up') sp.up = Math.max(0, sp.up - 1);
+          sp.level = o[1];
+          prefs.votes[topic.id] = 'down';
+          savePrefs();
+          renderContent();
+        });
+        choice.appendChild(b);
+      });
+      var cancel = el('button', null, 'Abbrechen');
+      cancel.type = 'button';
+      cancel.addEventListener('click', function () { choice.remove(); choice = null; });
+      choice.appendChild(cancel);
+      card.appendChild(choice);
+    });
+    var rb = el('button', null, read ? 'Gelesen ✓' : 'Als gelesen');
     rb.type = 'button';
     rb.setAttribute('aria-pressed', read ? 'true' : 'false');
     rb.addEventListener('click', function () {
@@ -221,6 +318,17 @@
     AREAS.forEach(function (a) {
       if (filter && filter !== a.id) return;
       var list = dayTopics.filter(function (t) { return t.area === a.id && t.kind !== 'background'; });
+      /* Beliebtes zuerst, „weniger“-Quellen ans Ende und höchstens eine Karte pro Bereich. */
+      list = list.map(function (t, i) { return { t: t, i: i, s: cardScore(t) }; })
+        .sort(function (x, y) { return (y.s - x.s) || (x.i - y.i); })
+        .map(function (x) { return x.t; });
+      var lessSeen = false;
+      list = list.filter(function (t) {
+        if (!lessOnly(t)) return true;
+        if (lessSeen) return false;
+        lessSeen = true;
+        return true;
+      });
       if (!list.length) return;
       frag.appendChild(el('div', 'sec', a.name));
       list.forEach(function (t) {
@@ -308,6 +416,29 @@
     });
   }
 
+  var LEVEL_LABEL = { less: 'weniger', muted: 'ausgeblendet' };
+  function renderPrefs() {
+    els.prefsList.textContent = '';
+    var names = Object.keys(prefs.sources).filter(function (n) {
+      var s = prefs.sources[n];
+      return s.level !== 'normal' || s.up > 0;
+    }).sort();
+    if (!names.length) {
+      els.prefsList.appendChild(el('div', 'src', 'Noch keine Auswahl. Mit 👍 und 👎 an den Themen legst du fest, was du öfter oder seltener siehst.'));
+      return;
+    }
+    names.forEach(function (n) {
+      var s = prefs.sources[n];
+      var row = el('div', 'pref-row');
+      row.appendChild(el('span', null, n + ' · ' + (s.level !== 'normal' ? LEVEL_LABEL[s.level] : 'gefällt (' + s.up + ')')));
+      var b = el('button', null, 'Zurücksetzen');
+      b.type = 'button';
+      b.addEventListener('click', function () { delete prefs.sources[n]; savePrefs(); renderAll(); });
+      row.appendChild(b);
+      els.prefsList.appendChild(row);
+    });
+  }
+
   function applyTheme(mode) {
     var root = document.documentElement;
     if (mode === 'light' || mode === 'dark') root.setAttribute('data-theme', mode); else root.removeAttribute('data-theme');
@@ -343,6 +474,7 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-view') === navView ? 'true' : 'false');
     });
     if (inSettings) {
+      renderPrefs();
       els.ver.textContent = APP_VERSION;
       els.gen.textContent = content.generated ? new Date(content.generated).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : '–';
     }

@@ -75,6 +75,15 @@ test('Tageslimit pro Bereich und kein Artikel in zwei Bereichen', () => {
   assert.equal(t.filter((x) => x.area === 'ai').length, 1);
   assert.equal(t.filter((x) => x.area === 'allgemein').length, 0);
 });
+test('Platzhalter (seed) werden nie übernommen, Hintergrund: höchstens 1 pro Tag und Typ', () => {
+  const mk = (n) => ({ title: 'Essay ' + n, area: 'allgemein', kind: 'background', bg: 'essay', perspective: 'Fachlich', link: 'https://x.de/e' + n, source: 'A', summary: '' });
+  const t = buildTopics([mk(1), mk(2)], [], cfg, '2026-12-15');
+  assert.equal(t.length, 1);
+  assert.equal(t[0].kind, 'background');
+  assert.equal(t[0].bg, 'essay');
+  const out = merge({ manual: [{ id: 's', date: '2026-12-15', seed: true, perspectives: [] }], previous: [], fresh: t, today: '2026-12-15', archiveDays: 5 });
+  assert.equal(out.length, 1);
+});
 test('merge: 5 Tage Archiv, Handpflege gewinnt', () => {
   const mk = (id, date, title = id) => ({ id, date, title, perspectives: [] });
   const out = merge({

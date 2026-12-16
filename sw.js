@@ -1,5 +1,5 @@
 /* Service Worker: App-Shell offline, Inhalte zuletzt geladener Stand. */
-var VERSION = 'briefing-v2';
+var VERSION = 'briefing-v3';
 var SHELL = [
   './', 'index.html', 'app.css', 'app.js', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'data/content.json'

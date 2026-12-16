@@ -181,6 +181,30 @@
    "verify": true,
    "requireLink": true,
    "include": "\\b(KI|Künstliche Intelligenz|AI|Algorithmus|Algorithmen|Chatbot|ChatGPT|OpenAI)\\b"
+  },
+  {
+   "id": "aeon-essay",
+   "name": "Aeon",
+   "perspective": "Fachlich",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "essay",
+   "url": "https://aeon.co/feed.rss",
+   "limit": 1,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "guardian-longread",
+   "name": "Guardian Long Read",
+   "perspective": "International",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "url": "https://www.theguardian.com/news/series/the-long-read/rss",
+   "limit": 1,
+   "free": true,
+   "verify": true
   }
  ],
  "maxPerAreaPerDay": 5

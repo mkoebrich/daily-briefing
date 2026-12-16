@@ -90,10 +90,11 @@ export function tokens(s) {
 export function cluster(items) {
   const groups = [];
   for (const it of items) {
+    if (it.kind === 'background') { groups.push({ area: it.area, tokens: new Set(), members: [it] }); continue; } /* Hintergrund nie bündeln */
     const tk = tokens(it.title);
     let hit = null;
     for (const g of groups) {
-      if (g.area !== it.area || g.members.some((m) => m.perspective === it.perspective)) continue;
+      if (g.members[0].kind === 'background' || g.area !== it.area || g.members.some((m) => m.perspective === it.perspective)) continue;
       let shared = 0;
       for (const t of tk) if (g.tokens.has(t)) shared++;
       if (shared >= 2) { hit = g; break; }
@@ -114,15 +115,16 @@ export function buildTopics(fetched, existing, cfg, today) {
   const fresh = [];
   const perArea = {};
   /* Tageslimit: schon heute übernommene Feed-Themen zählen mit (zwei Läufe pro Tag). */
-  for (const t of existing) if (t.date === today && String(t.id).startsWith('f-')) perArea[t.area] = (perArea[t.area] || 0) + 1;
-  const maxDay = cfg.maxPerAreaPerDay ?? Infinity;
+  const keyOf = (x) => (x.kind === 'background' ? 'bg:' + x.bg : x.area);
+  for (const t of existing) if (t.date === today && String(t.id).startsWith('f-')) perArea[keyOf(t)] = (perArea[keyOf(t)] || 0) + 1;
+  const maxDay = (key) => (key.startsWith('bg:') ? 1 : cfg.maxPerAreaPerDay ?? Infinity);
   const seen = new Set();
   for (const it of fetched) {
     if (known.has(it.link) || seen.has(it.link)) continue; /* ein Artikel nur in einem Bereich */
     if (isBlocked(it, cfg)) continue;
     if (it.published && daysBetween(it.published.slice(0, 10), today) > cfg.maxItemAgeDays) continue;
-    if ((perArea[it.area] || 0) >= maxDay) continue;
-    perArea[it.area] = (perArea[it.area] || 0) + 1;
+    if ((perArea[keyOf(it)] || 0) >= maxDay(keyOf(it))) continue;
+    perArea[keyOf(it)] = (perArea[keyOf(it)] || 0) + 1;
     seen.add(it.link);
     fresh.push(it);
   }
@@ -133,7 +135,8 @@ export function buildTopics(fetched, existing, cfg, today) {
       id: 'f-' + shortId(g.area + members[0].link),
       date: today,
       area: g.area,
-      kind: 'topic',
+      kind: members[0].kind === 'background' ? 'background' : 'topic',
+      ...(members[0].kind === 'background' ? { bg: members[0].bg } : {}),
       ...(members[0].sub ? { sub: members[0].sub } : {}),
       title: members[0].title,
       perspectives: members.map((m) => ({
@@ -148,6 +151,7 @@ export function merge({ manual, previous, fresh, today, archiveDays }) {
   /* Reihenfolge: bisherige Feed-Themen, neue Feed-Themen, dann Handpflege (gewinnt bei gleicher id). */
   for (const t of [...previous, ...fresh, ...manual]) byId.set(t.id, t);
   return [...byId.values()]
+    .filter((t) => !t.seed) /* Platzhalter nie im Betrieb */
     .filter((t) => t.date && daysBetween(t.date, today) >= 0 && daysBetween(t.date, today) < archiveDays)
     .sort((a, b) => b.date.localeCompare(a.date));
 }
@@ -188,7 +192,7 @@ async function main() {
           .filter((i) => !exclude || !exclude.test(i.title))
           .filter((i) => !f.requireLink || /https?:\/\//.test(i.summary))
           .slice(0, f.limit || 4)
-          .map((i) => ({ ...i, area: f.area, sub: f.sub, perspective: f.perspective, source: f.name }));
+          .map((i) => ({ ...i, area: f.area, sub: f.sub, kind: f.kind, bg: f.bg, perspective: f.perspective, source: f.name }));
         console.log(`- ${f.id}: ${items.length} Einträge`);
         fetched.push(...items);
       } catch (e) {
