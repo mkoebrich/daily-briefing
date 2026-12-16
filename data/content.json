@@ -1,7 +1,233 @@
 {
- "generated": "2026-12-15T20:22:01.935Z",
- "today": "2026-12-15",
+ "generated": "2026-12-16T03:41:30.924Z",
+ "today": "2026-12-16",
  "topics": [
+  {
+   "id": "f-230480587e",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
+     "published": "2026-12-16T01:32:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bc7986e872",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+     "published": "2026-12-16T00:26:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-eb1d4bf0e1",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+     "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+     "published": "2026-12-15T16:06:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-18923fab6b",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Am Rand des G20-Gipfels: Sie schütteln sich wieder die Hände",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Indien/!6238722/",
+     "text": "Erst setzte Trump Indien mit Zöllen unter Druck, nun einigen sich beide auf einen Handelsdeal. Indiens Abkommen mit der EU reicht aber deutlich weiter. mehr...",
+     "published": "2026-12-15T18:55:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e82968e885",
+   "date": "2026-12-16",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Eisbären Berlin ziehen erstmals in CHL-Halbfinale ein",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/sport/beitrag/2026/12/eishockey-champions-hockey-league-pardubice-eisbaeren-berlin.html",
+     "text": "Eisbären Berlin ziehen erstmals in CHL-Halbfinale ein",
+     "published": "2026-12-15T21:29:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0900e9f978",
+   "date": "2026-12-16",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "BR Volleys ziehen gegen Lüneburg ins Pokalfinale ein",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/sport/beitrag/2026/12/volleyball-dvv-pokal-halbfinale-lueneburg-br-volleys.html",
+     "text": "BR Volleys ziehen gegen Lüneburg ins Pokalfinale ein",
+     "published": "2026-12-15T20:57:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-af600d4764",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+     "text": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
+     "published": "2026-12-15T05:00:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2da8d70df5",
+   "date": "2026-12-16",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+     "text": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at …",
+     "published": "2026-12-15T21:42:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c76b556243",
+   "date": "2026-12-16",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Did ChatGPT help plan a school shooting? – podcast",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+     "text": "Jesse van Rootselaar, 18, killed eight people in Tumbler Ridge. She had been speaking to ChatGPT for more than a year. Leyland Cecco and Michael Safi report In February, Leyland Cecco, the Guardian’s senior Canada correspondent, travelled to the small Rocky Mountains town of Tumbler Ridge after a …",
+     "published": "2026-12-16T03:00:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7f25d8c52d",
+   "date": "2026-12-16",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Charli XCX Shortlisted for 2027 Oscars",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
+     "text": "She’ll vie with the Decemberists, Damon Albarn, and, predictably, Taylor Swift for a Best Original Song nod",
+     "published": "2026-12-15T21:12:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-413b2d7f68",
+   "date": "2026-12-16",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“ Robert Heinrich …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117790581974821639",
+     "text": "Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“ Robert Heinrich vom Digitalministerium sieht große Chancen für Gesundheits-KI. Er fordert besser nutzbare Daten und mehr Rechenleistung. https://www.",
+     "published": "2026-12-15T13:34:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ee2c8aa486",
+   "date": "2026-12-16",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt Forscher der …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117790578038221128",
+     "text": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich. https://www.",
+     "published": "2026-12-15T13:33:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b51b6c16ef",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "essay",
+   "title": "Structural limits",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+     "text": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
+     "published": "2026-12-15T11:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a9da02908a",
+   "date": "2026-12-16",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "Summer at grief camp: could 140 bereaved kids help me to finally process my father’s death?",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death",
+     "text": "I flew thousands of miles across the Atlantic under the guise of a write-up, in the hopes that – akin to couples who conceive to evade divorce – a child might fix me The crime issue of the Long Read magazine is out now. Click here to order The story begins, predictably, with a dead body.",
+     "published": "2026-12-15T05:00:11.000Z"
+    }
+   ]
+  },
   {
    "id": "f-a0c45b2ffb",
    "date": "2026-12-15",
