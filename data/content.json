@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:41:30.924Z",
+ "generated": "2026-12-16T15:42:08.789Z",
  "today": "2026-12-16",
  "topics": [
   {
@@ -225,6 +225,134 @@
      "url": "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death",
      "text": "I flew thousands of miles across the Atlantic under the guise of a write-up, in the hopes that – akin to couples who conceive to evade divorce – a child might fix me The crime issue of the Long Read magazine is out now. Click here to order The story begins, predictably, with a dead body.",
      "published": "2026-12-15T05:00:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-d1a4296ca1",
+   "date": "2026-12-16",
+   "area": "ai",
+   "kind": "topic",
+   "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
+     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+     "published": "2026-12-16T09:54:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-d8a39d53a2",
+   "date": "2026-12-16",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Bald einzige Saturn-Filiale in Deutschland am Alexanderplatz",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/elektronikmarktkette-saturn-verschwindet-filialen-berlin.html",
+     "text": "Bald einzige Saturn-Filiale in Deutschland am Alexanderplatz",
+     "published": "2026-12-16T15:36:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-adbf98580f",
+   "date": "2026-12-16",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Frauen in Berlin verdienen zehn Prozent weniger als Männer",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-brandenburg-frauen-maenner-gehalt-gender-pay-gap.html",
+     "text": "Frauen verdienen in Berlin und Brandenburg immer noch weniger als Männer. Es gibt aber Unterschiede je nach Bundesland, Qualifikation und Alter.",
+     "published": "2026-12-16T15:35:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0ca6308ac0",
+   "date": "2026-12-16",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Marode Kanäle: Spremberger Straße in Döbern einspurig gesperrt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/brandenburg-doebern-landstrasse-gehwege-sperrung.html",
+     "text": "Marode Kanäle: Spremberger Straße in Döbern einspurig gesperrt",
+     "published": "2026-12-16T15:29:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0f60703054",
+   "date": "2026-12-16",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
+     "text": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
+     "published": "2026-12-16T14:48:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-536f118b39",
+   "date": "2026-12-16",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Twisted Teens Plot 2027 European Tour",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/twisted-teens-plot-2027-european-tour/",
+     "text": "New Orleans’ hardest-working garage rockers hit the road again in early June",
+     "published": "2026-12-16T13:47:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-6c7500e746",
+   "date": "2026-12-16",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
+     "text": "Bonanza bonus album Lost Demos is out now after being gifted to concert attendees via USB sticks",
+     "published": "2026-12-16T10:56:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0581c48b12",
+   "date": "2026-12-16",
+   "area": "musik",
+   "kind": "topic",
+   "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
+     "text": "The latest five-star record in an incredible run expands the Irish band’s sound with synths and eerie atmospherics that flesh out their haunting dystopian world • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of …",
+     "published": "2026-12-16T14:00:42.000Z"
     }
    ]
   },
