@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:20:25.226Z",
+ "generated": "2026-12-17T20:06:56.244Z",
  "today": "2026-12-17",
  "topics": [
   {
@@ -353,6 +353,54 @@
      "url": "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
      "text": "How do you take an industrial behemoth out of action? And how do you keep out the people desperate for a last look inside? The crime issue of the Long Read magazine is out now.",
      "published": "2026-12-17T05:00:06.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3df53e19e9",
+   "date": "2026-12-17",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Gedenken an KZ-Überlebende Kolinka: Enkel bleibt aus Protest der Trauerfeier fern",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Gedenken-an-KZ-Ueberlebende-Kolinka/!6239455/",
+     "text": "Frankreich nimmt Abschied von der Holocaust-Überlebenden Ginette Kolinka. Die Anwesenheit rechtspopulistischer Politiker überschattet die Gedenkfeier. mehr...",
+     "published": "2026-12-17T13:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-af895a2dfd",
+   "date": "2026-12-17",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
+     "text": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
+     "published": "2026-12-17T17:31:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a728e24d36",
+   "date": "2026-12-17",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Aphex Twin’s Authorized Biography Coming Next Year",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
+     "text": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
+     "published": "2026-12-17T17:17:49.000Z"
     }
    ]
   },
