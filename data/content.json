@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:52:37.046Z",
+ "generated": "2026-12-18T20:13:34.413Z",
  "today": "2026-12-18",
  "topics": [
   {
@@ -304,6 +304,87 @@
      "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast",
      "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the Long Read editors.",
      "published": "2026-12-18T05:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-6de16ae985",
+   "date": "2026-12-18",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Ausstellung „The Atomic Age“ Barcelona: Darunter liegen strahlende Trümmer",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Diese-Ausstellung-in-Barcelona-zeigt-wie-das-Atomzeitalter-die-Zivilisation-veraendert-hat/!6239296/",
+     "text": "In einer großen Ausstellung fächert das Centre de Cultura Contemporània in Barcelona den zivilisatorischen Wandel des Atomzeitalters auf. mehr...",
+     "published": "2026-12-18T15:10:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-aee87ae8f1",
+   "date": "2026-12-18",
+   "area": "musik",
+   "kind": "topic",
+   "title": "MIKE Announces New Album Hang in There, It Gets Worse",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/mike-announces-new-album-hang-in-there-it-gets-worse/",
+     "text": "He also has a new song out with Max B",
+     "published": "2026-12-18T15:01:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ddd6519873",
+   "date": "2026-12-18",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
+     "text": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake",
+     "published": "2026-12-18T14:16:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ab6ca43929",
+   "date": "2026-12-18",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
+     "text": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
+     "published": "2026-12-18T12:53:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-059ae3d732",
+   "date": "2026-12-18",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "essay",
+   "title": "Doulas at the threshold",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+     "text": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
+     "published": "2026-12-18T11:00:00.000Z"
     }
    ]
   },
