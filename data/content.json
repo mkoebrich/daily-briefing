@@ -1,7 +1,279 @@
 {
- "generated": "2026-12-18T20:13:34.413Z",
- "today": "2026-12-18",
+ "generated": "2026-12-19T10:23:21.091Z",
+ "today": "2026-12-19",
  "topics": [
+  {
+   "id": "f-ace2bf62e3",
+   "date": "2026-12-19",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+     "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+     "published": "2026-12-19T08:21:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7e3ec33c8d",
+   "date": "2026-12-19",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Bundesrat will AfD-Verbot prüfen lassen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703910.html",
+     "text": "Bundesrat will AfD-Verbot prüfen lassen",
+     "published": "2026-12-18T21:11:37.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e8da24610d",
+   "date": "2026-12-19",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "\"An halbseitiger Schranke passiert\", Sabine Loeprick, RBB, zum Zugunfall zwischen ICE-Zug und Pkw mit zwei Toten",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1704030.html",
+     "text": "\"An halbseitiger Schranke passiert\", Sabine Loeprick, RBB, zum Zugunfall zwischen ICE-Zug und Pkw mit zwei Toten",
+     "published": "2026-12-19T10:13:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-8dbb8f1755",
+   "date": "2026-12-19",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Nach Mord an Chef eines US-Krankenversicherers muss Luigi Mangione mehr als 35 Jahre ins Gefängnis",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1703976.html",
+     "text": "Nach Mord an Chef eines US-Krankenversicherers muss Luigi Mangione mehr als 35 Jahre ins Gefängnis",
+     "published": "2026-12-19T08:20:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5de7ebbc05",
+   "date": "2026-12-19",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Siegmund lädt zum Kaffeeklatsch: Was man mit Kuchen alles machen kann",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Siegmund-laedt-zum-Kaffeeklatsch/!6236294/",
+     "text": "Der Regierungschef von Sachsen-Anhalt streckt der Opposition die Hand aus, artige Deutsche schütteln sie. Doch das neue Normal müsste anders aussehen. mehr...",
+     "published": "2026-12-19T09:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5e22abb9dd",
+   "date": "2026-12-19",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Eishockey: Eisbären siegen gegen Nürnberg",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-nuernberg-ice-tigers.html",
+     "text": "Eishockey: Eisbären siegen gegen Nürnberg",
+     "published": "2026-12-19T10:17:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-01aeb8660a",
+   "date": "2026-12-19",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Mensch auf Firmengelände in Berlin durch mehrere Schüsse schwer verletzt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-charlottenburg-schuesse-firmengelaende-schwerverletzter.html",
+     "text": "Mensch auf Firmengelände in Berlin durch mehrere Schüsse schwer verletzt",
+     "published": "2026-12-19T08:48:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f7c1c52e27",
+   "date": "2026-12-19",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Cornelia Kalk über den Mord an ihrer Tochter: \"Mich treibt um, was wir tun können, damit so etwas nicht wieder passiert\"",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/interview-cornelia-kalk-mutter-leni-tod.html",
+     "text": "Vier Monate nach der tödlichen Gewalttat an der Docemus-Schule in Gosen Neu-Zittau spricht Cornelia Kalk über den Verlust ihrer Tochter Leni. Sie berichtet von der Unterstützung nach der Tat und fordert den Mord nicht als Beziehungstat, sondern als Femizid zu bezeichnen.",
+     "published": "2026-12-19T07:53:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f7deeb71cd",
+   "date": "2026-12-19",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "No Angels-Konzertkritik: \"Let It Snow\" um jeden Preis",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/berlin-no-angels-weihnachtskonzert-uber-arena-lucy-diakovska.html",
+     "text": "Für ein einziges exklusives Weihnachtskonzert in diesem Jahr sind die No Angels am Freitagabend in Berlin angetreten, um auch den letzten Weihnachtsmuffel in Stimmung zu versetzen. Geklappt hat das nicht bei allen.",
+     "published": "2026-12-19T07:27:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c33aec417f",
+   "date": "2026-12-19",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "text": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind.",
+     "published": "2026-12-18T19:37:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c2fb08c6f2",
+   "date": "2026-12-19",
+   "area": "ai",
+   "kind": "topic",
+   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+     "text": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I just resigned from Google, where I led the interpretability team.",
+     "published": "2026-12-18T19:38:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-810214273b",
+   "date": "2026-12-19",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Christmas: never as starry as advertised | Brief letters",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+     "text": "Seasonal advertising | Labour and growth | Towns and bands | A good education Christmas attractions that don’t match their billing may seem modern ( ‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold, 16 December ), but surely they’re as old as Christmas itself.",
+     "published": "2026-12-18T17:34:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-99170e1b07",
+   "date": "2026-12-19",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/human-oversight-of-ai-research",
+     "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+     "published": "2026-12-18T11:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-da74d36d12",
+   "date": "2026-12-19",
+   "area": "ai",
+   "kind": "topic",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui",
+     "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+     "published": "2026-12-18T08:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b5c769fc8b",
+   "date": "2026-12-19",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/lou-reed-to-posthumously-join-songwriters-hall-of-fame/",
+     "text": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year",
+     "published": "2026-12-18T20:46:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ad9de6e675",
+   "date": "2026-12-19",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+     "text": "Festive hit has reached No 1 after 53 years, thanks to a new version featuring CMAT, recorded for Amazon, a week before the Christmas No 1 is announced Elton John has broken Kate Bush’s record for the longest ever path to the UK No 1 spot.",
+     "published": "2026-12-18T18:04:12.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7f078fde64",
+   "date": "2026-12-19",
+   "area": "musik",
+   "kind": "topic",
+   "title": "‘My favourite didn’t make the list!’ Our music experts on the Guardian’s 50 best albums of 2026 – as it happened",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/live/2026/dec/17/the-50-best-albums-of-2026-laura-snapes-ben-beaumont-thomas-and-alexis-petridis-answer-your-questions",
+     "text": "From how the list is made to what to buy the music lover in your life, Laura Snapes, Ben Beaumont-Thomas and Alexis Petridis answered your questions. mulldoon84 asks : In pulling together the list, have you used the same methodology for the last few years? What – if anything – has changed?",
+     "published": "2026-12-18T17:45:51.000Z"
+    }
+   ]
+  },
   {
    "id": "f-2af09568c1",
    "date": "2026-12-18",
