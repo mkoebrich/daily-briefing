@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:29:51.764Z",
+ "generated": "2026-12-20T19:41:21.235Z",
  "today": "2026-12-20",
  "topics": [
   {
@@ -255,6 +255,70 @@
      "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
      "text": "The Merry Christmas Everyone hitmaker busts out the Stones at parties and is moved to tears by Tina Turner, but which folk song mirrors his parents’ lives? The first song I fell in love with House of the Rising Sun by the Animals.",
      "published": "2026-12-20T09:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-befb6fe537",
+   "date": "2026-12-20",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Erinnerungskultur und Nationalismus: Vergessensweltmeister",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Erinnerungskultur-und-Nationalismus/!6239855/",
+     "text": "Rechte Schlussstrichforderungen treffen auf linke Abgesänge auf die Erinnerungskultur: Über hilflose Antworten und Vergangenheitsverdrängung. mehr...",
+     "published": "2026-12-20T13:59:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-cee508d347",
+   "date": "2026-12-20",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Zwischen KI und Traditionskunst: Wie das Neue in die Welt kommt",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Zwischen-KI-und-Traditionskunst/!6236224/",
+     "text": "Abstraktes auf Fotopapier und chilenisches Design aus besseren Zeiten, während die KI im Überfluss heraushaut: Ausstellungen in Frankfurt im Dezember. mehr...",
+     "published": "2026-12-20T12:49:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ef858042fd",
+   "date": "2026-12-20",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Kendrick Lamar’s Movie with the South Park Guys Is No More",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
+     "text": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker",
+     "published": "2026-12-20T17:42:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f87ed282a3",
+   "date": "2026-12-20",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Watch Charli XCX Play the Last SNL of the Year",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
+     "text": "With Dev Hynes on cello",
+     "published": "2026-12-20T14:40:54.000Z"
     }
    ]
   },
