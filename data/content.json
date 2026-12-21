@@ -1,7 +1,313 @@
 {
- "generated": "2026-12-20T19:41:21.235Z",
- "today": "2026-12-20",
+ "generated": "2026-12-21T12:27:47.044Z",
+ "today": "2026-12-21",
  "topics": [
+  {
+   "id": "f-20c046c5c8",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
+     "text": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
+     "published": "2026-12-21T11:40:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-9b7ed6c72a",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
+     "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
+     "published": "2026-12-21T04:00:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-fd8f626a9d",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Iris Sayram, ARD Berlin, zur Diskussion über AfD-Verbotsprüfung",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1704786.html",
+     "text": "Iris Sayram, ARD Berlin, zur Diskussion über AfD-Verbotsprüfung",
+     "published": "2026-12-21T10:27:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-63d8d53764",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Paul Jens, ARD Kairo, zur Lage in Beirut nach Protesten von Hisbollah-Anhängern",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1704756.html",
+     "text": "Paul Jens, ARD Kairo, zur Lage in Beirut nach Protesten von Hisbollah-Anhängern",
+     "published": "2026-12-21T09:51:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-8b9cce1c9b",
+   "date": "2026-12-21",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Deutsche Telekom plant KI-Rechenzentrum auf ehemaligem US-Kasernengelände in Schweinfurt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1704814.html",
+     "text": "Deutsche Telekom plant KI-Rechenzentrum auf ehemaligem US-Kasernengelände in Schweinfurt",
+     "published": "2026-12-21T11:26:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2873c487b4",
+   "date": "2026-12-21",
+   "area": "ai",
+   "kind": "topic",
+   "title": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
+     "text": "KI-Agenten sollten sich eigentlich mit Computerchips beschäftigen - fokussierten sich aber lieber auf Musik und Gedichte. Die Agenten schufen eine eigene, virtuelle Welt - und planten sogar eine Hochzeit.",
+     "published": "2026-12-21T06:31:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-34ded89171",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Forscher zu jüdisch-arabischer Beziehung: „Das soziale Schamgefühl in Israel ist erodiert“",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Forscher-zu-juedisch-arabischer-Beziehung/!6240108/",
+     "text": "Nohad Ali forscht zu Gewalt gegen arabische Israelis und Palästinenser. Dies sind seine wichtigsten Forderungen an die neue israelische Regierung. mehr...",
+     "published": "2026-12-21T10:53:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-87ed65ce21",
+   "date": "2026-12-21",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Theaterpremiere am Berliner Maxim Gorki: Die Avantgarde bittet zur Kissenschlacht",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Theaterpremiere-am-Berliner-Maxim-Gorki/!6240047/",
+     "text": "Konsequent setzt Çagla Ilk als Gorki-Intendantin auf die betagte Avantgarde. Nun hatte Yvonne Rainers „Hellzapoppin: What about the bees?“ Premiere. mehr...",
+     "published": "2026-12-20T18:38:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-8d34d2e171",
+   "date": "2026-12-21",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Hans Fallada am Deutschen Theater Berlin: Die Hölle aus deutschen Eichen ist wohltemperiert",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Hans-Fallada-am-Deutschen-Theater-Berlin/!6240002/",
+     "text": "Jette Steckel will am Deutschen Theater Hans Falladas „Jeder stirbt für sich allein“ ins Heute heben. Tolles Schauspiel, aber zu sehr wie Hollywood. mehr...",
+     "published": "2026-12-20T16:31:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-651b9274aa",
+   "date": "2026-12-21",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Kulturelle Bildung in Berlin: Ein Haus für alle Kinder",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Kulturelle-Bildung-in-Berlin/!6239162/",
+     "text": "Das Labyrinth Kindermuseum schafft Raum für Begegnung, Selbstbestimmung und gemeinsames Lernen. Doch die Sanierung stellt die Zukunft der Einrichtung infrage. mehr...",
+     "published": "2026-12-20T14:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-57deee526b",
+   "date": "2026-12-21",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Weihnachtsfeste für einsame Menschen in Brandenburg",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/weihnachten-einsamkeit-senioren-fest-zusammen-gemeinschaft-potsdam-oranienburg-luckenwalde.html",
+     "text": "Weihnachtsfeste für einsame Menschen in Brandenburg",
+     "published": "2026-12-21T12:27:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c67cf08f4f",
+   "date": "2026-12-21",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Kai Wegner im Interview: \"Hoffnung, dass diese Koalitionsverhandlungen scheitern\"",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/interview-kai-wegner-regierender-buergermeister-berlin-koalition.html",
+     "text": "Obwohl SPD, Grüne und Linke über eine neue Regierung verhandeln, ist Berlins Regierender Bürgermeister Kai Wegner (CDU) noch im Amt. Und das könnte aus seiner Sicht auch gern so bleiben.",
+     "published": "2026-12-21T12:25:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3b7464d031",
+   "date": "2026-12-21",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+     "text": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action There has been growing concern about the threat to our finances from cyber-attacks and tech meltdowns, and this week Andy Burnham said it was possible hackers could leave people …",
+     "published": "2026-12-21T07:00:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-655a86b962",
+   "date": "2026-12-21",
+   "area": "ai",
+   "kind": "topic",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "text": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs …",
+     "published": "2026-12-21T00:19:42.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-6a1eace18f",
+   "date": "2026-12-21",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+     "text": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday …",
+     "published": "2026-12-20T22:03:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-d86c0b749b",
+   "date": "2026-12-21",
+   "area": "musik",
+   "kind": "topic",
+   "title": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+     "text": "Now 95, the singer recalls how moving in with Woody Guthrie transformed him from a teenage cowboy into a musician with over 40 albums. Martin Scorsese should take notice, he says He lives in a rented bungalow north of San Francisco, where Highway One races alongside the Pacific Ocean and …",
+     "published": "2026-12-21T11:00:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a43bac3794",
+   "date": "2026-12-21",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Doo-wop, psychedelia, disco … Frankie Valli had a sound for every season of American pop | Alexis Petridis",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-four-seasons-tribute",
+     "text": "Blessed with an otherworldly falsetto, the Four Seasons frontman predated rock’n’roll – but kept pace with pop’s changing fashions better than anyone of his era Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92 Frankie Valli: a life in pictures It is hard not be dazzled by …",
+     "published": "2026-12-21T04:46:04.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-52a84dfb4b",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "essay",
+   "title": "Lost and found",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Aeon",
+     "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+     "text": "Follow the Rohingya refugee who reconnects children and parents torn apart amid the chaos of fleeing violence in Myanmar - by Aeon Video Watch on Aeon",
+     "published": "2026-12-21T11:01:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-399e7c17e7",
+   "date": "2026-12-21",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "Best of 2026: The girl in the box: the mysterious crime that shocked Germany – podcast",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/21/best-of-2026-the-girl-in-the-box-the-mysterious-that-shocked-germany-podcast",
+     "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors.",
+     "published": "2026-12-21T05:00:25.000Z"
+    }
+   ]
+  },
   {
    "id": "f-0476e0506e",
    "date": "2026-12-20",
@@ -1411,360 +1717,6 @@
      "url": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
      "text": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
      "published": "2026-12-17T17:17:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-230480587e",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
-     "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-     "published": "2026-12-16T01:32:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-bc7986e872",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
-     "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
-     "published": "2026-12-16T00:26:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-eb1d4bf0e1",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-     "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
-     "published": "2026-12-15T16:06:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-18923fab6b",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Am Rand des G20-Gipfels: Sie schütteln sich wieder die Hände",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Indien/!6238722/",
-     "text": "Erst setzte Trump Indien mit Zöllen unter Druck, nun einigen sich beide auf einen Handelsdeal. Indiens Abkommen mit der EU reicht aber deutlich weiter. mehr...",
-     "published": "2026-12-15T18:55:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e82968e885",
-   "date": "2026-12-16",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Eisbären Berlin ziehen erstmals in CHL-Halbfinale ein",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/sport/beitrag/2026/12/eishockey-champions-hockey-league-pardubice-eisbaeren-berlin.html",
-     "text": "Eisbären Berlin ziehen erstmals in CHL-Halbfinale ein",
-     "published": "2026-12-15T21:29:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0900e9f978",
-   "date": "2026-12-16",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "BR Volleys ziehen gegen Lüneburg ins Pokalfinale ein",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/sport/beitrag/2026/12/volleyball-dvv-pokal-halbfinale-lueneburg-br-volleys.html",
-     "text": "BR Volleys ziehen gegen Lüneburg ins Pokalfinale ein",
-     "published": "2026-12-15T20:57:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-af600d4764",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-     "text": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
-     "published": "2026-12-15T05:00:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2da8d70df5",
-   "date": "2026-12-16",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
-     "text": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister hopes to broker at …",
-     "published": "2026-12-15T21:42:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c76b556243",
-   "date": "2026-12-16",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Did ChatGPT help plan a school shooting? – podcast",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
-     "text": "Jesse van Rootselaar, 18, killed eight people in Tumbler Ridge. She had been speaking to ChatGPT for more than a year. Leyland Cecco and Michael Safi report In February, Leyland Cecco, the Guardian’s senior Canada correspondent, travelled to the small Rocky Mountains town of Tumbler Ridge after a …",
-     "published": "2026-12-16T03:00:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7f25d8c52d",
-   "date": "2026-12-16",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Charli XCX Shortlisted for 2027 Oscars",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/charli-xcx-shortlisted-for-2027-oscars/",
-     "text": "She’ll vie with the Decemberists, Damon Albarn, and, predictably, Taylor Swift for a Best Original Song nod",
-     "published": "2026-12-15T21:12:08.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-413b2d7f68",
-   "date": "2026-12-16",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“ Robert Heinrich …",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "heise online (Mastodon)",
-     "url": "https://social.heise.de/@heiseonline/117790581974821639",
-     "text": "Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“ Robert Heinrich vom Digitalministerium sieht große Chancen für Gesundheits-KI. Er fordert besser nutzbare Daten und mehr Rechenleistung. https://www.",
-     "published": "2026-12-15T13:34:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-ee2c8aa486",
-   "date": "2026-12-16",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt Forscher der …",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "heise online (Mastodon)",
-     "url": "https://social.heise.de/@heiseonline/117790578038221128",
-     "text": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich. https://www.",
-     "published": "2026-12-15T13:33:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b51b6c16ef",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "essay",
-   "title": "Structural limits",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-     "text": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
-     "published": "2026-12-15T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a9da02908a",
-   "date": "2026-12-16",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "analyse",
-   "title": "Summer at grief camp: could 140 bereaved kids help me to finally process my father’s death?",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian Long Read",
-     "url": "https://www.theguardian.com/news/2026/dec/15/summer-at-grief-camp-could-140-bereaved-kids-help-me-to-finally-process-my-fathers-death",
-     "text": "I flew thousands of miles across the Atlantic under the guise of a write-up, in the hopes that – akin to couples who conceive to evade divorce – a child might fix me The crime issue of the Long Read magazine is out now. Click here to order The story begins, predictably, with a dead body.",
-     "published": "2026-12-15T05:00:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-d1a4296ca1",
-   "date": "2026-12-16",
-   "area": "ai",
-   "kind": "topic",
-   "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
-     "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-     "published": "2026-12-16T09:54:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-d8a39d53a2",
-   "date": "2026-12-16",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Bald einzige Saturn-Filiale in Deutschland am Alexanderplatz",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/elektronikmarktkette-saturn-verschwindet-filialen-berlin.html",
-     "text": "Bald einzige Saturn-Filiale in Deutschland am Alexanderplatz",
-     "published": "2026-12-16T15:36:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-adbf98580f",
-   "date": "2026-12-16",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Frauen in Berlin verdienen zehn Prozent weniger als Männer",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-brandenburg-frauen-maenner-gehalt-gender-pay-gap.html",
-     "text": "Frauen verdienen in Berlin und Brandenburg immer noch weniger als Männer. Es gibt aber Unterschiede je nach Bundesland, Qualifikation und Alter.",
-     "published": "2026-12-16T15:35:51.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0ca6308ac0",
-   "date": "2026-12-16",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Marode Kanäle: Spremberger Straße in Döbern einspurig gesperrt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/brandenburg-doebern-landstrasse-gehwege-sperrung.html",
-     "text": "Marode Kanäle: Spremberger Straße in Döbern einspurig gesperrt",
-     "published": "2026-12-16T15:29:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0f60703054",
-   "date": "2026-12-16",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-     "text": "The band canceled UK shows in Portsmouth and Bristol citing a “health issue”",
-     "published": "2026-12-16T14:48:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-536f118b39",
-   "date": "2026-12-16",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Twisted Teens Plot 2027 European Tour",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/twisted-teens-plot-2027-european-tour/",
-     "text": "New Orleans’ hardest-working garage rockers hit the road again in early June",
-     "published": "2026-12-16T13:47:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6c7500e746",
-   "date": "2026-12-16",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Phoebe Bridgers Drops Dozens of Lost Weekend Demos",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/phoebe-bridgers-drops-dozens-of-lost-weekend-demos/",
-     "text": "Bonanza bonus album Lost Demos is out now after being gifted to concert attendees via USB sticks",
-     "published": "2026-12-16T10:56:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0581c48b12",
-   "date": "2026-12-16",
-   "area": "musik",
-   "kind": "topic",
-   "title": "The 50 best albums of 2026: No 3 – Fontaines DC: Dopamine Chamber",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/16/the-50-best-albums-of-2026-no-3-fontaines-dc-dopamine-chamber",
-     "text": "The latest five-star record in an incredible run expands the Irish band’s sound with synths and eerie atmospherics that flesh out their haunting dystopian world • Share your top five albums of the year​ on socials with our handy template • The 50 best albums of 2026 • More on the best culture of …",
-     "published": "2026-12-16T14:00:42.000Z"
     }
    ]
   }
