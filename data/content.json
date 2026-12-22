@@ -1,7 +1,313 @@
 {
- "generated": "2026-12-21T22:46:47.398Z",
- "today": "2026-12-21",
+ "generated": "2026-12-22T12:17:25.831Z",
+ "today": "2026-12-22",
  "topics": [
+  {
+   "id": "f-08f7225f53",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+     "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
+     "published": "2026-12-22T11:47:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-6de840bc99",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1705286.html",
+     "text": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
+     "published": "2026-12-22T10:33:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a01ef7a882",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Steuern, Rente, Pflege: Warum stocken die Reformen?",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1705216.html",
+     "text": "Steuern, Rente, Pflege: Warum stocken die Reformen?",
+     "published": "2026-12-22T10:33:53.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a2b09b466d",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "\"Neue Stufe der Eskalation im Alltag und nicht an der Front\", Mariia Fedorova, ARD Kiew, zur Lage in der Ukraine",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1705338.html",
+     "text": "\"Neue Stufe der Eskalation im Alltag und nicht an der Front\", Mariia Fedorova, ARD Kiew, zur Lage in der Ukraine",
+     "published": "2026-12-22T09:54:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-69ba36fe60",
+   "date": "2026-12-22",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+     "text": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
+     "published": "2026-12-22T09:02:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c24d8e6b54",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Selbstinszenierung im Journalismus: Nachwuchsjournalistin sucht Reichweite",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Selbstinszenierung-im-Journalismus/!6240222/",
+     "text": "Eine Journalistin postet ohne Konsens ein Bild aus einem OP-Saal. Über die Tücken einer Branche, in der je­de*r zur „Personal Brand“ werden soll. mehr...",
+     "published": "2026-12-22T11:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-fa30cbbf90",
+   "date": "2026-12-22",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Covid- und Grippewelle: Alle Jahre wieder Covid",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Covid--und-Grippewelle/!6240582/",
+     "text": "Die Corona- und Influenzafälle steigen auch in Berlin wieder rasant. Doch der Infektionsschutz scheint aus dem Alltag verschwunden zu sein. mehr...",
+     "published": "2026-12-22T11:58:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-9f6510679b",
+   "date": "2026-12-22",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Bund verlängert Jobgarantie für PCK Raffinerie in Schwedt für sechs Monate",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/pck-raffinerie-schwedt-bund-beschaeftigungssicherung-juni-2027-brandenburg-wirtschaftsministerium.html",
+     "text": "Bund verlängert Jobgarantie für PCK Raffinerie in Schwedt für sechs Monate",
+     "published": "2026-12-22T12:04:10.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-aefb4f150f",
+   "date": "2026-12-22",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Konzert | Tristan Brusch im Theater des Westens: Herz- und Beinbruch",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/brusch-tristan-musiker-konzert-theater-des-westens-balladen.html",
+     "text": "Krücken, Krächzen, Klagelieder, in der längsten Nacht des Jahres verarztet Tristan Brusch sein Publikum mit bittersüßer Selbstironie.",
+     "published": "2026-12-22T12:03:24.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-66d72252b7",
+   "date": "2026-12-22",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Biologin: \"Kopfgeldprämie auf Waschbären ist reine Symbolpolitik\"",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/interview-biologin-berit-michler-waschbaeren-abschusspraemie.html",
+     "text": "10 Euro pro erlegten Waschbären: Das ist die Abschussprämie, die Jäger seit Anfang Dezember in Potsdam-Mittelmark bekommen. Aber kann mit der Jagd die Waschbären-Population wirklich eingedämmt werden? Und welche weiteren Lösungsansätze gibt es?",
+     "published": "2026-12-22T11:46:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-aa7aef46ea",
+   "date": "2026-12-22",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Ermittler haben 40 Jahre alten Mordfall in Berlin aufgeklärt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-mordfall-aufklaerung-40-jahre-cold-case.html",
+     "text": "Ermittler haben 40 Jahre alten Mordfall in Berlin aufgeklärt",
+     "published": "2026-12-22T11:11:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b536051902",
+   "date": "2026-12-22",
+   "area": "ai",
+   "kind": "topic",
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+     "text": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.",
+     "published": "2026-12-22T11:00:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7d6510e6f3",
+   "date": "2026-12-22",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+     "text": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Sign up for the Breaking News US email Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done …",
+     "published": "2026-12-22T12:10:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7132993272",
+   "date": "2026-12-22",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+     "text": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along.",
+     "published": "2026-12-22T11:00:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-491f70ca55",
+   "date": "2026-12-22",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Introducing OpenAI Voyager",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/voyager",
+     "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+     "published": "2026-12-21T14:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a2ab9bb832",
+   "date": "2026-12-22",
+   "area": "musik",
+   "kind": "topic",
+   "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+     "text": "For more than 30 years I’ve been coming to Ray’s Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever In early December, I met my aunt Sara at Ray’s Jazz Shop inside Foyles, the famous bookstore on Charing Cross Road in London.",
+     "published": "2026-12-22T12:00:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a073d71b63",
+   "date": "2026-12-22",
+   "area": "musik",
+   "kind": "topic",
+   "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+     "text": "Big retailers have decided the Christmas No 1 race is still worth fighting – as have activists with axes to grind. Between them, the magic of this British tradition could be ebbing away For more than half a century, the race for the Christmas No 1 single has been a peculiarly British obsession.",
+     "published": "2026-12-22T08:00:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-96e20ad210",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "essay",
+   "title": "Mapping our dynamic minds",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+     "text": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
+     "published": "2026-12-22T11:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-1729b3a3ce",
+   "date": "2026-12-22",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "The WhatsApp trap: have hundreds of young people accused of blasphemy in Pakistan been framed?",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
+     "text": "Blasphemy arrests have skyrocketed in Pakistan, where convictions can carry the death sentence, and accusations have led to mob violence. But some families of the accused believe their relatives are the victims of a sophisticated plot In mid-2023, when Shahid learned that his son had been arrested, …",
+     "published": "2026-12-22T05:00:54.000Z"
+    }
+   ]
+  },
   {
    "id": "f-20c046c5c8",
    "date": "2026-12-21",
@@ -1363,408 +1669,6 @@
      "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
      "text": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
      "published": "2026-12-18T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-1ef3683508",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
-     "text": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße gegen das Gesetz über digitale Dienste, ihr süchtig machendes Design schade den Nutzern. Von Kathrin Schmid.",
-     "published": "2026-12-17T11:00:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-dfd70b7c76",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Kein Rundfunkbeitrag mehr in Sachsen-Anhalt? ARD-Rechtsexperte ordnet ein",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1702408.html",
-     "text": "Kein Rundfunkbeitrag mehr in Sachsen-Anhalt? ARD-Rechtsexperte ordnet ein",
-     "published": "2026-12-16T15:27:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-dc9d7b3854",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Politikwissenschaftler Wolfgang Schröder, Uni Kassel, zur voraussichtlichen neuen SPD-Doppelspitze",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1702668.html",
-     "text": "Politikwissenschaftler Wolfgang Schröder, Uni Kassel, zur voraussichtlichen neuen SPD-Doppelspitze",
-     "published": "2026-12-16T21:33:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-41e898b076",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "AfD und BSW wollen raus - Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1702672.html",
-     "text": "AfD und BSW wollen raus - Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge",
-     "published": "2026-12-16T21:36:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2db5031c4d",
-   "date": "2026-12-17",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulcomputern",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html",
-     "text": "Google hat Funktionen mit Künstlicher Intelligenz in seine Suchmaschinen für Schulen in den USA integriert. Dafür muss das Unternehmen nun eine Milliarde Dollar Strafe zahlen.",
-     "published": "2026-12-17T07:19:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0289598985",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Identitäre Bewegung: Das Spendennetzwerk des Martin Sellner",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Identitaere-Bewegung/!6239206/",
-     "text": "Der „Remigrations“-Vordenker Martin Sellner unterhält ein lukratives Spendennetzwerk. Wer steckt hinter den Finanzströmen? mehr...",
-     "published": "2026-12-17T06:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-bf009a2201",
-   "date": "2026-12-17",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Konferenz der Böll-Stiftung in Berlin: Grüne sind sich nicht grün über Gaza",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Konferenz-der-Boell-Stiftung-in-Berlin/!6239192/",
-     "text": "Bei einer Konferenz der Böll-Stiftung ging es um die Frage: Hat Israel in Gaza einen Völkermord begangen? Parteiveteranen kritisieren die Veranstaltung. mehr...",
-     "published": "2026-12-17T10:27:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-19a9d2ae54",
-   "date": "2026-12-17",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Neues Denkmal in Berlin: Jeder Glasquader so schwer wie die Geschichte",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Neues-Denkmal-im-Berliner-Tiergarten-Glasquader-so-schwer-wie-die-Geschichte/!6238961/",
-     "text": "Im Berliner Tiergarten soll bald eine Glasstele an die Opfer der deutschen Besatzung in Polen 1939–1945 erinnern. Wer ist Natalia Romik, die sie entworfen hat? mehr...",
-     "published": "2026-12-16T18:26:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-d6ab148d36",
-   "date": "2026-12-17",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Berliner Sternerestaurant Coda: Die Definition von Dessert",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Berliner-Sternerestaurant-Coda-bringt-ein-Rezeptbuch-raus-Die-Definition-von-Dessert/!6234420/",
-     "text": "Ein Haute-Cuisine-Restaurant, das nur auf Patisserie setzt – das ist fast einmalig. Zum 10. Geburtstag des Coda gibt es nun auch ein Buch mit den Rezepten. mehr...",
-     "published": "2026-12-16T18:21:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-eb93b235b5",
-   "date": "2026-12-17",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Ota Pavels Erzählungen vom Angeln: In der Tiefe der Gewässer",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Ota-Pavels-Erzaehlungen-vom-Angeln/!6237554/",
-     "text": "Ota Pavels Band „Wie ich den Fischen begegnete“ ist ein Klassiker. An Flüssen entlang schlängeln sich in den neu aufgelegten Erzählungen die Erinnerungen. mehr...",
-     "published": "2026-12-17T10:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a21d24026c",
-   "date": "2026-12-17",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Fotograf Tobias Zielony: „Man sucht Formen – dem lässt sich schlecht entkommen“",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Fotograf-Tobias-Zielony-spricht-ueber-die-Kamera-bei-Nacht-und-seine-Ausstellung-in-Warschau/!6237541/",
-     "text": "Der Fotograf Tobias Zielony über die Kamera bei Nacht, wie man auch bei politischer Dunkelheit durchblickt und seine Ausstellung in der Warschauer Galerie Zachęta. mehr...",
-     "published": "2026-12-17T10:15:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-982477a6ff",
-   "date": "2026-12-17",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Früherer Kinderarzt wegen mehrfachen Missbrauchs zu zwölf Jahren Haft verurteilt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/prozess-kinderarzt-brandenburg-sexueller-missbrauch-urteil.html",
-     "text": "Ein Kinderarzt missbrauchte über Jahre seine jungen Patienten. Von 130 Fällen ging die Staatsanwaltschaft aus. Nun hat das Potsdamer Landgericht ein Urteil gesprochen.",
-     "published": "2026-12-17T11:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-66338a8634",
-   "date": "2026-12-17",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Linken-Kandidat Abed nicht zum Neuköllner Bürgermeister gewählt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/politik/berlin-wahl-2026/bvv/neukoelln-linke-buergermeister-kandidat-ahmed-abed-nicht-gewaehlt.html",
-     "text": "Der umstrittene Linke-Politiker Ahmed Abed wollte sich trotz fehlender Unterstützung aus anderen Fraktionen als Bezirksbürgermeister von Berlin-Neukölln wählen lassen - und scheiterte am Mittwoch.",
-     "published": "2026-12-17T10:56:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b1cb0f381d",
-   "date": "2026-12-17",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Meta planned to scan and destroy books to train AI systems, documents show",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
-     "text": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company …",
-     "published": "2026-12-16T18:39:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-467270a49d",
-   "date": "2026-12-17",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Trump faces congressional showdown as House moves to override veto on Epstein bill – US politics live",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-     "text": "The US president vetoed the bill minutes before it was set to pass into law Sign up for the Breaking News US email to get newsletter alerts in your inbox Good morning and welcome to our US politics live blog.",
-     "published": "2026-12-17T10:51:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6677265437",
-   "date": "2026-12-17",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-     "text": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same.",
-     "published": "2026-12-17T08:36:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a6943ae056",
-   "date": "2026-12-17",
-   "area": "ai",
-   "kind": "topic",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "OpenAI News",
-     "url": "https://openai.com/business/customer-stories/perfectted",
-     "text": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-     "published": "2026-12-17T00:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-d6e0eff894",
-   "date": "2026-12-17",
-   "area": "musik",
-   "kind": "topic",
-   "title": "We May Live to See a Grimes Album Called Easy Listening",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/we-may-live-to-see-a-grimes-album-called-easy-listening/",
-     "text": "She says it’s “100% lo fi euphoria” as an “apology” for the “tech horror” of her forthcoming Psy Opera",
-     "published": "2026-12-16T20:01:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-27def42ab7",
-   "date": "2026-12-17",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Mdou Moctar Sets Solo U.S. Tour Dates",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/mdou-moctar-sets-solo-us-tour-dates/",
-     "text": "Shows in the South and Midwest kick off in February",
-     "published": "2026-12-16T17:43:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5e8953d1b9",
-   "date": "2026-12-17",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-     "text": "Rapper says label was ‘solely responsible’ for payments to musician after her hit Anxiety sampled Somebody That I Used to Know The musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Know in her track Anxiety, claiming in a lawsuit that he never …",
-     "published": "2026-12-16T15:06:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-3be647fba4",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "essay",
-   "title": "The search for dark matter",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Aeon",
-     "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
-     "text": "Something is holding galaxies together, and we know an awful lot about it, but we still don’t know what it actually is - by Aeon Video Watch on Aeon",
-     "published": "2026-12-17T11:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-165a8577b3",
-   "date": "2026-12-17",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "analyse",
-   "title": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian Long Read",
-     "url": "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
-     "text": "How do you take an industrial behemoth out of action? And how do you keep out the people desperate for a last look inside? The crime issue of the Long Read magazine is out now.",
-     "published": "2026-12-17T05:00:06.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-3df53e19e9",
-   "date": "2026-12-17",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Gedenken an KZ-Überlebende Kolinka: Enkel bleibt aus Protest der Trauerfeier fern",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Gedenken-an-KZ-Ueberlebende-Kolinka/!6239455/",
-     "text": "Frankreich nimmt Abschied von der Holocaust-Überlebenden Ginette Kolinka. Die Anwesenheit rechtspopulistischer Politiker überschattet die Gedenkfeier. mehr...",
-     "published": "2026-12-17T13:03:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-af895a2dfd",
-   "date": "2026-12-17",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Did Busta Rhymes Really Find a Secret J Dilla and D’Angelo Song?",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/did-busta-rhymes-really-find-a-secret-j-dilla-and-dangelo-song/",
-     "text": "The rapper says his Grammy-nominated single “This Woman” was produced by the late Detroit beatmaker. D’Angelo’s longtime collaborators say otherwise",
-     "published": "2026-12-17T17:31:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a728e24d36",
-   "date": "2026-12-17",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Aphex Twin’s Authorized Biography Coming Next Year",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/aphex-twins-authorized-biography-coming-next-year/",
-     "text": "Quietus editor John Doran is behind Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words",
-     "published": "2026-12-17T17:17:49.000Z"
     }
    ]
   }
