@@ -1,7 +1,296 @@
 {
- "generated": "2026-12-22T21:09:29.736Z",
- "today": "2026-12-22",
+ "generated": "2026-12-23T11:55:26.439Z",
+ "today": "2026-12-23",
  "topics": [
+  {
+   "id": "f-0f26fe62fe",
+   "date": "2026-12-23",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+     "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+     "published": "2026-12-23T10:16:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-dd0472b3b3",
+   "date": "2026-12-23",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "tagesschau24 verabschiedet sich und begrüßt Sie zu tagesschau live",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706016.html",
+     "text": "tagesschau24 verabschiedet sich und begrüßt Sie zu tagesschau live",
+     "published": "2026-12-23T09:16:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-eeda3d43de",
+   "date": "2026-12-23",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Eisenkot bei Trump – so lief das erste Treffen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706022.html",
+     "text": "Eisenkot bei Trump – so lief das erste Treffen",
+     "published": "2026-12-23T11:21:14.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-14cf54990a",
+   "date": "2026-12-23",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "US-Schauspieler und Regisseur Clint Eastwood gestorben",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1705982.html",
+     "text": "US-Schauspieler und Regisseur Clint Eastwood gestorben",
+     "published": "2026-12-23T11:23:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5dc87d33c0",
+   "date": "2026-12-23",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+     "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
+     "published": "2026-12-23T08:53:41.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-57ff23c750",
+   "date": "2026-12-23",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Lektüretipps zu Weihnachten: Lesen, schenken, kämpfen",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Lektueretipps-zu-Weihnachten/!6238799/",
+     "text": "Ein Jahr geht zu Ende. Was bleibt, sind nicht zuletzt die Bücher, die uns helfen, wir selbst zu bleiben – oder ganz anders werden zu können. mehr...",
+     "published": "2026-12-23T10:39:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f506ed9ace",
+   "date": "2026-12-23",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Ein Unfall und seine Geschichte: Schutzengel auf der Autobahn",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Ein-Unfall-und-seine-Geschichte/!6239500/",
+     "text": "Nach einem Unfall weiß man, wer einem hilft und wer nicht. Die Berliner brauchen lange oder machen sich einen schlanken Fuß. Ganz anders Brandenburg. mehr...",
+     "published": "2026-12-23T08:57:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2bb6de726e",
+   "date": "2026-12-23",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Berliner Hilfe für die Ukraine: „Man spielt ein bisschen Gott“",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Berliner-Hilfe-fuer-die-Ukraine/!6239260/",
+     "text": "Der Verein Be an Angel traut sich bis an die Front, um Hilfe zu liefern und Kranke zu evakuieren. Die Lage sei dramatisch, sagt Gründer Andreas Tölke. mehr...",
+     "published": "2026-12-23T07:07:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-02e613aa22",
+   "date": "2026-12-23",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Regierungsbildung in Berlin: Frische Unterstützung für rot-grün-rote Koalition in Berlin",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Regierungsbildung-in-Berlin/!6240685/",
+     "text": "Ver­hand­le­r:in­nen von Linken, Grünen und SPD wollen bald den Koalitionsvertrag vorstellen. Nun kommt Rückenwind von Ge­werk­schaft­le­r:in­nen. mehr...",
+     "published": "2026-12-22T15:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e4c55ef11e",
+   "date": "2026-12-23",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Reinickendorfer Einsamkeitsbeauftragte: \"Es kann jeden treffen\"",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/einsamkeit-grossstadt-einsamkeitsbeauftragte-berlin-reinickendorf.html",
+     "text": "Katharina Schulz ist Berlins einzige Vollzeit-Einsamkeitsbeauftragte. Für den Bezirk Reinickendorf versucht sie, einsame Menschen aufzufangen. Und die sind bei weitem nicht nur unter den Senioren zu finden.",
+     "published": "2026-12-23T11:42:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2e615962b2",
+   "date": "2026-12-23",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "55-Jähriger bedroht Polizisten mit Armbrust und wird erschossen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/polizei-mann-erschossen-armbrust-sek-schusswaffe-fuerstenwalde-oderspree-brandenburg-hund.html",
+     "text": "55-Jähriger bedroht Polizisten mit Armbrust und wird erschossen",
+     "published": "2026-12-23T11:02:13.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2d9a854b81",
+   "date": "2026-12-23",
+   "area": "ai",
+   "kind": "topic",
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "text": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.",
+     "published": "2026-12-23T10:23:24.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-baf74f8f7e",
+   "date": "2026-12-23",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+     "text": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue …",
+     "published": "2026-12-23T10:03:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c91f589414",
+   "date": "2026-12-23",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Christmas turkeys: the 11 worst films released in 2026",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+     "text": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former …",
+     "published": "2026-12-23T07:00:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0f86d4f63f",
+   "date": "2026-12-23",
+   "area": "ai",
+   "kind": "topic",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates",
+     "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+     "published": "2026-12-22T19:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-92b8b0ac9b",
+   "date": "2026-12-23",
+   "area": "musik",
+   "kind": "topic",
+   "title": "The 10 best jazz albums of 2026",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+     "text": "Enrico Rava fuses improv and lyricism, Maria Schneider considers our noisy digital world and Julie Campiche’s jazz harp vaults genres • More on the best music of 2026 • More on the best culture of 2026 The UK-born bass virtuoso and 1960s Thelonious Monk and Miles Davis sideman turned 80 this year …",
+     "published": "2026-12-22T14:00:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-97a9a5b2aa",
+   "date": "2026-12-23",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+     "text": "Singer and actor makes candid revelations in Timberlake docuseries, linking childhood trauma to alcohol use and a poor relationship with his father later in life Justin Timberlake has reflected further on the abuse he allegedly faced at the hands of a pastor linked to the daycare centre he attended …",
+     "published": "2026-12-23T02:00:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-9164198950",
+   "date": "2026-12-23",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "essay",
+   "title": "Penny, here",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Aeon",
+     "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+     "text": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
+     "published": "2026-12-23T11:01:00.000Z"
+    }
+   ]
+  },
   {
    "id": "f-08f7225f53",
    "date": "2026-12-22",
@@ -1331,392 +1620,6 @@
      "url": "https://www.theguardian.com/music/2026/dec/19/most-thrilling-music-2026",
      "text": "While pop’s 1% played it safe, a crop of fearless fledgling stars and tenacious bands unleashed purgative pleasures that resonated in an era when half-measures no longer cut it On the face of it, 2026 has seemed an oddly sluggish year for music.",
      "published": "2026-12-19T12:00:36.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2af09568c1",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-     "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
-     "published": "2026-12-18T09:39:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-aae5a14f67",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
-     "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
-     "published": "2026-12-18T04:00:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-1b7559b7e8",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Bundesrat beschäftigt sich mit Antrag auf Prüfung von AfD-Verbotsverfahren durch Arbeitsgruppe",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1703380.html",
-     "text": "Bundesrat beschäftigt sich mit Antrag auf Prüfung von AfD-Verbotsverfahren durch Arbeitsgruppe",
-     "published": "2026-12-18T06:15:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-9bd0bf9382",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Beide US-Kongresskammern überstimmen Blockade des US-Präsidenten bei Epstein-Akten",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703274.html",
-     "text": "Beide US-Kongresskammern überstimmen Blockade des US-Präsidenten bei Epstein-Akten",
-     "published": "2026-12-17T19:14:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5c27a873dc",
-   "date": "2026-12-18",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Kinostart von \"Dune 3\": Wenn das Echte die KI ersetzt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/kultur/dune-drei-kinostart-100.html",
-     "text": "Heute startet \"Dune 3\" in den deutschen Kinos. Künstliche Intelligenz wird dabei sparsam eingesetzt. Werden \"von Menschen gemachte\" Filme zum neuen Qualitätsversprechen des Kinos? Von Lilofee Fettich.",
-     "published": "2026-12-17T13:10:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0992255216",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Antifaschistische Strategien: Linke müssen die Realität endlich anerkennen",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Antifaschistische-Strategien/!6239302/",
-     "text": "Wir schließen die Augen vor Katastrophen. Der politische und ökologische Kollaps wird verdrängt statt bekämpft. Das Leugnen muss ein Ende haben. mehr...",
-     "published": "2026-12-18T08:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c27687f808",
-   "date": "2026-12-18",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "„1536“ an der Berliner Schaubühne: Der Gegenwartsbezug fehlt",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/1536-an-der-Berliner-Schaubuehne/!6236318/",
-     "text": "Jaz Woodcock-Stewart inszeniert Ava Picketts preisgekröntes Stück: Solides Historiendrama, aber ohne Blick auf den antifeministischen Backlash von heute. mehr...",
-     "published": "2026-12-18T10:46:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-290d0c04c3",
-   "date": "2026-12-18",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Gericht verurteilt Maut-Minister Scheuer: „Vermeintlich kleine Lüge“",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Gericht-verurteilt-Maut-Minister-Scheuer/!6239387/",
-     "text": "Ex-Verkehrsminister Andreas Scheuer (CSU) wird vom Landgericht Berlin zu sechs Monaten Haft auf Bewährung verurteilt. Die Verteidigung will in Revision gehen. mehr...",
-     "published": "2026-12-17T18:53:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-33fe1ebea6",
-   "date": "2026-12-18",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Südosteuropäisches Panel am LCB Berlin: Langweilig wird sie nie, die Basisdemokratie",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Suedosteuropaeisches-Panel-am-LCB-Berlin/!6239391/",
-     "text": "Am Berliner LCB sprachen der slowakische Autor Michal Hvorecký und die serbische Regisseurin Tanja Šljivar bei einer Debatte über die Macht der Zivilgesellschaft. mehr...",
-     "published": "2026-12-17T18:25:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e4024de662",
-   "date": "2026-12-18",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Neue Keramik aus Ghana in Hamburg: Erinnerung ist Sandarbeit",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Neue-Keramik-aus-Ghana-in-Hamburg/!6225756/",
-     "text": "Gefäße des Keramikkünstlers Kobina Adusah zeigt Hamburgs Museum für Kunst und Gewerbe: Ihr Rohmaterial sind Böden Ghanas, die viel bezeugen können. mehr...",
-     "published": "2026-12-18T08:32:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7369f972dc",
-   "date": "2026-12-18",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Rekordetat: Brandenburger Landtag beschließt Doppelhaushalt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburger-landtag-beschliesst-doppelhaushalt.html",
-     "text": "Rekordetat: Brandenburger Landtag beschließt Doppelhaushalt",
-     "published": "2026-12-18T10:51:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-4a9bc263c2",
-   "date": "2026-12-18",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Neues Gewalthilfegesetz: \"Frauenhäuser müssen ungefähr die Hälfte der Frauen wegschicken\"",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/brandenburg-gewalthilfegesetz-haeusliche-gewalt-bik-nord-neuruppin-landtag.html",
-     "text": "Die Länder sind verpflichtet, Frauen Schutz vor Gewalt zu bieten. Der Bedarf sei groß, sagen Fachstellen. Nun soll ein Gesetz in Brandenburg Strukturen ausbauen helfen. Bis betroffene Frauen die Garantien auf Schutz einlösen können, ist es aber noch ein weiter Weg.",
-     "published": "2026-12-18T10:45:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7788470bcb",
-   "date": "2026-12-18",
-   "area": "ai",
-   "kind": "topic",
-   "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-     "text": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the …",
-     "published": "2026-12-18T09:00:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f9db05ea76",
-   "date": "2026-12-18",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-     "text": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national …",
-     "published": "2026-12-18T08:22:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b799cc34c4",
-   "date": "2026-12-18",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Global post-election report",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/global-post-election-report",
-     "text": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-     "published": "2026-12-17T17:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-435feff02e",
-   "date": "2026-12-18",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop music",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music",
-     "text": "Olivia Rodrigo, Bad Bunny and Billie Eilish spoke out on ICE while Macklemore emerged as the year’s unlikely comrade One of the most talked-about moments at the 2026 Grammys came when Billie Eilish accepted her award for song of the year.",
-     "published": "2026-12-17T17:20:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-11aa4d1b47",
-   "date": "2026-12-18",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
-     "text": "Pop singer and actor reveals alleged abuse in docu-series Timberlake, and also discusses much-scrutinised relationship with Britney Spears Justin Timberlake has alleged he was abused as a toddler by a pastor linked to a daycare centre he attended.",
-     "published": "2026-12-18T02:00:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-521f80f0bf",
-   "date": "2026-12-18",
-   "area": "ai",
-   "kind": "topic",
-   "title": "heise+ | KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann In diesem Jahr hat …",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "heise online (Mastodon)",
-     "url": "https://social.heise.de/@heiseonline/117806798192899158",
-     "text": "heise+ | KI-Jahresrückblick 2026: Was lokale KI jetzt wirklich kann In diesem Jahr hat lokale KI auf Privathardware einen großen Sprung gemacht. Der Grafikspeicher ist für starke Modelle nicht mehr der größte Hemmschuh. https://www.",
-     "published": "2026-12-18T10:18:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-aa2dfaf488",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "analyse",
-   "title": "Best of 2026: ‘The devil’s child’: the rise and fall of the only female yakuza – podcast",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian Long Read",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast",
-     "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the Long Read editors.",
-     "published": "2026-12-18T05:00:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6de16ae985",
-   "date": "2026-12-18",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Ausstellung „The Atomic Age“ Barcelona: Darunter liegen strahlende Trümmer",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Diese-Ausstellung-in-Barcelona-zeigt-wie-das-Atomzeitalter-die-Zivilisation-veraendert-hat/!6239296/",
-     "text": "In einer großen Ausstellung fächert das Centre de Cultura Contemporània in Barcelona den zivilisatorischen Wandel des Atomzeitalters auf. mehr...",
-     "published": "2026-12-18T15:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-aee87ae8f1",
-   "date": "2026-12-18",
-   "area": "musik",
-   "kind": "topic",
-   "title": "MIKE Announces New Album Hang in There, It Gets Worse",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/mike-announces-new-album-hang-in-there-it-gets-worse/",
-     "text": "He also has a new song out with Max B",
-     "published": "2026-12-18T15:01:12.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-ddd6519873",
-   "date": "2026-12-18",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Justin Timberlake Alleges Childhood Sexual Abuse by Daycare Worker",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/justin-timberlake-alleges-childhood-sexual-abuse-by-daycare-worker/",
-     "text": "“It took me a long time to sort of come to terms with what it actually was because you‘re a kid,” the singer shared in a new episode of his Apple TV docuseries Timberlake",
-     "published": "2026-12-18T14:16:17.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-ab6ca43929",
-   "date": "2026-12-18",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
-     "text": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time",
-     "published": "2026-12-18T12:53:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-059ae3d732",
-   "date": "2026-12-18",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "essay",
-   "title": "Doulas at the threshold",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
-     "text": "The war over childbirth pits safety against sovereignty. I’m a doula, and I’ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
-     "published": "2026-12-18T11:00:00.000Z"
     }
    ]
   }
