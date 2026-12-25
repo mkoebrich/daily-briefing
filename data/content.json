@@ -1,7 +1,280 @@
 {
- "generated": "2026-12-24T20:55:53.119Z",
- "today": "2026-12-24",
+ "generated": "2026-12-25T11:52:07.096Z",
+ "today": "2026-12-25",
  "topics": [
+  {
+   "id": "f-19526f6010",
+   "date": "2026-12-25",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+     "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+     "published": "2026-12-25T11:45:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-cf819b6eab",
+   "date": "2026-12-25",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+     "text": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Appelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+     "published": "2026-12-25T01:00:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-1527a4bfbc",
+   "date": "2026-12-25",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+     "text": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
+     "published": "2026-12-25T06:12:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7b7e476c1b",
+   "date": "2026-12-25",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Dankbarkeit ist zentraler Begriff in Weihnachtsansprache von Bundespräsident Steinmeier",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706736.html",
+     "text": "Dankbarkeit ist zentraler Begriff in Weihnachtsansprache von Bundespräsident Steinmeier",
+     "published": "2026-12-25T11:06:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-824c462ef2",
+   "date": "2026-12-25",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Mariia Fedorova, ARD Kiew, zur Waffenruhe zwischen Russland und Ukraine",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706740.html",
+     "text": "Mariia Fedorova, ARD Kiew, zur Waffenruhe zwischen Russland und Ukraine",
+     "published": "2026-12-25T11:13:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f4f4ec81fb",
+   "date": "2026-12-25",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+     "published": "2026-12-25T07:40:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-d25b507afd",
+   "date": "2026-12-25",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Erzbischof Koch wirbt zu Weihnachten für \"Zeichen der Gemeinsamkeit\"",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-erzbischof-koch-bischof-staeblein.html",
+     "text": "Erzbischof Koch wirbt zu Weihnachten für \"Zeichen der Gemeinsamkeit\"",
+     "published": "2026-12-24T19:28:39.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5b4f8d71b1",
+   "date": "2026-12-25",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Bildergalerie: Zwischen den Jahren - Was hinter den Rauhnächten steckt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/bilder-was-hinter-den-rauhnaechten-steckt.html",
+     "text": "Die Rauhnächte sind ein alter Brauch, der seit einigen Jahren eine Renaissance erfährt. Wir erklären, warum man in dieser Zeit keine Wäsche wäscht und was die Rauhnächte mit Bleigießen zu tun haben.",
+     "published": "2026-12-24T15:05:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-be5807adeb",
+   "date": "2026-12-25",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Berliner Arche und \"Hofbräu\" laden Bedürftige zum Weihnachtsessen ein",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/beduerftige-familien-weihnachtsessen-arche-hofbraeu.html",
+     "text": "Berliner Arche und \"Hofbräu\" laden Bedürftige zum Weihnachtsessen ein",
+     "published": "2026-12-24T14:54:48.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2d072d5a60",
+   "date": "2026-12-25",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Weihnachtsbader schwimmen Heiligabend im Senftenberger See",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/weihnachtsbaden-senftenberger-see.html",
+     "text": "Weihnachtsbader schwimmen Heiligabend im Senftenberger See",
+     "published": "2026-12-24T14:24:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-dd3bbf1afa",
+   "date": "2026-12-25",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+     "text": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.",
+     "published": "2026-12-25T06:00:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-34d887f746",
+   "date": "2026-12-25",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+     "text": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service …",
+     "published": "2026-12-25T05:00:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a557aeb91d",
+   "date": "2026-12-25",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Experience: I turned myself into a human chatbot",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
+     "text": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI.",
+     "published": "2026-12-25T05:00:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a0e011fb29",
+   "date": "2026-12-25",
+   "area": "musik",
+   "kind": "topic",
+   "title": "The Blue Nile’s Robert Bell Dies at 74",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
+     "text": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
+     "published": "2026-12-24T22:45:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-51048cdb01",
+   "date": "2026-12-25",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
+     "text": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
+     "published": "2026-12-24T22:31:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-18facd0b92",
+   "date": "2026-12-25",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Noch ein paar der zuletzt hier besonders häufig geteilten # News : Helmholtz-Forscher …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117845479370440803",
+     "text": "Noch ein paar der zuletzt hier besonders häufig geteilten # News : Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe https://www. heise.de/news/Forschungsteam-e …",
+     "published": "2026-12-25T06:15:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-14b0b02b91",
+   "date": "2026-12-25",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "Best of 2026: ‘Lawrence is karma’: the gangster who became an icon of Modi’s India – podcast",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/25/best-of-2026-lawrence-is-karma-the-gangster-who-became-an-icon-of-modis-india-podcast",
+     "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors.",
+     "published": "2026-12-25T05:00:43.000Z"
+    }
+   ]
+  },
   {
    "id": "f-4f34aacfd5",
    "date": "2026-12-24",
@@ -1398,326 +1671,6 @@
      "url": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
      "text": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
      "published": "2026-12-21T14:55:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0476e0506e",
-   "date": "2026-12-20",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
-     "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
-     "published": "2026-12-20T07:46:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c078a6c7a1",
-   "date": "2026-12-20",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
-     "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
-     "published": "2026-12-20T09:35:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e2a7e65fca",
-   "date": "2026-12-20",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1704364.html",
-     "text": "Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke",
-     "published": "2026-12-20T09:28:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-752bb469b7",
-   "date": "2026-12-20",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Erneut Proteste gegen neue Regierung in Israel",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1704332.html",
-     "text": "Erneut Proteste gegen neue Regierung in Israel",
-     "published": "2026-12-20T07:57:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-358adffe87",
-   "date": "2026-12-20",
-   "area": "ai",
-   "kind": "topic",
-   "title": "39-Jähriger fährt Hunderte Meter mit dem Auto durch den Stadtbahntunnel",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/auto-faehrt-durch-gleisbett-der-stuttgarter-stadtbahn-100.html",
-     "text": "Ein Mann ist in Stuttgart Hunderte Meter mit dem Auto durchs Gleisbett der Straßenbahn gefahren und schließlich in einem Tunnel steckengeblieben. Ein Video, das dazu auf Instagram kursiert, wirkt KI-generiert - doch es ist echt.",
-     "published": "2026-12-19T11:45:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-68f9f6f90e",
-   "date": "2026-12-20",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
-     "text": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
-     "published": "2026-12-19T12:09:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-973d97fdf3",
-   "date": "2026-12-20",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Linken-Chefin Ines Schwerdtner: Theoretisch läuft’s",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Linken-Chefin-Ines-Schwerdtner/!6236356/",
-     "text": "Ines Schwerdtner, Chefin der Linken, denkt viel über ihre Partei nach. Deren Erfolg möchte sie halten. Manchmal kämpft sie dabei gegen sich selbst. mehr...",
-     "published": "2026-12-20T08:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-de8abbda7a",
-   "date": "2026-12-20",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Koalitionsverhandlungen in Berlin: Stoppt die SPD-Basis Rot-Grün-Rot?",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Koalitionsverhandlungen-in-Berlin/!6236254/",
-     "text": "Ob die Basis dem Regierungsbündnis ihren Segen geben wird, ist offen. Die SPD-Mitglieder in der Hauptstadt wollen laut einer Umfrage etwas anderes. mehr...",
-     "published": "2026-12-19T20:18:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-34e01ac390",
-   "date": "2026-12-20",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Rollenspielhit aus Deutschland: Wie Minecraft, nur besser",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Rollenspielhit-aus-Deutschland/!6236244/",
-     "text": "In „Enshrouded“ kämpft und baut man sich durch eine Fantasywelt. Unser Autor hat darin Stunden versenkt. Sein Ziel: der Berliner Fernsehturm. mehr...",
-     "published": "2026-12-19T20:16:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a64f226e99",
-   "date": "2026-12-20",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Drugchecking in Berlin: Fast jede zweite Drogenprobe ist auffällig",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-drugchecking-drogen-proben-verunreinigt-nep-vergiftungen.html",
-     "text": "Zu hoch dosiert, verunreinigt oder falsch deklariert: Fast jede zweite beim Berliner Drugchecking untersuchte Drogenprobe war 2026 auffällig. Besonders die neue Substanz NEP bereitet Sorgen. Sie wird teils als eine andere Droge verkauft und führte bereits zu Vergiftungen.",
-     "published": "2026-12-20T10:17:21.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-4e7df478e9",
-   "date": "2026-12-20",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Person stürzt in Berlin-Gesundbrunnen in Fahrstuhlschacht und stirbt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-gesundbrunnen-sturz-fahrstuhlschacht.html",
-     "text": "Person stürzt in Berlin-Gesundbrunnen in Fahrstuhlschacht und stirbt",
-     "published": "2026-12-20T09:07:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-88f5d6d0cf",
-   "date": "2026-12-20",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Nach Zusammenstoß von ICE mit Auto: Ein Gleis wieder frei",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/potsdam-golm-zug-pkw-unfall-entgleist-tote.html",
-     "text": "Nach dem Unfall an einem Bahnübergang in Potsdam-Golm dauern die Räumarbeiten noch an, ein Gleis der Bahnstrecke von Potsdam in Richtung Werder ist aber wieder freigegeben.",
-     "published": "2026-12-20T07:25:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-025cb6d648",
-   "date": "2026-12-20",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-     "text": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people …",
-     "published": "2026-12-19T14:00:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0309d6ea53",
-   "date": "2026-12-20",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
-     "text": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts such as AI slop, …",
-     "published": "2026-12-20T08:00:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c1bafd1967",
-   "date": "2026-12-20",
-   "area": "ai",
-   "kind": "topic",
-   "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-     "text": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help.",
-     "published": "2026-12-20T07:00:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f887edf5e1",
-   "date": "2026-12-20",
-   "area": "musik",
-   "kind": "topic",
-   "title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
-     "text": "The Merry Christmas Everyone hitmaker busts out the Stones at parties and is moved to tears by Tina Turner, but which folk song mirrors his parents’ lives? The first song I fell in love with House of the Rising Sun by the Animals.",
-     "published": "2026-12-20T09:00:01.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-befb6fe537",
-   "date": "2026-12-20",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Erinnerungskultur und Nationalismus: Vergessensweltmeister",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Erinnerungskultur-und-Nationalismus/!6239855/",
-     "text": "Rechte Schlussstrichforderungen treffen auf linke Abgesänge auf die Erinnerungskultur: Über hilflose Antworten und Vergangenheitsverdrängung. mehr...",
-     "published": "2026-12-20T13:59:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-cee508d347",
-   "date": "2026-12-20",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Zwischen KI und Traditionskunst: Wie das Neue in die Welt kommt",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Zwischen-KI-und-Traditionskunst/!6236224/",
-     "text": "Abstraktes auf Fotopapier und chilenisches Design aus besseren Zeiten, während die KI im Überfluss heraushaut: Ausstellungen in Frankfurt im Dezember. mehr...",
-     "published": "2026-12-20T12:49:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-ef858042fd",
-   "date": "2026-12-20",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Kendrick Lamar’s Movie with the South Park Guys Is No More",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/kendrick-lamars-movie-with-the-south-park-guys-is-no-more/",
-     "text": "Lamar and Dave Free’s company pgLang has dropped out of an untitled film with Matt Stone and Trey Parker",
-     "published": "2026-12-20T17:42:16.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f87ed282a3",
-   "date": "2026-12-20",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Watch Charli XCX Play the Last SNL of the Year",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/watch-charli-xcx-play-the-last-snl-of-the-year/",
-     "text": "With Dev Hynes on cello",
-     "published": "2026-12-20T14:40:54.000Z"
     }
    ]
   }
