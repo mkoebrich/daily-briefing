@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:21:32.411Z",
+ "generated": "2026-12-26T19:47:34.779Z",
  "today": "2026-12-26",
  "topics": [
   {
@@ -207,6 +207,38 @@
      "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
      "text": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027 I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting. Something that didn’t plunge us all immediately into doom, gloom and general dystopia.",
      "published": "2026-12-26T11:00:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e8f740b9ac",
+   "date": "2026-12-26",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Berliner Tafel-Chefin fordert Maßnahmen gegen Armut",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-tafel-chefin-werth-fordert-massnahmen-gegen-armut.html",
+     "text": "Berliner Tafel-Chefin fordert Maßnahmen gegen Armut",
+     "published": "2026-12-26T18:09:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a6ca6e3041",
+   "date": "2026-12-26",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Bewaffneter Raubüberfall in Berlin-Marienfelde: Männer stehlen Auto",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-marienfelde-raubueberfall-autofahrer-schusswaffe-auto-gestohlen.html",
+     "text": "Bewaffneter Raubüberfall in Berlin-Marienfelde: Männer stehlen Auto",
+     "published": "2026-12-26T16:07:09.000Z"
     }
    ]
   },
