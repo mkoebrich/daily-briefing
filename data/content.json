@@ -1,7 +1,263 @@
 {
- "generated": "2026-12-26T19:47:34.779Z",
- "today": "2026-12-26",
+ "generated": "2026-12-27T11:30:10.833Z",
+ "today": "2026-12-27",
  "topics": [
+  {
+   "id": "f-845275eabf",
+   "date": "2026-12-27",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+     "text": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+     "published": "2026-12-27T09:38:33.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-4339d242ae",
+   "date": "2026-12-27",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707192.html",
+     "text": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
+     "published": "2026-12-27T08:48:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-05d7bd4cfd",
+   "date": "2026-12-27",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707190.html",
+     "text": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
+     "published": "2026-12-27T08:49:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7c9fce420e",
+   "date": "2026-12-27",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707194.html",
+     "text": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
+     "published": "2026-12-27T08:50:59.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e379080ac8",
+   "date": "2026-12-27",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707160.html",
+     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "published": "2026-12-27T05:33:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b99fa21194",
+   "date": "2026-12-27",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Regierungsbildung in Berlin: Verhandlungen gehen in die Schlussphase",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Regierungsbildung-in-Berlin/!6240984/",
+     "text": "Linke, Grüne und SPD haben nur noch wenige Tage, um sich auf den Koalitionsvertrag zu einigen. Danach entscheiden die Mitglieder von SPD und Linker. mehr...",
+     "published": "2026-12-27T08:33:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-52e21ae441",
+   "date": "2026-12-27",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Brandenburg an der Havel: Mann prallt mit Auto gegen Baum und stirbt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/unfall-brandenburg-havel-b1-tot-gestorben-polizei.html",
+     "text": "Brandenburg an der Havel: Mann prallt mit Auto gegen Baum und stirbt",
+     "published": "2026-12-27T10:01:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3686d6225a",
+   "date": "2026-12-27",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Tausende Gegenstände bleiben in Fundbüros liegen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-fundbueros-viele-gegenstaende-ber-bvg.html",
+     "text": "Tausende Gegenstände bleiben in Fundbüros liegen",
+     "published": "2026-12-27T09:25:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b51ea083c9",
+   "date": "2026-12-27",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Merkel-Porträt im Bode-Museum nur noch bis Anfang Januar zu sehen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/berlin-bode-museum-angela-merkel-portraet-januar-hype.html",
+     "text": "Merkel-Porträt im Bode-Museum nur noch bis Anfang Januar zu sehen",
+     "published": "2026-12-27T09:05:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5614f8a63c",
+   "date": "2026-12-27",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Vorschau für 2027: Selfiecollagen, leere Ehebetten und Klärwerkperformance",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/ausstellungen-kunst-2027-berlin-brandenburg.html",
+     "text": "Was für interessante Ausstellungen wird es 2027 in der Region geben? Fünf Tipps für das neue Jahr, von der angesagten Biennale-Künstlerin bis zum Geheimtipp.",
+     "published": "2026-12-27T06:26:35.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ddc2a46d45",
+   "date": "2026-12-27",
+   "area": "ai",
+   "kind": "topic",
+   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+     "text": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed.",
+     "published": "2026-12-26T13:00:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b7b7d8ded3",
+   "date": "2026-12-27",
+   "area": "ai",
+   "kind": "topic",
+   "title": "The year the big tech backlash got real",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+     "text": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note.",
+     "published": "2026-12-26T16:00:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e9cc433e34",
+   "date": "2026-12-27",
+   "area": "musik",
+   "kind": "topic",
+   "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+     "text": "The former Doctor Who star loves East 17 and fully commits to singing Rhianna at karaoke, but which 90s angst-pop classic allows her to do some surreptitious swearing? The first song I fell in love with It’s Alright by East 17. When that came out, I felt like I understood what my taste was.",
+     "published": "2026-12-27T09:00:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-6703a67050",
+   "date": "2026-12-27",
+   "area": "musik",
+   "kind": "topic",
+   "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+     "text": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preserved Hundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise towers and vantage points, according to …",
+     "published": "2026-12-27T08:00:47.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-632d12cddd",
+   "date": "2026-12-27",
+   "area": "ai",
+   "kind": "topic",
+   "title": "KI-Hinweise treiben Anrufe beim Giftnotruf in die Höhe Bei Fragen zu Pflanzen, Nahrung …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117857872997274120",
+     "text": "KI-Hinweise treiben Anrufe beim Giftnotruf in die Höhe Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf. https://www.",
+     "published": "2026-12-27T10:47:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-05e156f380",
+   "date": "2026-12-27",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen Endpoint-Security-Spezialist Tanium …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117857656753845884",
+     "text": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick. https://www.",
+     "published": "2026-12-27T09:52:03.000Z"
+    }
+   ]
+  },
   {
    "id": "f-419788b105",
    "date": "2026-12-26",
@@ -1235,360 +1491,6 @@
      "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
      "text": "From Badly Drawn Boy to a Yoko Ono B-side, readers share their obscure festive favourites As the charts again fill up with the same old tired hits streamed every December, you may be wondering if there is anything more to Christmas music than an endless loop of Wham! and Wizzard.",
      "published": "2026-12-23T13:00:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-08f7225f53",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-     "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
-     "published": "2026-12-22T11:47:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6de840bc99",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705286.html",
-     "text": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
-     "published": "2026-12-22T10:33:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a01ef7a882",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Steuern, Rente, Pflege: Warum stocken die Reformen?",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705216.html",
-     "text": "Steuern, Rente, Pflege: Warum stocken die Reformen?",
-     "published": "2026-12-22T10:33:53.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a2b09b466d",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "\"Neue Stufe der Eskalation im Alltag und nicht an der Front\", Mariia Fedorova, ARD Kiew, zur Lage in der Ukraine",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705338.html",
-     "text": "\"Neue Stufe der Eskalation im Alltag und nicht an der Front\", Mariia Fedorova, ARD Kiew, zur Lage in der Ukraine",
-     "published": "2026-12-22T09:54:49.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-69ba36fe60",
-   "date": "2026-12-22",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-     "text": "Kurz vor den Feiertagen springt der DAX nach oben, zeitweise sogar über die Marke von 26.000 Punkten. Doch die Sorgen in der KI-Welt wegen der neuen US-Exportkontrollen für Chips werden größer.",
-     "published": "2026-12-22T09:02:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c24d8e6b54",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Selbstinszenierung im Journalismus: Nachwuchsjournalistin sucht Reichweite",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Selbstinszenierung-im-Journalismus/!6240222/",
-     "text": "Eine Journalistin postet ohne Konsens ein Bild aus einem OP-Saal. Über die Tücken einer Branche, in der je­de*r zur „Personal Brand“ werden soll. mehr...",
-     "published": "2026-12-22T11:30:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-fa30cbbf90",
-   "date": "2026-12-22",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Covid- und Grippewelle: Alle Jahre wieder Covid",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Covid--und-Grippewelle/!6240582/",
-     "text": "Die Corona- und Influenzafälle steigen auch in Berlin wieder rasant. Doch der Infektionsschutz scheint aus dem Alltag verschwunden zu sein. mehr...",
-     "published": "2026-12-22T11:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-9f6510679b",
-   "date": "2026-12-22",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Bund verlängert Jobgarantie für PCK Raffinerie in Schwedt für sechs Monate",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/pck-raffinerie-schwedt-bund-beschaeftigungssicherung-juni-2027-brandenburg-wirtschaftsministerium.html",
-     "text": "Bund verlängert Jobgarantie für PCK Raffinerie in Schwedt für sechs Monate",
-     "published": "2026-12-22T12:04:10.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-aefb4f150f",
-   "date": "2026-12-22",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Konzert | Tristan Brusch im Theater des Westens: Herz- und Beinbruch",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/brusch-tristan-musiker-konzert-theater-des-westens-balladen.html",
-     "text": "Krücken, Krächzen, Klagelieder, in der längsten Nacht des Jahres verarztet Tristan Brusch sein Publikum mit bittersüßer Selbstironie.",
-     "published": "2026-12-22T12:03:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-66d72252b7",
-   "date": "2026-12-22",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Biologin: \"Kopfgeldprämie auf Waschbären ist reine Symbolpolitik\"",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/interview-biologin-berit-michler-waschbaeren-abschusspraemie.html",
-     "text": "10 Euro pro erlegten Waschbären: Das ist die Abschussprämie, die Jäger seit Anfang Dezember in Potsdam-Mittelmark bekommen. Aber kann mit der Jagd die Waschbären-Population wirklich eingedämmt werden? Und welche weiteren Lösungsansätze gibt es?",
-     "published": "2026-12-22T11:46:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-aa7aef46ea",
-   "date": "2026-12-22",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Ermittler haben 40 Jahre alten Mordfall in Berlin aufgeklärt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-mordfall-aufklaerung-40-jahre-cold-case.html",
-     "text": "Ermittler haben 40 Jahre alten Mordfall in Berlin aufgeklärt",
-     "published": "2026-12-22T11:11:57.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b536051902",
-   "date": "2026-12-22",
-   "area": "ai",
-   "kind": "topic",
-   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-     "text": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc.",
-     "published": "2026-12-22T11:00:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7d6510e6f3",
-   "date": "2026-12-22",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-     "text": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Sign up for the Breaking News US email Outgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing final address, saying “I’m not done …",
-     "published": "2026-12-22T12:10:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7132993272",
-   "date": "2026-12-22",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-     "text": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along.",
-     "published": "2026-12-22T11:00:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-491f70ca55",
-   "date": "2026-12-22",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Introducing OpenAI Voyager",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/voyager",
-     "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-     "published": "2026-12-21T14:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a2ab9bb832",
-   "date": "2026-12-22",
-   "area": "musik",
-   "kind": "topic",
-   "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
-     "text": "For more than 30 years I’ve been coming to Ray’s Jazz Shop with my aunt Sara, and though the shop keeps getting smaller, our connection stays as strong as ever In early December, I met my aunt Sara at Ray’s Jazz Shop inside Foyles, the famous bookstore on Charing Cross Road in London.",
-     "published": "2026-12-22T12:00:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a073d71b63",
-   "date": "2026-12-22",
-   "area": "musik",
-   "kind": "topic",
-   "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
-     "text": "Big retailers have decided the Christmas No 1 race is still worth fighting – as have activists with axes to grind. Between them, the magic of this British tradition could be ebbing away For more than half a century, the race for the Christmas No 1 single has been a peculiarly British obsession.",
-     "published": "2026-12-22T08:00:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-96e20ad210",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "essay",
-   "title": "Mapping our dynamic minds",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-     "text": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
-     "published": "2026-12-22T11:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-1729b3a3ce",
-   "date": "2026-12-22",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "analyse",
-   "title": "The WhatsApp trap: have hundreds of young people accused of blasphemy in Pakistan been framed?",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian Long Read",
-     "url": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
-     "text": "Blasphemy arrests have skyrocketed in Pakistan, where convictions can carry the death sentence, and accusations have led to mob violence. But some families of the accused believe their relatives are the victims of a sophisticated plot In mid-2023, when Shahid learned that his son had been arrested, …",
-     "published": "2026-12-22T05:00:54.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-afc13eac29",
-   "date": "2026-12-22",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Frost Children and Kim Petras Link Up for New EP",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/frost-children-and-kim-petras-link-up-for-new-ep/",
-     "text": "The three-track FC vs. KP is out now",
-     "published": "2026-12-22T17:26:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-52d51457cf",
-   "date": "2026-12-22",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Sault Return With Surprise Album Untitled (Courage)",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/sault-return-with-surprise-album-untitled-courage/",
-     "text": "It’s the collective’s second release of 2026",
-     "published": "2026-12-22T16:30:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5acc46fa72",
-   "date": "2026-12-22",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Solange Launches A Seat at the Table Archive",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
-     "text": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos",
-     "published": "2026-12-22T15:20:10.000Z"
     }
    ]
   }
