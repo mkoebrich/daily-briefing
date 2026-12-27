@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:30:10.833Z",
+ "generated": "2026-12-27T20:15:08.172Z",
  "today": "2026-12-27",
  "topics": [
   {
@@ -255,6 +255,70 @@
      "url": "https://social.heise.de/@heiseonline/117857656753845884",
      "text": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick. https://www.",
      "published": "2026-12-27T09:52:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f28f5805ed",
+   "date": "2026-12-27",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+     "text": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+     "published": "2026-12-27T13:59:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f598a9181f",
+   "date": "2026-12-27",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Ausstellung William Kentridge und Antike: Ob Eurydike aus der Unterwelt hätte zurückkommen wollen?",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Ausstellung-William-Kentridge-und-Antike/!6240351/",
+     "text": "Im Archäologischen Nationalmuseum Athen meditiert William Kentridge mit Rainer Maria Rilke über den Schlaf der Steine. mehr...",
+     "published": "2026-12-27T13:48:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-868a6a3dbf",
+   "date": "2026-12-27",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Doja Cat Releases Surprise Mixtape Girljunk",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
+     "text": "“enjoy my mixtape or don’t but i hope you do”",
+     "published": "2026-12-27T14:39:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-005c4a80c0",
+   "date": "2026-12-27",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Frank Ocean Debuts New Song",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
+     "text": "The sparse, currently untitled track features actress Taylor Russell",
+     "published": "2026-12-27T13:51:38.000Z"
     }
    ]
   },
