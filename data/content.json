@@ -1,7 +1,296 @@
 {
- "generated": "2026-12-27T20:15:08.172Z",
- "today": "2026-12-27",
+ "generated": "2026-12-28T13:46:58.505Z",
+ "today": "2026-12-28",
  "topics": [
+  {
+   "id": "f-c64e4dc68e",
+   "date": "2026-12-28",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+     "text": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+     "published": "2026-12-28T13:32:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bbef1bdbfc",
+   "date": "2026-12-28",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+     "text": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
+     "published": "2026-12-28T13:09:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3c244a6833",
+   "date": "2026-12-28",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
+     "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
+     "published": "2026-12-28T11:53:56.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-46b20e98f5",
+   "date": "2026-12-28",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+     "text": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
+     "published": "2026-12-28T11:22:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c0a7b64e14",
+   "date": "2026-12-28",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+     "text": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+     "published": "2026-12-28T12:20:38.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e5a6cb2232",
+   "date": "2026-12-28",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707458.html",
+     "text": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
+     "published": "2026-12-28T04:47:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e4f485e68c",
+   "date": "2026-12-28",
+   "area": "ai",
+   "kind": "topic",
+   "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
+     "text": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+     "published": "2026-12-28T04:44:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-867c5a10a3",
+   "date": "2026-12-28",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Ausblick auf 2027: Rot-Rot-Grün ist nicht nur in Berlin möglich",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Ausblick-auf-2027/!6235315/",
+     "text": "Die Union ist in der Krise und die SPD punktet mit Manuela Schwesig. 2027 sind die Chancen für Mehrheiten links der Mitte so groß wie lange nicht. mehr...",
+     "published": "2026-12-28T11:43:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2b22223483",
+   "date": "2026-12-28",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Endspurt für Rot-Grün-Rot in Berlin: Zum Erfolg verdammt",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Endspurt-fuer-Rot-Gruen-Rot-in-Berlin/!6240989/",
+     "text": "Berlin bezahlbar machen und dabei sparen müssen: Bald wissen wir, wie das Linksbündnis das schaffen will. Und ob die Basis da überhaupt mitspielt. mehr...",
+     "published": "2026-12-27T13:52:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a741692b02",
+   "date": "2026-12-28",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Silvester-Newsblog: Böllerverkauf startet +++ BVG verstärkt Angebot",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-newsblog-ticker.html",
+     "text": "Die Vorbereitungen auf die Silvesterfeierlichkeiten laufen. Böllerverbotszonen und -zeiten sind bereits bekannt, ein gesamtes Verbot gibt es auch in diesem Jahr nicht. Die BVG verstärkt ihr Personal.",
+     "published": "2026-12-28T13:35:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-d8bba45753",
+   "date": "2026-12-28",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Silvester in Berlin und Brandenburg: Was gilt wann und wo?",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-silvester-regeln-feuerwerk-verkauf-verbot-zonen-party.html",
+     "text": "Silvester und Neujahr rücken immer näher. Ab wann darf man wo Feuerwerk kaufen? Wo liegen Böller-Verbotszonen? Und wie kann man kostenfrei feiern? Hier kommen Antworten auf häufig gestellte Fragen.",
+     "published": "2026-12-28T13:26:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bcff65f1de",
+   "date": "2026-12-28",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "E-Scooter, Musterung, Klassenarbeiten: Das ändert sich für Verbraucher 2027",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-kindergeld-akkus-bundeswehr-musterung-fuehrerschein.html",
+     "text": "Die Musterung beim Bund soll verpflichtend, Akkus austauschbar und der Führerschein künftig billiger werden. Diese und weitere Änderungen warten 2027 auf die Menschen in Berlin und Brandenburg.",
+     "published": "2026-12-28T12:56:05.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-88f8d4ffed",
+   "date": "2026-12-28",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Britain’s safeguards against AI attacks are too weak | Letters",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
+     "text": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI laboratories.",
+     "published": "2026-12-27T16:03:10.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7349c30e73",
+   "date": "2026-12-28",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+     "text": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations people should make for emergencies, saying he was concerned about increasing cyber attacks.",
+     "published": "2026-12-28T13:41:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-1f3e90b021",
+   "date": "2026-12-28",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Bakers bemoan impossible cake designs inspired by AI",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+     "text": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era.",
+     "published": "2026-12-28T12:00:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-62f3fe53cd",
+   "date": "2026-12-28",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+     "text": "(Self-released) Released on Instagram, this untitled lo-fi number is every bit the match of the run of classics he ended in 2020 For some people, Christmas genuinely is the most wonderful time of the year: noses are unironically lifted up to the smell of roasting chestnuts or pine needles, and Last …",
+     "published": "2026-12-28T13:14:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-45cb6e7422",
+   "date": "2026-12-28",
+   "area": "musik",
+   "kind": "topic",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+     "text": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
+     "published": "2026-12-27T16:48:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-eb6f320efb",
+   "date": "2026-12-28",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "Best of 2026: The selling of the Krays: how two mediocre criminals created their own legend – podcast",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/audio/2026/dec/28/best-of-2026-the-selling-of-the-krays-how-two-mediocre-criminals-created-their-own-legend-podcast",
+     "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors.",
+     "published": "2026-12-28T05:00:11.000Z"
+    }
+   ]
+  },
   {
    "id": "f-845275eabf",
    "date": "2026-12-27",
@@ -1202,359 +1491,6 @@
      "url": "https://www.theguardian.com/uk-news/2026/dec/24/mars-tapes-manchester-uk-music-cassette-shop",
      "text": "Mars Tapes in Manchester sees new wave of young people buying cassettes as an alternative – or in addition – to streaming music With the rise in CDs, then streaming, and a concurrent resurgence in vinyl, cassettes are seen by many as a thing of the past: an inconvenient and outdated medium.",
      "published": "2026-12-24T13:00:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0f26fe62fe",
-   "date": "2026-12-23",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
-     "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
-     "published": "2026-12-23T10:16:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-dd0472b3b3",
-   "date": "2026-12-23",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "tagesschau24 verabschiedet sich und begrüßt Sie zu tagesschau live",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706016.html",
-     "text": "tagesschau24 verabschiedet sich und begrüßt Sie zu tagesschau live",
-     "published": "2026-12-23T09:16:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-eeda3d43de",
-   "date": "2026-12-23",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Eisenkot bei Trump – so lief das erste Treffen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706022.html",
-     "text": "Eisenkot bei Trump – so lief das erste Treffen",
-     "published": "2026-12-23T11:21:14.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-14cf54990a",
-   "date": "2026-12-23",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "US-Schauspieler und Regisseur Clint Eastwood gestorben",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705982.html",
-     "text": "US-Schauspieler und Regisseur Clint Eastwood gestorben",
-     "published": "2026-12-23T11:23:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5dc87d33c0",
-   "date": "2026-12-23",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-     "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
-     "published": "2026-12-23T08:53:41.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-57ff23c750",
-   "date": "2026-12-23",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Lektüretipps zu Weihnachten: Lesen, schenken, kämpfen",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Lektueretipps-zu-Weihnachten/!6238799/",
-     "text": "Ein Jahr geht zu Ende. Was bleibt, sind nicht zuletzt die Bücher, die uns helfen, wir selbst zu bleiben – oder ganz anders werden zu können. mehr...",
-     "published": "2026-12-23T10:39:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f506ed9ace",
-   "date": "2026-12-23",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Ein Unfall und seine Geschichte: Schutzengel auf der Autobahn",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Ein-Unfall-und-seine-Geschichte/!6239500/",
-     "text": "Nach einem Unfall weiß man, wer einem hilft und wer nicht. Die Berliner brauchen lange oder machen sich einen schlanken Fuß. Ganz anders Brandenburg. mehr...",
-     "published": "2026-12-23T08:57:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2bb6de726e",
-   "date": "2026-12-23",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Berliner Hilfe für die Ukraine: „Man spielt ein bisschen Gott“",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Berliner-Hilfe-fuer-die-Ukraine/!6239260/",
-     "text": "Der Verein Be an Angel traut sich bis an die Front, um Hilfe zu liefern und Kranke zu evakuieren. Die Lage sei dramatisch, sagt Gründer Andreas Tölke. mehr...",
-     "published": "2026-12-23T07:07:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-02e613aa22",
-   "date": "2026-12-23",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Regierungsbildung in Berlin: Frische Unterstützung für rot-grün-rote Koalition in Berlin",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Regierungsbildung-in-Berlin/!6240685/",
-     "text": "Ver­hand­le­r:in­nen von Linken, Grünen und SPD wollen bald den Koalitionsvertrag vorstellen. Nun kommt Rückenwind von Ge­werk­schaft­le­r:in­nen. mehr...",
-     "published": "2026-12-22T15:52:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e4c55ef11e",
-   "date": "2026-12-23",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Reinickendorfer Einsamkeitsbeauftragte: \"Es kann jeden treffen\"",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/einsamkeit-grossstadt-einsamkeitsbeauftragte-berlin-reinickendorf.html",
-     "text": "Katharina Schulz ist Berlins einzige Vollzeit-Einsamkeitsbeauftragte. Für den Bezirk Reinickendorf versucht sie, einsame Menschen aufzufangen. Und die sind bei weitem nicht nur unter den Senioren zu finden.",
-     "published": "2026-12-23T11:42:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2e615962b2",
-   "date": "2026-12-23",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "55-Jähriger bedroht Polizisten mit Armbrust und wird erschossen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/polizei-mann-erschossen-armbrust-sek-schusswaffe-fuerstenwalde-oderspree-brandenburg-hund.html",
-     "text": "55-Jähriger bedroht Polizisten mit Armbrust und wird erschossen",
-     "published": "2026-12-23T11:02:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2d9a854b81",
-   "date": "2026-12-23",
-   "area": "ai",
-   "kind": "topic",
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-     "text": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.",
-     "published": "2026-12-23T10:23:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-baf74f8f7e",
-   "date": "2026-12-23",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
-     "text": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluations Anthropic’s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue …",
-     "published": "2026-12-23T10:03:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c91f589414",
-   "date": "2026-12-23",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Christmas turkeys: the 11 worst films released in 2026",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
-     "text": "This year wasn’t just about masterpieces, or even heroic failures – we got our fair share of truly awful films as well. Here’s the pick of 2026’s disasters The 50 best films of 2026 in the UK The best culture of 2026 Summed up in a sentence Vanity-project documentary about the Slovenian former …",
-     "published": "2026-12-23T07:00:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0f86d4f63f",
-   "date": "2026-12-23",
-   "area": "ai",
-   "kind": "topic",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/chatgpt-financial-services-updates",
-     "text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-     "published": "2026-12-22T19:00:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-92b8b0ac9b",
-   "date": "2026-12-23",
-   "area": "musik",
-   "kind": "topic",
-   "title": "The 10 best jazz albums of 2026",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
-     "text": "Enrico Rava fuses improv and lyricism, Maria Schneider considers our noisy digital world and Julie Campiche’s jazz harp vaults genres • More on the best music of 2026 • More on the best culture of 2026 The UK-born bass virtuoso and 1960s Thelonious Monk and Miles Davis sideman turned 80 this year …",
-     "published": "2026-12-22T14:00:05.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-97a9a5b2aa",
-   "date": "2026-12-23",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
-     "text": "Singer and actor makes candid revelations in Timberlake docuseries, linking childhood trauma to alcohol use and a poor relationship with his father later in life Justin Timberlake has reflected further on the abuse he allegedly faced at the hands of a pastor linked to the daycare centre he attended …",
-     "published": "2026-12-23T02:00:19.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-9164198950",
-   "date": "2026-12-23",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "essay",
-   "title": "Penny, here",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Aeon",
-     "url": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
-     "text": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
-     "published": "2026-12-23T11:01:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-8632a80cc0",
-   "date": "2026-12-23",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Ausstellung zu imperialer Hafenpolitik: Wo die Kanonenboote losfuhren",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Ausstellung-zu-imperialer-Hafenpolitik/!6239000/",
-     "text": "Spuren bis heute: Um kaiserlich-koloniale Geschichte geht es in „After the Archipelago – Begegnungen mit Wilhelms Hafen“ in Wilhelmshaven. mehr...",
-     "published": "2026-12-23T11:58:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-719a159a3b",
-   "date": "2026-12-23",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Charli XCX Rebukes Sky Ferreira’s “Destructive” Claims Over Wuthering Heights Demo",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/charli-xcx-rebukes-sky-ferreiras-destructive-claims-over-wuthering-heights-demos/",
-     "text": "After Ferreira claimed “Chains of Love” was her demo, Charli said co-writer Justin Raisen sent her the track two years before Ferreira’s involvement",
-     "published": "2026-12-23T12:25:25.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0fe0d62d8d",
-   "date": "2026-12-23",
-   "area": "musik",
-   "kind": "topic",
-   "title": "The 10 best global albums of 2026",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
-     "text": "Gaia Wilmer reworks Gilberto Gil, Serokolo 7 provides a dancefloor barrage and Brazilian Joyce Moreno makes a late-career gem • More on the best music of 2026 • More on the best culture of 2026 Pakistani American vocalist Ali Sethi embodies an aching sense of yearning in this collaboration with …",
-     "published": "2026-12-23T14:00:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7391ae169e",
-   "date": "2026-12-23",
-   "area": "musik",
-   "kind": "topic",
-   "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
-     "text": "From Badly Drawn Boy to a Yoko Ono B-side, readers share their obscure festive favourites As the charts again fill up with the same old tired hits streamed every December, you may be wondering if there is anything more to Christmas music than an endless loop of Wham! and Wizzard.",
-     "published": "2026-12-23T13:00:33.000Z"
     }
    ]
   }
