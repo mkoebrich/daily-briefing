@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:20:43.635Z",
+ "generated": "2026-12-29T13:12:14.899Z",
  "today": "2026-12-29",
  "topics": [
   {
@@ -246,6 +246,54 @@
      "url": "https://social.heise.de/@heiseonline/117865654753909396",
      "text": "Suchen ohne KI-Texte: So einfach können Google und Bing sein Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein. https://www.",
      "published": "2026-12-28T19:46:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-54ae83631b",
+   "date": "2026-12-29",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Männer bei der Geburt: „Wer ist da nicht überfordert?“",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Maenner-bei-der-Geburt/!6235392/",
+     "text": "Der Gynäkologe an der Berliner Charité Matthias David hat über Väter im Kreißsaal geforscht. Die seien dort nicht immer hilfreich. mehr...",
+     "published": "2026-12-29T11:03:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-60fe2bccce",
+   "date": "2026-12-29",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Eisbären Berlin: Auch Vikingstad fehlt mehrere Wochen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-eishockey-eisbaeren-vikingstad-verletzung-ausfall.html",
+     "text": "Eisbären Berlin: Auch Vikingstad fehlt mehrere Wochen",
+     "published": "2026-12-29T12:54:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e14842f829",
+   "date": "2026-12-29",
+   "area": "musik",
+   "kind": "topic",
+   "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+     "text": "A new compilation of 1980s post-punk, synth-pop and experimental oddities uncovers the anarchic, rebellious sounds that flourished as Spain emerged from dictatorship – and challenges the familiar story of the Movida Madrileña Strange things happen when a dictator dies.",
+     "published": "2026-12-29T06:00:43.000Z"
     }
    ]
   },
