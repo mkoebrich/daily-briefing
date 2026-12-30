@@ -1,7 +1,263 @@
 {
- "generated": "2026-12-29T21:57:51.969Z",
- "today": "2026-12-29",
+ "generated": "2026-12-30T12:25:18.033Z",
+ "today": "2026-12-30",
  "topics": [
+  {
+   "id": "f-faff6da8f8",
+   "date": "2026-12-30",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+     "text": "Europas Währungshüter erwarten für 2027 einen neuen Inflationsschub. Die Analyse ist aber umstritten. Als sicher gilt hingegen, dass die Preise in Deutschland erst mal steigen werden. Von Klaus-Rainer Jackisch.",
+     "published": "2026-12-30T12:14:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-53fb43d7bb",
+   "date": "2026-12-30",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "text": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "published": "2026-12-30T04:10:26.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-268aefc605",
+   "date": "2026-12-30",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "USA führen offenbar Gespräche mit Kuba",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1708584.html",
+     "text": "USA führen offenbar Gespräche mit Kuba",
+     "published": "2026-12-30T08:11:24.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e19f4c08fd",
+   "date": "2026-12-30",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "UN-Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1708514.html",
+     "text": "UN-Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+     "published": "2026-12-30T04:57:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-897372c472",
+   "date": "2026-12-30",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Todeszahl bei Hauseinsturz in Leverkusen steigt auf acht",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1708576.html",
+     "text": "Todeszahl bei Hauseinsturz in Leverkusen steigt auf acht",
+     "published": "2026-12-30T08:14:07.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-94729ec4cb",
+   "date": "2026-12-30",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Erfolge im All und beim Kampf gegen Krebs: Wissenschaftliche Highlights 2026",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html",
+     "text": "Zum ersten Mal seit über 50 Jahren flogen Astronauten wieder um den Mond, KI löste mathematische Probleme: 2026 gab es einige wissenschaftliche Highlights. Auch deutsche Wissenschaftler waren beteiligt. Von M. Lang und L. Boucheligua.",
+     "published": "2026-12-29T10:21:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a05faf61e9",
+   "date": "2026-12-30",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Es bezeichnet Wut und Träume: Ein Geist, der sich selbst zerfleischt",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Es-bezeichnet-Wut-und-Traeume/!6238633/",
+     "text": "Dante war der Erste, der das Wort „bizarr“ in seiner „Göttlichen Komödie“ benutzte. Eine Ausstellung in der Berliner Kunstbibliothek nähert sich der Geschichte des Wortes an. mehr...",
+     "published": "2026-12-30T10:37:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-712766e6b9",
+   "date": "2026-12-30",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Rigaer Straße 94 in Berlin: Aktivistische Besetzer und private Türsteher",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Rigaer-94/!6241686/",
+     "text": "Un­ter­stüt­ze­r:in­nen der Rigaer 94 besetzen das Wahlkreisbüro von Elif Eralp. In Friedrichshain stehen derweil sogar geladene Gäste vor verschlossener Tür. mehr...",
+     "published": "2026-12-29T15:19:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3252ad1fc1",
+   "date": "2026-12-30",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Mutmaßliche Erpressung eskaliert: Schlägerei auf der Sonnenallee",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-neukoelln-raeuberische-erpressung-restaurant-beil-.html",
+     "text": "Mutmaßliche Erpressung eskaliert: Schlägerei auf der Sonnenallee",
+     "published": "2026-12-30T11:41:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0c11f969fb",
+   "date": "2026-12-30",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Anwälte streiten über Ausnahmesituation in der \"Rigaer94\"",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/rigaer94-rigaer-strasse-berlin-raeumung-sicherheitsdienst-stromversorgung.html",
+     "text": "Nach der Räumungsaktion herrscht Chaos in der Rigaer Straße 94: Die Stromversorgung für Teile des Hauses ist gekappt, Security-Mitarbeiter sind im Gebäude. Anwälte der Eigentümer-Firma und der Hausbewohner machen sich gegenseitig Vorwürfe.",
+     "published": "2026-12-30T09:30:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5d9af21c30",
+   "date": "2026-12-30",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Berlin und Brandenburg: KI-generierte Anträge überfluten Gerichte",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-gerichte-kuenstliche-intelligenz-ueberlastung.html",
+     "text": "Berlin und Brandenburg: KI-generierte Anträge überfluten Gerichte",
+     "published": "2026-12-30T08:11:08.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-04ec1ed3f6",
+   "date": "2026-12-30",
+   "area": "ai",
+   "kind": "topic",
+   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+     "text": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “serious loss of …",
+     "published": "2026-12-30T11:46:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2e3fd36c19",
+   "date": "2026-12-30",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+     "text": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do.",
+     "published": "2026-12-30T12:00:20.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-85fd945193",
+   "date": "2026-12-30",
+   "area": "ai",
+   "kind": "topic",
+   "title": "AI agents could be tasked with running disinformation drives, experts warn",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+     "text": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, …",
+     "published": "2026-12-30T08:00:16.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5c29da1364",
+   "date": "2026-12-30",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+     "text": "‘Mr Wigan Casino’ turned nightclub into venue that drew more than 4m visitors before becoming star in his own right • Share your memories of northern soul and Wigan Casino Tributes have been paid to the pioneering northern soul DJ Russ Winstanley, who has died aged 74.",
+     "published": "2026-12-30T11:56:43.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-1c5f4bf255",
+   "date": "2026-12-30",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117875060478580044",
+     "text": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten? Wie können wir die Zukunft mit KI aktiv mitgestalten? Ein CCC-Workshop sammelt Ideen von Public AI bis zu Öffentlichkeitskampagnen. https://www.",
+     "published": "2026-12-30T11:38:03.000Z"
+    }
+   ]
+  },
   {
    "id": "f-2017870557",
    "date": "2026-12-29",
@@ -1207,311 +1463,6 @@
      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-marienfelde-raubueberfall-autofahrer-schusswaffe-auto-gestohlen.html",
      "text": "Bewaffneter Raubüberfall in Berlin-Marienfelde: Männer stehlen Auto",
      "published": "2026-12-26T16:07:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-19526f6010",
-   "date": "2026-12-25",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
-     "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
-     "published": "2026-12-25T11:45:40.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-cf819b6eab",
-   "date": "2026-12-25",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-     "text": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Appelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
-     "published": "2026-12-25T01:00:15.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-1527a4bfbc",
-   "date": "2026-12-25",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
-     "text": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
-     "published": "2026-12-25T06:12:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7b7e476c1b",
-   "date": "2026-12-25",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Dankbarkeit ist zentraler Begriff in Weihnachtsansprache von Bundespräsident Steinmeier",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706736.html",
-     "text": "Dankbarkeit ist zentraler Begriff in Weihnachtsansprache von Bundespräsident Steinmeier",
-     "published": "2026-12-25T11:06:18.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-824c462ef2",
-   "date": "2026-12-25",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Mariia Fedorova, ARD Kiew, zur Waffenruhe zwischen Russland und Ukraine",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706740.html",
-     "text": "Mariia Fedorova, ARD Kiew, zur Waffenruhe zwischen Russland und Ukraine",
-     "published": "2026-12-25T11:13:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f4f4ec81fb",
-   "date": "2026-12-25",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-     "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
-     "published": "2026-12-25T07:40:55.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-d25b507afd",
-   "date": "2026-12-25",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Erzbischof Koch wirbt zu Weihnachten für \"Zeichen der Gemeinsamkeit\"",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-erzbischof-koch-bischof-staeblein.html",
-     "text": "Erzbischof Koch wirbt zu Weihnachten für \"Zeichen der Gemeinsamkeit\"",
-     "published": "2026-12-24T19:28:39.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5b4f8d71b1",
-   "date": "2026-12-25",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Bildergalerie: Zwischen den Jahren - Was hinter den Rauhnächten steckt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/bilder-was-hinter-den-rauhnaechten-steckt.html",
-     "text": "Die Rauhnächte sind ein alter Brauch, der seit einigen Jahren eine Renaissance erfährt. Wir erklären, warum man in dieser Zeit keine Wäsche wäscht und was die Rauhnächte mit Bleigießen zu tun haben.",
-     "published": "2026-12-24T15:05:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-be5807adeb",
-   "date": "2026-12-25",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Berliner Arche und \"Hofbräu\" laden Bedürftige zum Weihnachtsessen ein",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/beduerftige-familien-weihnachtsessen-arche-hofbraeu.html",
-     "text": "Berliner Arche und \"Hofbräu\" laden Bedürftige zum Weihnachtsessen ein",
-     "published": "2026-12-24T14:54:48.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-2d072d5a60",
-   "date": "2026-12-25",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Weihnachtsbader schwimmen Heiligabend im Senftenberger See",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/weihnachtsbaden-senftenberger-see.html",
-     "text": "Weihnachtsbader schwimmen Heiligabend im Senftenberger See",
-     "published": "2026-12-24T14:24:52.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-dd3bbf1afa",
-   "date": "2026-12-25",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
-     "text": "Exclusive: Only a third of people at ease with tech-enabled spectacles being used by neighbours or in local shops If you’re unwrapping a pair of smart glasses this Christmas, prepare for some awkward encounters.",
-     "published": "2026-12-25T06:00:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-34d887f746",
-   "date": "2026-12-25",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-     "text": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service …",
-     "published": "2026-12-25T05:00:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a557aeb91d",
-   "date": "2026-12-25",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Experience: I turned myself into a human chatbot",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/25/experience-i-turned-myself-into-a-human-chatbot",
-     "text": "It started as a joke between friends – we wondered whether a random guy could answer people’s questions instead of AI. Soon, I was fielding thousands of prompts an hour In April, a billboard appeared in San Francisco, advertising a new AI.",
-     "published": "2026-12-25T05:00:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a0e011fb29",
-   "date": "2026-12-25",
-   "area": "musik",
-   "kind": "topic",
-   "title": "The Blue Nile’s Robert Bell Dies at 74",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/the-blue-niles-robert-bell-dies-at-74/",
-     "text": "The band’s co-founder and multi-instrumentalist met Paul Buchanan and Paul Joseph “PJ” Moore at the University of Glasgow",
-     "published": "2026-12-24T22:45:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-51048cdb01",
-   "date": "2026-12-25",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Jungle Brothers’ DJ Sammy B Dies at 59",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/jungle-brothers-dj-sammy-b-dies-at-59/",
-     "text": "The co-founder of the Native Tongues rap trio fused hip-hop, jazz, funk, and house into his unmistakable sound",
-     "published": "2026-12-24T22:31:32.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-18facd0b92",
-   "date": "2026-12-25",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Noch ein paar der zuletzt hier besonders häufig geteilten # News : Helmholtz-Forscher …",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "heise online (Mastodon)",
-     "url": "https://social.heise.de/@heiseonline/117845479370440803",
-     "text": "Noch ein paar der zuletzt hier besonders häufig geteilten # News : Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe https://www. heise.de/news/Forschungsteam-e …",
-     "published": "2026-12-25T06:15:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-14b0b02b91",
-   "date": "2026-12-25",
-   "area": "allgemein",
-   "kind": "background",
-   "bg": "analyse",
-   "title": "Best of 2026: ‘Lawrence is karma’: the gangster who became an icon of Modi’s India – podcast",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian Long Read",
-     "url": "https://www.theguardian.com/news/audio/2026/dec/25/best-of-2026-lawrence-is-karma-the-gangster-who-became-an-icon-of-modis-india-podcast",
-     "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors.",
-     "published": "2026-12-25T05:00:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-25e6099a76",
-   "date": "2026-12-25",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Stromnetz Berlin meldet Versorgungsausfall: Mehere Straßen in Wilmersdorf ohne Strom",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-wilmersdorf-charlottenburg-berlin.html",
-     "text": "Stromnetz Berlin meldet Versorgungsausfall: Mehere Straßen in Wilmersdorf ohne Strom",
-     "published": "2026-12-25T17:37:02.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-8141c07c04",
-   "date": "2026-12-25",
-   "area": "musik",
-   "kind": "topic",
-   "title": "The 10 best experimental albums of 2026",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/25/the-10-best-experimental-albums-of-2026",
-     "text": "Vanishing Twin find their sweet spot, Sofie Birch channels joy and the Tara Clerkin Trio push their spacey instrumentals into song-like forms • More on the best music of 2026 • More on the best culture of 2026 The first outing from Melbourne duo Synergy Trilogy is a collection of 11 lo-fi dream-pop …",
-     "published": "2026-12-25T14:00:54.000Z"
     }
    ]
   }
