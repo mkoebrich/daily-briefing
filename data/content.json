@@ -1,7 +1,271 @@
 {
- "generated": "2026-12-30T21:43:01.490Z",
- "today": "2026-12-30",
+ "generated": "2026-12-31T12:47:19.977Z",
+ "today": "2026-12-31",
  "topics": [
+  {
+   "id": "f-44b71e3c32",
+   "date": "2026-12-31",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
+     "text": "Der Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Und was bringt der Spritpreisdeckel?",
+     "published": "2026-12-31T11:56:44.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3af330edf4",
+   "date": "2026-12-31",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Bundeskanzler Merz wirbt in Neujahrsansprache um Zuversicht",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709030.html",
+     "text": "Bundeskanzler Merz wirbt in Neujahrsansprache um Zuversicht",
+     "published": "2026-12-31T12:00:11.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-95b3d2c94b",
+   "date": "2026-12-31",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Russland und Ukraine tauschen Gefangene aus",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709020.html",
+     "text": "Russland und Ukraine tauschen Gefangene aus",
+     "published": "2026-12-31T11:50:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-cb700c40c3",
+   "date": "2026-12-31",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Gedenken an Brandkatastrophe im Schweizer Skiort Crans-Montana",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709022.html",
+     "text": "Gedenken an Brandkatastrophe im Schweizer Skiort Crans-Montana",
+     "published": "2026-12-31T11:54:52.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2076cd455f",
+   "date": "2026-12-31",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Überall auf der Welt feiern die Menschen heute den Jahreswechsel",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709024.html",
+     "text": "Überall auf der Welt feiern die Menschen heute den Jahreswechsel",
+     "published": "2026-12-31T12:02:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-dd537ca78c",
+   "date": "2026-12-31",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+     "text": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+     "published": "2026-12-30T18:37:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0ccfba9fd9",
+   "date": "2026-12-31",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "\"Gen Z regelt Berlin\" ruft zu Demonstration an Silvester auf",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-gen-z-regelt-silvester-demo-polizei.html",
+     "text": "Ein letztes Mal in diesem Jahr will die Jugendbewegung \"Gen Z regelt\" an Silvester demonstrieren. Mehrere linke Organisationen und die Ortsgruppe \"Gen Z regelt Berlin\" haben zu dem Protest aufgerufen.",
+     "published": "2026-12-31T10:41:25.000Z"
+    },
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Berliner-Silvester-ohne-Boellerverbot/!6242307/",
+     "text": "Mehr als 100 Kugelbomben hat die Polizei in Berlin schon beschlagnahmt. Wenige Stunden vor Silvester kommen mehrere Lkw-Ladungen Pyrotechnik hinzu. mehr...",
+     "published": "2026-12-31T09:25:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-66da4fb76f",
+   "date": "2026-12-31",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Neues europäisches Asylsystem: Kinder auch im BER festgehalten",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Neues-europaeisches-Asylsystem/!6241772/",
+     "text": "Über Weihnachten waren vier Kinder aus Syrien mit ihren beiden Müttern eingesperrt. Berliner Flüchtlingsrat kritisiert miserable Haftbedingungen am BER. mehr...",
+     "published": "2026-12-30T15:30:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2dd58bc3a5",
+   "date": "2026-12-31",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Silvester-Newsblog: ++ Polizei und Feuerwehr erwartet Großeinsatz ++",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+     "text": "Zwei große Partys, mehrere Demos, Böller-Verbotszonen: Die Polizei ist an Silvester in Berlin mit tausenden Kräften im Einsatz. Alle aktuellen Informationen im Liveticker.",
+     "published": "2026-12-31T12:42:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-df70d2918f",
+   "date": "2026-12-31",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Neuer Schweinepest-Fall in Märkisch-Oderland",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/afrikanische-schweinepest-mol-ausbruch.html",
+     "text": "Neuer Schweinepest-Fall in Märkisch-Oderland",
+     "published": "2026-12-31T11:20:36.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2888965a22",
+   "date": "2026-12-31",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+     "text": "Alexandr Wang expressed regret for remarks in which he said AI might hollow out ‘the entirety of human society’ Alexandr Wang, Meta’s chief AI officer, apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society.",
+     "published": "2026-12-30T19:53:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-040342b4fa",
+   "date": "2026-12-31",
+   "area": "ai",
+   "kind": "topic",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+     "text": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane …",
+     "published": "2026-12-31T12:00:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-6661585627",
+   "date": "2026-12-31",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+     "text": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
+     "published": "2026-12-31T12:00:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-539c5b43d3",
+   "date": "2026-12-31",
+   "area": "musik",
+   "kind": "topic",
+   "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+     "text": "Rose-coloured memories of the scruffy Wigan Casino, journeys to the north-west and music that lasted a lifetime all left their mark on our readers Northern soul DJ legend Russ Winstanley, who has died at the age of 74 , left behind one of the country’s most important musical legacies.",
+     "published": "2026-12-30T19:44:31.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-f4aecdd3e6",
+   "date": "2026-12-31",
+   "area": "ai",
+   "kind": "topic",
+   "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken KI-Avatare …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117880931197241922",
+     "text": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“. https://www.",
+     "published": "2026-12-31T12:31:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-d0fd227328",
+   "date": "2026-12-31",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "The bomb-maker next door",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
+     "text": "His neighbours said he was a ‘gentle soul’ who stopped to talk to everybody. But when John ‘Spike’ Nelson died, police found more than 400 bombs and booby-traps in his ramshackle house in Merseyside This piece first appeared in Dispatch He had only been gone for 45 minutes, but the body was already …",
+     "published": "2026-12-31T05:00:41.000Z"
+    }
+   ]
+  },
   {
    "id": "f-faff6da8f8",
    "date": "2026-12-30",
@@ -1239,246 +1503,6 @@
      "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
      "text": "The sparse, currently untitled track features actress Taylor Russell",
      "published": "2026-12-27T13:51:38.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-419788b105",
-   "date": "2026-12-26",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-     "text": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
-     "published": "2026-12-26T07:49:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c80adbf530",
-   "date": "2026-12-26",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
-     "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
-     "published": "2026-12-26T02:51:34.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-0b6ed2b6e1",
-   "date": "2026-12-26",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706906.html",
-     "text": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf",
-     "published": "2026-12-25T22:31:28.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-25349ce590",
-   "date": "2026-12-26",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706892.html",
-     "text": "Weihnachtsansprache des Bundespräsidenten Steinmeier",
-     "published": "2026-12-25T19:31:13.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-743795b5c8",
-   "date": "2026-12-26",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706876.html",
-     "text": "Russland und die Ukraine werfen sich gegenseitig Verstöße gegen vereinbarte Waffenruhe vor",
-     "published": "2026-12-25T19:15:43.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-cc0edbe440",
-   "date": "2026-12-26",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-     "text": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
-     "published": "2026-12-26T06:21:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e2eda3b767",
-   "date": "2026-12-26",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-     "text": "Bei seiner fünften Weihnachtsansprache sprach König Charles III. über KI, über Menschlichkeit - und über Entfremdung. Auffallend: In den begleitenden Videoschnipseln von Familienmitgliedern kam Prinz Harry nicht vor. Von F. Hoppen.",
-     "published": "2026-12-25T18:41:30.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6a5573061a",
-   "date": "2026-12-26",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Berlin: Mutmaßlicher Sprengstoffanschlag auf auf leeres Büro",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/explosion-buero-berlin-britz-keine-verletzten.html",
-     "text": "Berlin: Mutmaßlicher Sprengstoffanschlag auf auf leeres Büro",
-     "published": "2026-12-26T11:11:44.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-869848af4c",
-   "date": "2026-12-26",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Kulturszene: Gorzów zieht Künstler in die polnische Provinz",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/kultur-kunst-polen-gorzow-museum-berlin-ausstellung-kuenstler.html",
-     "text": "Galerien und Museum in Berlin und Warschau ziehen regelmäßig zahlreiche Interessierte in ihre Hallen. Gorzów liegt quasi auf halber Strecke zwischen den Metropolen und muss sich in Sachen Kunst nicht verstecken. Das lockt auch Kulturschaffende aus den großen Städten.",
-     "published": "2026-12-26T10:44:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-be439d2cf3",
-   "date": "2026-12-26",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Mann aus Berlin in Therme in Bad Saarow durch Schüsse verletzt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/schuesse-auf-berliner-in-therme-bad-saarow.html",
-     "text": "In der Therme in Bad Saarow in Brandenburg ist am späten Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Im Anschluss flüchteten mehrere Männer in Bademänteln.",
-     "published": "2026-12-26T10:31:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-c5eca73d78",
-   "date": "2026-12-26",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Western public opinion towards AI defined by distrust, survey finds",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-     "text": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower …",
-     "published": "2026-12-26T08:08:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e50fbfb925",
-   "date": "2026-12-26",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-     "text": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful people too.",
-     "published": "2026-12-26T11:00:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-57254dc15f",
-   "date": "2026-12-26",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-     "text": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027 I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting. Something that didn’t plunge us all immediately into doom, gloom and general dystopia.",
-     "published": "2026-12-26T11:00:20.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e8f740b9ac",
-   "date": "2026-12-26",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Berliner Tafel-Chefin fordert Maßnahmen gegen Armut",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-tafel-chefin-werth-fordert-massnahmen-gegen-armut.html",
-     "text": "Berliner Tafel-Chefin fordert Maßnahmen gegen Armut",
-     "published": "2026-12-26T18:09:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-a6ca6e3041",
-   "date": "2026-12-26",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Bewaffneter Raubüberfall in Berlin-Marienfelde: Männer stehlen Auto",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-marienfelde-raubueberfall-autofahrer-schusswaffe-auto-gestohlen.html",
-     "text": "Bewaffneter Raubüberfall in Berlin-Marienfelde: Männer stehlen Auto",
-     "published": "2026-12-26T16:07:09.000Z"
     }
    ]
   }
