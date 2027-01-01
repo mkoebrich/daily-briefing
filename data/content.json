@@ -1,7 +1,264 @@
 {
- "generated": "2026-12-31T21:38:42.805Z",
- "today": "2026-12-31",
+ "generated": "2027-01-01T13:17:34.546Z",
+ "today": "2027-01-01",
  "topics": [
+  {
+   "id": "f-9d7a5b1ab8",
+   "date": "2027-01-01",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Was die AfD im Westen vom Osten lernen will",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+     "text": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
+     "published": "2027-01-01T11:25:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ac52b3a6ee",
+   "date": "2027-01-01",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana - Anna Knake, ARD Genf",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709284.html",
+     "text": "Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana - Anna Knake, ARD Genf",
+     "published": "2027-01-01T12:24:25.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e76fa6df39",
+   "date": "2027-01-01",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709256.html",
+     "text": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+     "published": "2027-01-01T11:33:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a22d5d8fcd",
+   "date": "2027-01-01",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Menschen auf der ganzen Welt feiern den Jahresbeginn",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709258.html",
+     "text": "Menschen auf der ganzen Welt feiern den Jahresbeginn",
+     "published": "2027-01-01T11:44:29.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-66aaa55f27",
+   "date": "2027-01-01",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Offizielle Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709260.html",
+     "text": "Offizielle Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "published": "2027-01-01T11:34:51.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bc59d2bc46",
+   "date": "2027-01-01",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+     "text": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+     "published": "2027-01-01T09:10:58.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-27a2d1f477",
+   "date": "2027-01-01",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Bilanz-der-Silvesternacht/!6242338/",
+     "text": "Weltweit feiern Menschen das neue Jahr. Es gibt 200 Festnahmen in Berlin, zwei Tote durch Feuerwerk in Deutschland. Aber insgesamt scheint der Schaden weniger groß. mehr...",
+     "published": "2027-01-01T08:53:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-0ba421107d",
+   "date": "2027-01-01",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "31-Jähriger stirbt beim Zünden von Kugelbombe in Brandenburg",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/toter-boellerunfall-brandenburg-prignitz-kopfverletzungen.html",
+     "text": "Ein Mann aus Brandenburg, der nach Polizeiangaben eine Kugelbombe gezündet hatte, soll sich dabei so schwer am Kopf verletzt haben, dass er gestorben ist. In Berlin sind allein im Unfallkrankenhaus Berlin 20 Menschen mit Böllerverletzungen behandelt worden.",
+     "published": "2027-01-01T11:37:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-54a6523057",
+   "date": "2027-01-01",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Neujahrsansprache: Wegner ruft zum Zusammenhalt auf",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-wegner-neujahrsansprache-antisemitismus-wohnungsneubau.html",
+     "text": "Berlins Regierender Bürgermeister Kai Wegner ruft in seiner wohl letzten Neujahrsansprache zu mehr gesellschaftlichem Zusammenhalt auf. Zudem betont er die Fortsetzung des konsequenten Vorgehens gegen Gewalt, Antisemitismus und Extremismus.",
+     "published": "2027-01-01T11:04:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-4cd8e68598",
+   "date": "2027-01-01",
+   "area": "ai",
+   "kind": "topic",
+   "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+     "text": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers.",
+     "published": "2027-01-01T12:00:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-4ea4e14186",
+   "date": "2027-01-01",
+   "area": "ai",
+   "kind": "topic",
+   "title": "US school group that educates children using AI prepares to open London branch",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+     "text": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027.",
+     "published": "2027-01-01T12:00:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-137c254722",
+   "date": "2027-01-01",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+     "text": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time.",
+     "published": "2027-01-01T11:00:17.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-98649fe8da",
+   "date": "2027-01-01",
+   "area": "musik",
+   "kind": "topic",
+   "title": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/culture/2027/jan/01/the-musicians-you-need-to-know-in-2027-leeds-tronica-duo-kiosk-dance-with-the-ghosts-of-cabaret-voltaire",
+     "text": "Distorted basslines, deadpan vocals, juddering synths and electronic noise combine in an edgy and experimental racket born from the city’s DIY scene • Read all our culture tips for 2027 From Leeds, UK Recommended if you like Cabaret Voltaire, LCD Soundsystem, Factory Floor Up next New single …",
+     "published": "2027-01-01T10:00:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-8701ba021b",
+   "date": "2027-01-01",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+     "text": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has died at 73 from a stroke.",
+     "published": "2027-01-01T09:59:43.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e035379b0d",
+   "date": "2027-01-01",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117885339165286271",
+     "text": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen? Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert. https://www.",
+     "published": "2027-01-01T07:12:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2b278d99ef",
+   "date": "2027-01-01",
+   "area": "allgemein",
+   "kind": "background",
+   "bg": "analyse",
+   "title": "Best of 2026: The body snatchers: how a young Nigerian man was lured to London in an organ-trafficking plot – podcast",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian Long Read",
+     "url": "https://www.theguardian.com/news/audio/2027/jan/01/best-of-2026-the-body-snatchers-how-a-young-nigerian-man-was-lured-to-london-in-an-organ-trafficking-plot-podcast",
+     "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors.",
+     "published": "2027-01-01T05:00:11.000Z"
+    }
+   ]
+  },
   {
    "id": "f-44b71e3c32",
    "date": "2026-12-31",
@@ -1247,326 +1504,6 @@
      "url": "https://www.theguardian.com/news/audio/2026/dec/28/best-of-2026-the-selling-of-the-krays-how-two-mediocre-criminals-created-their-own-legend-podcast",
      "text": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the long read editors.",
      "published": "2026-12-28T05:00:11.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-845275eabf",
-   "date": "2026-12-27",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-     "text": "Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
-     "published": "2026-12-27T09:38:33.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-4339d242ae",
-   "date": "2026-12-27",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707192.html",
-     "text": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
-     "published": "2026-12-27T08:48:09.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-05d7bd4cfd",
-   "date": "2026-12-27",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707190.html",
-     "text": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
-     "published": "2026-12-27T08:49:45.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-7c9fce420e",
-   "date": "2026-12-27",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707194.html",
-     "text": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
-     "published": "2026-12-27T08:50:59.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e379080ac8",
-   "date": "2026-12-27",
-   "area": "allgemein",
-   "kind": "topic",
-   "title": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707160.html",
-     "text": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
-     "published": "2026-12-27T05:33:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b99fa21194",
-   "date": "2026-12-27",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Regierungsbildung in Berlin: Verhandlungen gehen in die Schlussphase",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Regierungsbildung-in-Berlin/!6240984/",
-     "text": "Linke, Grüne und SPD haben nur noch wenige Tage, um sich auf den Koalitionsvertrag zu einigen. Danach entscheiden die Mitglieder von SPD und Linker. mehr...",
-     "published": "2026-12-27T08:33:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-52e21ae441",
-   "date": "2026-12-27",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Brandenburg an der Havel: Mann prallt mit Auto gegen Baum und stirbt",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/unfall-brandenburg-havel-b1-tot-gestorben-polizei.html",
-     "text": "Brandenburg an der Havel: Mann prallt mit Auto gegen Baum und stirbt",
-     "published": "2026-12-27T10:01:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-3686d6225a",
-   "date": "2026-12-27",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Tausende Gegenstände bleiben in Fundbüros liegen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-fundbueros-viele-gegenstaende-ber-bvg.html",
-     "text": "Tausende Gegenstände bleiben in Fundbüros liegen",
-     "published": "2026-12-27T09:25:07.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b51ea083c9",
-   "date": "2026-12-27",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Merkel-Porträt im Bode-Museum nur noch bis Anfang Januar zu sehen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/berlin-bode-museum-angela-merkel-portraet-januar-hype.html",
-     "text": "Merkel-Porträt im Bode-Museum nur noch bis Anfang Januar zu sehen",
-     "published": "2026-12-27T09:05:31.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-5614f8a63c",
-   "date": "2026-12-27",
-   "area": "berlin",
-   "kind": "topic",
-   "title": "Vorschau für 2027: Selfiecollagen, leere Ehebetten und Klärwerkperformance",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "rbb24",
-     "url": "https://www.rbb24.de/kultur/beitrag/2026/12/ausstellungen-kunst-2027-berlin-brandenburg.html",
-     "text": "Was für interessante Ausstellungen wird es 2027 in der Region geben? Fünf Tipps für das neue Jahr, von der angesagten Biennale-Künstlerin bis zum Geheimtipp.",
-     "published": "2026-12-27T06:26:35.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-ddc2a46d45",
-   "date": "2026-12-27",
-   "area": "ai",
-   "kind": "topic",
-   "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-     "text": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed.",
-     "published": "2026-12-26T13:00:23.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-b7b7d8ded3",
-   "date": "2026-12-27",
-   "area": "ai",
-   "kind": "topic",
-   "title": "The year the big tech backlash got real",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-     "text": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note.",
-     "published": "2026-12-26T16:00:26.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-e9cc433e34",
-   "date": "2026-12-27",
-   "area": "musik",
-   "kind": "topic",
-   "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
-     "text": "The former Doctor Who star loves East 17 and fully commits to singing Rhianna at karaoke, but which 90s angst-pop classic allows her to do some surreptitious swearing? The first song I fell in love with It’s Alright by East 17. When that came out, I felt like I understood what my taste was.",
-     "published": "2026-12-27T09:00:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-6703a67050",
-   "date": "2026-12-27",
-   "area": "musik",
-   "kind": "topic",
-   "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
-   "perspectives": [
-    {
-     "p": "International",
-     "source": "Guardian",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
-     "text": "Enthusiasts say equipment left in chimneys and on rooftops are part of capital’s musical and cultural heritage and should be preserved Hundreds of historical pieces of equipment that fuelled London’s illegal pirate radio scene are stuck in high-rise towers and vantage points, according to …",
-     "published": "2026-12-27T08:00:47.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-632d12cddd",
-   "date": "2026-12-27",
-   "area": "ai",
-   "kind": "topic",
-   "title": "KI-Hinweise treiben Anrufe beim Giftnotruf in die Höhe Bei Fragen zu Pflanzen, Nahrung …",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "heise online (Mastodon)",
-     "url": "https://social.heise.de/@heiseonline/117857872997274120",
-     "text": "KI-Hinweise treiben Anrufe beim Giftnotruf in die Höhe Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf. https://www.",
-     "published": "2026-12-27T10:47:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-05e156f380",
-   "date": "2026-12-27",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen Endpoint-Security-Spezialist Tanium …",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "heise online (Mastodon)",
-     "url": "https://social.heise.de/@heiseonline/117857656753845884",
-     "text": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick. https://www.",
-     "published": "2026-12-27T09:52:03.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f28f5805ed",
-   "date": "2026-12-27",
-   "area": "ai",
-   "kind": "topic",
-   "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-   "perspectives": [
-    {
-     "p": "Mitte",
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
-     "text": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
-     "published": "2026-12-27T13:59:27.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-f598a9181f",
-   "date": "2026-12-27",
-   "area": "kultur",
-   "kind": "topic",
-   "title": "Ausstellung William Kentridge und Antike: Ob Eurydike aus der Unterwelt hätte zurückkommen wollen?",
-   "perspectives": [
-    {
-     "p": "Links",
-     "source": "taz",
-     "url": "https://taz.de/Ausstellung-William-Kentridge-und-Antike/!6240351/",
-     "text": "Im Archäologischen Nationalmuseum Athen meditiert William Kentridge mit Rainer Maria Rilke über den Schlaf der Steine. mehr...",
-     "published": "2026-12-27T13:48:00.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-868a6a3dbf",
-   "date": "2026-12-27",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Doja Cat Releases Surprise Mixtape Girljunk",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/doja-cat-releases-surprise-mixtape-girljunk/",
-     "text": "“enjoy my mixtape or don’t but i hope you do”",
-     "published": "2026-12-27T14:39:56.000Z"
-    }
-   ]
-  },
-  {
-   "id": "f-005c4a80c0",
-   "date": "2026-12-27",
-   "area": "musik",
-   "kind": "topic",
-   "title": "Frank Ocean Debuts New Song",
-   "perspectives": [
-    {
-     "p": "Fachlich",
-     "source": "Pitchfork",
-     "url": "https://pitchfork.com/story/frank-ocean-debuts-new-song/",
-     "text": "The sparse, currently untitled track features actress Taylor Russell",
-     "published": "2026-12-27T13:51:38.000Z"
     }
    ]
   }
