@@ -1,7 +1,286 @@
 {
- "generated": "2027-01-02T13:19:56.164Z",
+ "generated": "2027-01-02T13:22:01.601Z",
  "today": "2027-01-02",
  "topics": [
+  {
+   "id": "f-581c78c2f8",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+     "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+     "published": "2027-01-02T12:46:43.000Z"
+    },
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Israel-und-USA-greifen-Iran-an/!6242681/",
+     "text": "USA und Israel bombardieren erneut Ziele im Iran. Teheran schlägt zurück und attackiert Golfstaaten. EU und Bundesregierung fordern Rückkehr zur Diplomatie. Iran meldet Tod von Ex-Außenminister. mehr...",
+     "published": "2027-01-02T05:35:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-82aa431ab6",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+     "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+     "published": "2027-01-02T07:59:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5f5ff54483",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/",
+     "text": "Berlin muss geglänzt haben. Eine Ausstellung im Centrum Judaicum über die Dichterin Mascha Kaléko, die von den Nazis vertrieben wurde, kann traurig machen. mehr...",
+     "published": "2027-01-02T08:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-9f6857f506",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Silvesterabend: Betreiber untersucht Stromausfall in Potsdam",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/potsdam-stromausfall-edis-wustermark-geltow-blackout.html",
+     "text": "Silvesterabend: Betreiber untersucht Stromausfall in Potsdam",
+     "published": "2027-01-02T12:41:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e278d93b10",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+     "text": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of …",
+     "published": "2027-01-01T15:49:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c715937da2",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+     "text": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or …",
+     "published": "2027-01-01T15:00:23.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bc0e7b71cb",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+     "text": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+     "published": "2027-01-02T02:21:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b5aa640b3b",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Lyricist Bernie Taupin: ‘After surviving my youth, nothing scares me about ageing’",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/bernie-taupin-lyricist-elton-john-collaborator-album-sea-has-no-mercy",
+     "text": "The Elton John collaborator on being saved from drowning, X-ray vision, and splitting his pants in front of Princess Margaret Born in Lincolnshire, Bernie Taupin, 76, began collaborating with Elton John in 1967.",
+     "published": "2027-01-02T10:00:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-617c312494",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Linux 7.4: Neues für KI, GPUs und eBPF Linux-Kernel 7.4 kommt mit HDMI 2.1 auf …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117892424908145770",
+     "text": "Linux 7.4: Neues für KI, GPUs und eBPF Linux-Kernel 7.4 kommt mit HDMI 2.1 auf AMD-Grafikkarten, stellt sich für KI auf und schraubt an Scheduler und eBPF. https://www.",
+     "published": "2027-01-02T13:14:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3562e63028",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Ausbeuterische Chef*innen hassen diese Tricks: Wenn sogenannte KI-Tools Angestellte …",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "netzpolitik.org (Mastodon)",
+     "url": "https://chaos.social/@netzpolitik_feed/117874260182324761",
+     "text": "Ausbeuterische Chef*innen hassen diese Tricks: Wenn sogenannte KI-Tools Angestellte überwachen, triezen oder ersetzen sollen, dann können Menschen im Betriebsrat helfen. Beim # 40C3 stellt die Vorsitzende eines Betriebsrats die wichtigsten Werkzeuge vor.",
+     "published": "2026-12-30T08:14:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-311f75cfa1",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Milliardenlöcher und teure Wahlversprechen – Linke soll Berlins Finanzen übernehmen",
+   "perspectives": [
+    {
+     "p": "Rechts",
+     "source": "Welt",
+     "url": "https://www.welt.de/politik/deutschland/article6b38df7dd034db398dbab4fd/koalitionsverhandlungen-milliardenloecher-und-teure-wahlversprechen-linke-soll-berlins-finanzen-uebernehmen.html",
+     "text": "SPD und Grüne wollen der Linken offenbar die Verantwortung für den hoch verschuldeten Berliner Haushalt übertragen. Medienberichten zufolge soll die Entscheidung am Sonntag fallen. Auch die Vergabe weiterer Senatsposten zeichnet sich ab.",
+     "published": "2027-01-02T11:58:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a8e9c04cf3",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Dienstwagen: Tobias und sein Touareg",
+   "perspectives": [
+    {
+     "p": "Rechts",
+     "source": "Achgut",
+     "url": "https://www.achgut.com/artikel/dienstwagen_tobias_und_sein_tourag",
+     "text": "(Gastautor) Meinrad Müller/ Nachdem BMW sein Leasingangebot zurückgezogen hat, fährt Sachsen-Anhalts Landtagspräsident Tobias Rausch jetzt VW Touareg. Ein Fahrzeug mit der nötigen Bodenfreiheit für die Untiefen der deutschen Politik.",
+     "published": "2027-01-02T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7640a08217",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "25 Jahre Euro: TARGET-Forderungen der Bundesbank seit 2011 mehr als verdoppelt",
+   "perspectives": [
+    {
+     "p": "Rechts",
+     "source": "Tichys Einblick",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/25-jahre-euro-target-salden-bundesbank-sinn/",
+     "text": "Als der britische Ökonom Julian Jessop 2012 mit dem Team um Roger Bootle den Wolfson-Wirtschaftspreis gewann, waren die Regierungen der Eurozone gerade damit beschäftigt, Griechenland um jeden Preis in der Währungsunion zu halten.",
+     "published": "2027-01-02T12:16:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3b39f2ddb2",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Liveblog: ++ Iran meldet 97 Tote durch Angriffe der Nacht ++",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+     "text": "Nach Angaben der iranischen Regierung starben mindestens 97 Menschen durch die Angriffe der USA und Israels. Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert.",
+     "published": "2027-01-02T13:12:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-fa1147809b",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Ringbahnbrücke, Stadtbahn, Spandau: Was 2027 aus Berlins Großbaustellen wird",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/berlin-baustellen-ringbahnbruecke-westbahnbruecke-stadtbahn.html",
+     "text": "In Berlin wird gebaut, und zwar an allen Ecken und Enden: auf Autobahnen, Brücken und Bahnstrecken. Welche Großbaustellen bald behoben sind – und welche Berlinerinnen und Berliner 2027 weiterhin beschäftigen werden.",
+     "published": "2027-01-02T11:35:28.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-57cbec64c2",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Meet Nova, the AI guard dog designed to keep vulnerable people safe",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger",
+     "text": "Developers hope robot companion, which can help prevent falls, may eventually spot signs of sepsis and cognitive decline Nova is an adorable puppy – and like all good dogs, keeps guard for her owner.",
+     "published": "2027-01-02T13:00:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e5731fca76",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Vier Menschen bei Brand in Haus mit Pflegewohnungen verletzt",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/berlin-oberschoeneweide-treptow-koepenick-feuerwehr-brand-pflegeheim.html",
+     "text": "Vier Menschen bei Brand in Haus mit Pflegewohnungen verletzt",
+     "published": "2027-01-02T11:09:46.000Z"
+    }
+   ]
+  },
   {
    "id": "f-9d7a5b1ab8",
    "date": "2027-01-01",
