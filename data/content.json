@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:23:31.166Z",
+ "generated": "2027-01-02T15:22:02.713Z",
  "today": "2027-01-02",
  "topics": [
   {
@@ -278,6 +278,56 @@
      "url": "https://www.rbb24.de/panorama/beitrag/2027/01/berlin-oberschoeneweide-treptow-koepenick-feuerwehr-brand-pflegeheim.html",
      "text": "Vier Menschen bei Brand in Haus mit Pflegewohnungen verletzt",
      "published": "2027-01-02T11:09:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bddcba14db",
+   "date": "2027-01-02",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Wohin im Januar?",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Monopol",
+     "url": "https://www.monopol-magazin.de/wohin-im-januar-1",
+     "text": "Wohin im Januar? Redaktion2 Sat, 01/02/2027 - 11:21",
+     "published": "2027-01-02T10:21:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2728cb605d",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "sub": "Jazz",
+   "title": "House of Jazz Berlin",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Jazzthing",
+     "url": "https://www.jazzthing.de/feature/house-of-jazz-berlin-aus-der-traum-vom-eigenen-haus/",
+     "text": "Mit dem House of Jazz in Berlin – Zentrum für Jazz und improvisierte Musik sollte der Jazz in Deutschland eine stärkere institutionelle Verankerung erfahren. Das Scheitern des Projekts wirft auch für die Jazzstadt Köln grundsätzliche kulturpolitische Fragen auf.",
+     "published": "2027-01-02T12:09:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-1e18a372b7",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "sub": "Jazz",
+   "title": "Kalnein / Herbert / Krizanic – Probably Possible",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Jazzthing",
+     "url": "https://www.jazzthing.de/review/kalnein-herbert-krizanic-probably-possible/",
+     "text": "Es war einmal ein Schlagzeugstudent, der seinen Professor zum gemeinsamen freien Improvisieren einlud … So ist diese Grazer Formation entstanden, die sich selbst auch Polycrisis nennt. Der Grazer Professor ist natürlich Heinrich von Kalnein (Saxofone, Flöte).",
+     "published": "2026-12-31T06:59:27.000Z"
     }
    ]
   },
