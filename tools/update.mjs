@@ -81,28 +81,62 @@ export function isBlocked(item, cfg) {
   return null;
 }
 
-/* ---------- Clustering: gleiche Meldung aus verschiedenen Perspektiven ---------- */
+/* ---------- Clustering: gleiche Meldung aus verschiedenen Quellen ---------- */
+const STOP_MORE = 'dass,sind,wird,werden,wurde,haben,seine,ihre,ihrer,einen,einer,eines,auch,noch,schon,nach,gegen,über,unter,zwischen,mehr,sehr,heute,gestern,morgen,sagt,sagte,says,said,after,about,against,today,their,there,which,would,could,where,while,with,from,this,that,have,been,will,into,more,than,they,what,when,over,just,neue,neuer,neues,neuen,jahr,jahre,years,year,video,liveblog,podcast,kommentar,analyse'.split(',');
+for (const w of STOP_MORE) STOP.add(w);
+/* Gleiche Begriffe in Deutsch und Englisch auf eine Form bringen (sonst nie ein Treffer zwischen BBC und Tagesschau). */
+const TRANS = {
+  russia: 'russland', russian: 'russland', russische: 'russland', russischen: 'russland', germany: 'deutschland', german: 'deutsch', ukrainian: 'ukraine', israeli: 'israel',
+  iranian: 'iran', chinese: 'china', american: 'usa', america: 'usa', amerika: 'usa', president: 'präsident', government: 'regierung', election: 'wahl', elections: 'wahl',
+  wahlen: 'wahl', attack: 'angriff', attacks: 'angriff', angriffe: 'angriff', strike: 'angriff', strikes: 'angriff', war: 'krieg', ceasefire: 'waffenruhe', court: 'gericht',
+  police: 'polizei', minister: 'minister', tariffs: 'zölle', tariff: 'zölle', economy: 'wirtschaft', budget: 'haushalt', killed: 'tote', dead: 'tote', deaths: 'tote',
+  chancellor: 'kanzler', parliament: 'parlament', migration: 'migration', refugees: 'flüchtlinge', climate: 'klima', nuclear: 'atom', energy: 'energie', bank: 'bank'
+};
+const SHORT_OK = new Set(['usa', 'eu', 'uk', 'un', 'nato', 'iran', 'gaza', 'kiew', 'afd', 'cdu', 'spd', 'g20', 'g7']);
 export function tokens(s) {
   const set = new Set();
-  for (const w of s.toLowerCase().split(/[^\p{L}\p{N}]+/u)) {
-    if (w.length >= 5 && !STOP.has(w)) set.add(w.slice(0, 6));
+  for (let w of s.toLowerCase().split(/[^\p{L}\p{N}]+/u)) {
+    if (!w || /^\d+$/.test(w)) continue;
+    if (w.length < 4 && !SHORT_OK.has(w)) continue;
+    w = TRANS[w] || w;
+    if (STOP.has(w)) continue;
+    set.add(w.slice(0, 5));
   }
   return set;
 }
-export function cluster(items) {
+const textOf = (it) => it.title + ' ' + (it.summary || '').slice(0, 240);
+export function cluster(items, { threshold = 3.5 } = {}) {
+  const toks = items.map((it) => tokens(textOf(it)));
+  const df = new Map();
+  toks.forEach((t) => t.forEach((w) => df.set(w, (df.get(w) || 0) + 1)));
+  const N = Math.max(items.length, 60); /* kleine Stapel nicht überbewerten */
+  const weight = (w) => Math.log(1 + N / (df.get(w) || 1));
+  const sim = (a, b) => {
+    let shared = 0, sum = 0;
+    for (const w of a) if (b.has(w)) { shared++; sum += weight(w); }
+    return shared >= 2 ? sum : 0;
+  };
   const groups = [];
-  for (const it of items) {
-    if (it.kind === 'background') { groups.push({ area: it.area, tokens: new Set(), members: [it] }); continue; } /* Hintergrund nie bündeln */
-    const tk = tokens(it.title);
-    let hit = null;
+  items.forEach((it, i) => {
+    if (it.kind === 'background') { groups.push({ area: it.area, members: [it], toks: [toks[i]] }); return; } /* Hintergrund nie bündeln */
+    let best = null, bestSim = threshold;
     for (const g of groups) {
-      if (g.members[0].kind === 'background' || g.area !== it.area || g.members.some((m) => m.perspective === it.perspective)) continue;
-      let shared = 0;
-      for (const t of tk) if (g.tokens.has(t)) shared++;
-      if (shared >= 2) { hit = g; break; }
+      if (g.area !== it.area || g.members[0].kind === 'background') continue;
+      const s = Math.max(...g.toks.map((t) => sim(toks[i], t)));
+      if (s >= bestSim) { best = g; bestSim = s; }
     }
-    if (hit) { hit.members.push(it); tk.forEach((t) => hit.tokens.add(t)); }
-    else groups.push({ area: it.area, tokens: new Set(tk), members: [it] });
+    if (best) { best.members.push(it); best.toks.push(toks[i]); }
+    else groups.push({ area: it.area, members: [it], toks: [toks[i]] });
+  });
+  /* Je Perspektive bleibt der erste Beitrag, weitere sind Doppelmeldungen (kein zweites Thema). */
+  for (const g of groups) {
+    const seenP = new Set();
+    g.dups = [];
+    g.members = g.members.filter((m) => {
+      if (seenP.has(m.perspective)) { g.dups.push(m.link); return false; }
+      seenP.add(m.perspective);
+      return true;
+    });
   }
   return groups;
 }
@@ -112,7 +146,10 @@ const shortId = (s) => createHash('sha1').update(s).digest('hex').slice(0, 10);
 
 export function buildTopics(fetched, existing, cfg, today) {
   const known = new Set();
-  existing.forEach((t) => (t.perspectives || []).forEach((p) => known.add(p.url)));
+  existing.forEach((t) => {
+    (t.perspectives || []).forEach((p) => known.add(p.url));
+    (t.also || []).forEach((u) => known.add(u));
+  });
 
   const fresh = [];
   const perArea = {};
@@ -138,7 +175,8 @@ export function buildTopics(fetched, existing, cfg, today) {
     (t.perspectives || []).forEach((p) => s.add(p.p));
   }
   const byKey = {};
-  cluster(fresh).forEach((g, i) => (byKey[keyOf(g.members[0])] ??= []).push({ g, i }));
+  /* Über das Limit hinaus geladene Beiträge dienen nur als Zusatz-Perspektive zu einem Thema, nie als eigenes Thema. */
+  cluster(fresh).filter((g) => g.members.some((m) => !m.extra)).forEach((g, i) => (byKey[keyOf(g.members[0])] ??= []).push({ g, i }));
   const groups = [];
   for (const [key, cands] of Object.entries(byKey)) {
     const cov = (covered[key] ??= new Set());
@@ -162,6 +200,7 @@ export function buildTopics(fetched, existing, cfg, today) {
       ...(members[0].kind === 'background' ? { bg: members[0].bg } : {}),
       ...(members[0].sub ? { sub: members[0].sub } : {}),
       title: members[0].title,
+      ...(g.dups && g.dups.length ? { also: g.dups } : {}),
       perspectives: members.map((m) => ({
         p: m.perspective, source: m.source, url: m.link, text: clip(m.summary || m.title), published: m.published
       }))
@@ -250,8 +289,8 @@ async function main() {
           .filter((i) => !include || include.test(i.title + ' ' + i.summary))
           .filter((i) => !exclude || !exclude.test(i.title))
           .filter((i) => !f.requireLink || /https?:\/\//.test(i.summary))
-          .slice(0, f.limit || 4)
-          .map((i) => ({ ...i, area: f.area, sub: f.sub, kind: f.kind, bg: f.bg, maxAge: f.maxAgeDays, perspective: f.perspective, source: f.name }));
+          .slice(0, cfg.poolPerFeed || 12)
+          .map((i, n) => ({ ...i, extra: n >= (f.limit || 4), area: f.area, sub: f.sub, kind: f.kind, bg: f.bg, maxAge: f.maxAgeDays, perspective: f.perspective, source: f.name }));
         console.log(`- ${f.id}: ${items.length} Einträge`);
         perFeed.push(items);
       } catch (e) {
@@ -265,6 +304,9 @@ async function main() {
   const out = { generated: new Date().toISOString(), today, topics };
   await writeFile(path.join(ROOT, 'data/content.json'), JSON.stringify(out, null, 1) + '\n');
   console.log(`content.json: ${topics.length} Themen (${fresh.length} neu aus Feeds)`);
+  const multi = fresh.filter((t) => t.perspectives.length > 1);
+  console.log(`Mehrquellen-Themen neu: ${multi.length}`);
+  for (const t of multi) console.log(`  - ${t.area}: ${t.perspectives.map((p) => p.p + ':' + p.source).join(' + ')} | ${t.title.slice(0, 60)}`);
   const cov = coverage(topics, today);
   console.log(`Abdeckung heute (Themen je Bereich, davon mit Beitrag je Perspektive); Ø belegte Tabs pro Karte: ${cov.avg.toFixed(1)} von 5`);
   for (const [area, r] of Object.entries(cov.rows)) {

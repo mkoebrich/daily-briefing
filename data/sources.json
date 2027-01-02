@@ -500,5 +500,6 @@
  "maxPerAreaPerDay": 5,
  "blockedUrlRegex": [
   "/plus\\d+"
- ]
+ ],
+ "poolPerFeed": 12
 }

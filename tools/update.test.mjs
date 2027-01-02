@@ -115,6 +115,17 @@ test('Auswahl bevorzugt Themen, die fehlende Perspektiven abdecken', () => {
   const t = buildTopics(fetched, [], c, '2026-12-15');
   assert.deepEqual(t.flatMap((x) => x.perspectives.map((p) => p.p)).sort(), ['Mitte', 'Rechts']);
 });
+test('Zusatz-Beiträge (extra) werden nie eigenes Thema, ergänzen aber ein Thema', () => {
+  const mk = (n, persp, title, extra) => ({ title, area: 'allgemein', perspective: persp, link: 'https://x.de/' + n, source: persp, summary: '', extra });
+  const fetched = [
+    mk(1, 'Mitte', 'Bundestag beschließt Haushalt: Kanzler lobt Einigung', false),
+    mk(2, 'International', 'German parliament approves budget as chancellor praises deal', true),
+    mk(3, 'Rechts', 'Völlig anderes Thema über Fähren', true)
+  ];
+  const t = buildTopics(fetched, [], cfg, '2026-12-15');
+  assert.equal(t.length, 1);
+  assert.deepEqual(t[0].perspectives.map((p) => p.p).sort(), ['International', 'Mitte']);
+});
 test('coverage zählt Perspektiven je Bereich', () => {
   const t = [{ date: 'd', area: 'ai', kind: 'topic', perspectives: [{ p: 'Mitte' }, { p: 'Konservativ' }] }, { date: 'd', area: 'ai', kind: 'topic', perspectives: [{ p: 'Mitte' }] }];
   const c = coverage(t, 'd');
