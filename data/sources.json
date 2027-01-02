@@ -174,7 +174,7 @@
    "name": "netzpolitik.org (Mastodon)",
    "perspective": "Fachlich",
    "area": "ai",
-   "url": "https://digitalcourage.social/@netzpolitik_feed.rss",
+   "url": "https://chaos.social/@netzpolitik_feed.rss",
    "limit": 2,
    "free": true,
    "verify": true,
