@@ -46,6 +46,14 @@ test('Blockliste: Domains, Paywall, Themen', () => {
   assert.equal(isBlocked(mk('https://a.de/x', 'Lottogewinn'), cfg), 'thema');
   assert.equal(isBlocked(mk('https://a.de/x', 'Haushalt'), cfg), null);
 });
+test('Paywall-Regex (Welt plus) und Altersgrenze pro Feed', () => {
+  const c2 = { ...cfg, blockedUrlRegex: ['/plus\\d+'] };
+  assert.equal(isBlocked({ link: 'https://www.welt.de/politik/plus2567/x.html', title: 'T', summary: '' }, c2), 'paywall');
+  assert.equal(isBlocked({ link: 'https://www.welt.de/politik/article2567/x.html', title: 'T', summary: '' }, c2), null);
+  const it = { title: 'Folge', area: 'kultur', perspective: 'Fachlich', link: 'https://x.de/p', source: 'P', summary: '', published: '2026-11-20T10:00:00.000Z' };
+  assert.equal(buildTopics([it], [], cfg, '2026-12-15').length, 0);
+  assert.equal(buildTopics([{ ...it, maxAge: 60 }], [], cfg, '2026-12-15').length, 1);
+});
 test('Cluster: gleiche Meldung, andere Perspektive, ein Thema', () => {
   const items = [
     { title: 'Haushaltssperre in Sachsen-Anhalt', area: 'allgemein', perspective: 'Mitte', link: 'u1', source: 'A', summary: '' },

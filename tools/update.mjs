@@ -8,7 +8,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const PERSPECTIVES = ['Mitte', 'Konservativ', 'Links', 'Fachlich', 'International'];
+/* Reihenfolge für Titel-Wahl: neutrale Quelle zuerst. Anzeige-Reihenfolge der Tabs steht in app.js. */
+const TITLE_PRIORITY = ['Mitte', 'Fachlich', 'International', 'Links', 'Rechts'];
 const STOP = new Set(['nicht', 'wegen', 'nach', 'über', 'ihre', 'seine', 'sagt', 'neue', 'neuer', 'neues', 'about', 'after', 'their', 'there', 'which', 'would', 'could', 'where', 'while', 'with', 'from', 'this', 'that', 'have', 'will']);
 
 /* ---------- Datum ---------- */
@@ -74,6 +75,7 @@ export function isBlocked(item, cfg) {
   if (cfg.blockedDomains.some((d) => host === d || host.endsWith('.' + d))) return 'domain';
   const url = item.link.toLowerCase();
   if (cfg.blockedUrlPatterns.some((p) => url.includes(p))) return 'paywall';
+  if ((cfg.blockedUrlRegex || []).some((r) => new RegExp(r, 'i').test(url))) return 'paywall';
   const text = (item.title + ' ' + item.summary).toLowerCase();
   if (cfg.blockedTopics.some((w) => new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'u').test(text))) return 'thema';
   return null;
@@ -122,7 +124,7 @@ export function buildTopics(fetched, existing, cfg, today) {
   for (const it of fetched) {
     if (known.has(it.link) || seen.has(it.link)) continue; /* ein Artikel nur in einem Bereich */
     if (isBlocked(it, cfg)) continue;
-    if (it.published && daysBetween(it.published.slice(0, 10), today) > cfg.maxItemAgeDays) continue;
+    if (it.published && daysBetween(it.published.slice(0, 10), today) > (it.maxAge ?? cfg.maxItemAgeDays)) continue;
     if ((perArea[keyOf(it)] || 0) >= maxDay(keyOf(it))) continue;
     perArea[keyOf(it)] = (perArea[keyOf(it)] || 0) + 1;
     seen.add(it.link);
@@ -130,7 +132,7 @@ export function buildTopics(fetched, existing, cfg, today) {
   }
 
   return cluster(fresh).map((g) => {
-    const members = g.members.slice().sort((a, b) => PERSPECTIVES.indexOf(a.perspective) - PERSPECTIVES.indexOf(b.perspective));
+    const members = g.members.slice().sort((a, b) => TITLE_PRIORITY.indexOf(a.perspective) - TITLE_PRIORITY.indexOf(b.perspective));
     return {
       id: 'f-' + shortId(g.area + members[0].link),
       date: today,
@@ -176,7 +178,8 @@ async function main() {
   if (!cfg) throw new Error('data/sources.json fehlt');
   const manual = (await readJson('data/manual.json', { topics: [] })).topics || [];
   const previous = ((await readJson('data/content.json', { topics: [] })).topics || [])
-    .map((t) => (t.area === 'kulturwiss' ? { ...t, area: 'kultur' } : t)); /* alte Bereichs-ID */
+    .map((t) => (t.area === 'kulturwiss' ? { ...t, area: 'kultur' } : t)) /* alte Bereichs-ID */
+    .map((t) => ({ ...t, perspectives: (t.perspectives || []).map((p) => (p.p === 'Konservativ' ? { ...p, p: 'Rechts' } : p)) }));
   const today = berlinDate();
 
   const fetched = [];
@@ -192,7 +195,7 @@ async function main() {
           .filter((i) => !exclude || !exclude.test(i.title))
           .filter((i) => !f.requireLink || /https?:\/\//.test(i.summary))
           .slice(0, f.limit || 4)
-          .map((i) => ({ ...i, area: f.area, sub: f.sub, kind: f.kind, bg: f.bg, perspective: f.perspective, source: f.name }));
+          .map((i) => ({ ...i, area: f.area, sub: f.sub, kind: f.kind, bg: f.bg, maxAge: f.maxAgeDays, perspective: f.perspective, source: f.name }));
         console.log(`- ${f.id}: ${items.length} Einträge`);
         fetched.push(...items);
       } catch (e) {

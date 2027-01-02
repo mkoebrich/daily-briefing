@@ -65,9 +65,10 @@ button.ghost{font-size:13px;padding:0 12px;min-height:44px;border-radius:10px;bo
 .a-hintergrund{--tbg:var(--a-hintergrund-bg);--tfg:var(--a-hintergrund-fg)}
 .hd{font-size:16px;font-weight:650;margin:8px 0 4px;line-height:1.35}
 .src{font-size:12px;color:var(--mute)}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 8px}
-.tabs button{font-size:13px;padding:0 12px;min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--card);cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs{display:flex;gap:0;margin:12px 0 8px;border:1px solid var(--line);border-radius:12px;background:var(--soft);padding:3px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1 1 auto;min-height:44px;padding:0 10px;font-size:13px;border:0;border-radius:9px;background:transparent;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 .pv{font-size:14px;background:var(--soft);border-radius:8px;padding:10px;margin-top:8px}
 .pv .who{font-size:12px;color:var(--mute);margin-top:6px}
 .actions{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}

@@ -1,5 +1,5 @@
 {
- "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel.",
+ "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel. Perspektiven: Links, Mitte, Rechts, Fachlich, International. blockedUrlRegex: Paywall-Muster (Welt plus). maxAgeDays pro Feed erlaubt selten erscheinende Podcasts. Tichys Einblick steht auf der Sperrliste und NIUS ist nicht eingetragen, bis du beides ausdruecklich freigibst.",
  "archiveDays": 5,
  "maxItemAgeDays": 3,
  "maxNewPerArea": 6,
@@ -205,7 +205,77 @@
    "limit": 1,
    "free": true,
    "verify": true
+  },
+  {
+   "id": "welt",
+   "name": "Welt",
+   "perspective": "Rechts",
+   "area": "allgemein",
+   "url": "https://www.welt.de/feeds/latest.rss",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "welt-berlin",
+   "name": "Welt",
+   "perspective": "Rechts",
+   "area": "berlin",
+   "url": "https://www.welt.de/feeds/latest.rss",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "include": "\\bBerlin"
+  },
+  {
+   "id": "achgut",
+   "name": "Achgut",
+   "perspective": "Rechts",
+   "area": "allgemein",
+   "url": "https://www.achgut.com/rss2",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "cicero-podcast",
+   "name": "Cicero Podcasts",
+   "perspective": "Rechts",
+   "area": "allgemein",
+   "url": "",
+   "limit": 1,
+   "maxAgeDays": 14,
+   "free": true,
+   "enabled": false,
+   "_hinweis": "Feed-URL von cicero.de/podcasts eintragen, enabled auf true. Nur Podcast, Artikel sind Cicero Plus."
+  },
+  {
+   "id": "stimmen-kulturwissenschaften",
+   "name": "Stimmen der Kulturwissenschaften",
+   "perspective": "Fachlich",
+   "area": "kultur",
+   "url": "",
+   "limit": 1,
+   "maxAgeDays": 60,
+   "free": true,
+   "enabled": false,
+   "_hinweis": "Feed-URL unter stimmen-kulturwissenschaften.univie.ac.at (Abonnieren, Feed mp3) eintragen, enabled auf true."
+  },
+  {
+   "id": "br-hiphop",
+   "name": "BR: 50 Jahre HipHop",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "",
+   "limit": 1,
+   "maxAgeDays": 60,
+   "free": true,
+   "enabled": false,
+   "_hinweis": "Feed-URL aus der BR-Mediathek-Seite des Podcasts eintragen, enabled auf true."
   }
  ],
- "maxPerAreaPerDay": 5
+ "maxPerAreaPerDay": 5,
+ "blockedUrlRegex": [
+  "/plus\\d+"
+ ]
 }

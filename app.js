@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.2.0';
+  var APP_VERSION = '1.3.0';
   var BUDGET_MS = 30 * 60 * 1000;
   var STATE_KEY = 'briefing.state.v1';
   var CONTENT_KEY = 'briefing.content.v1';
@@ -16,7 +16,8 @@
     { id: 'kultur', name: 'Kultur' },
     { id: 'musik', name: 'Musik' }
   ];
-  var PERSPECTIVES = ['Mitte', 'Konservativ', 'Links', 'Fachlich', 'International'];
+  var PERSPECTIVES = ['Links', 'Mitte', 'Rechts', 'Fachlich', 'International'];
+  var selected = {}; /* gewählte Perspektive je Thema, bleibt beim Neuzeichnen erhalten */
   var THEME_KEY = 'briefing.theme';
   var PREFS_KEY = 'briefing.prefs.v1';
   var MAX_VOTES = 300;
@@ -155,6 +156,7 @@
     var out = [];
     (topic.perspectives || []).forEach(function (p) {
       var url = safeUrl(p.url);
+      if (p.p === 'Konservativ') p = Object.assign({}, p, { p: 'Rechts' }); /* alter Name */
       /* Tab nur mit echter Quelle: Perspektive bekannt, Quelle benannt, Link vorhanden. */
       if (PERSPECTIVES.indexOf(p.p) < 0 || !p.source || !url || !p.text) return;
       out.push({ p: p.p, source: p.source, url: url, text: p.text });
@@ -210,7 +212,10 @@
 
   function buildCard(topic, areaId, tagLabel) {
     var persp = visiblePerspectives(topic);
-    var cur = persp[0];
+    var startIdx = 0;
+    persp.forEach(function (p, i) { if (p.p === selected[topic.id]) startIdx = i; });
+    if (selected[topic.id] === undefined) persp.forEach(function (p, i) { if (p.p === 'Mitte') startIdx = i; });
+    var cur = persp[startIdx];
     var read = state.read.indexOf(topic.id) >= 0;
     var card = el('article', 'card' + (read ? ' read' : ''));
 
@@ -227,6 +232,7 @@
 
     function show(p) {
       cur = p;
+      selected[topic.id] = p.p;
       panel.textContent = '';
       panel.appendChild(el('div', null, p.text));
       panel.appendChild(el('div', 'who', 'Quelle: ' + p.source + ' · ' + p.p));
@@ -240,7 +246,7 @@
         var b = el('button', null, p.p);
         b.type = 'button';
         b.setAttribute('role', 'tab');
-        b.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
+        b.setAttribute('aria-selected', i === startIdx ? 'true' : 'false');
         b.addEventListener('click', function () {
           Array.prototype.forEach.call(tabs.children, function (x) { x.setAttribute('aria-selected', 'false'); });
           b.setAttribute('aria-selected', 'true');
@@ -252,7 +258,7 @@
     } else {
       card.appendChild(el('div', 'src', 'Quelle: ' + persp[0].source + ' · ' + persp[0].p));
     }
-    show(persp[0]);
+    show(cur);
     card.appendChild(panel);
 
     var actions = el('div', 'actions');
