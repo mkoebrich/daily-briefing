@@ -359,20 +359,27 @@
    "name": "nd (neues deutschland)",
    "perspective": "Links",
    "area": "allgemein",
-   "url": "https://www.nd-aktuell.de/rss.php",
+   "url": "https://www.nd-aktuell.de/rss/politik.xml",
    "limit": 2,
    "free": true,
-   "verify": true
+   "verify": true,
+   "alt": [
+    "https://www.nd-aktuell.de/rss/kommentare.xml"
+   ]
   },
   {
    "id": "dlf-kultur",
    "name": "Deutschlandfunk Kultur",
    "perspective": "Fachlich",
    "area": "kultur",
-   "url": "https://www.deutschlandfunkkultur.de/kultur-100.rss",
+   "url": "https://www.deutschlandfunk.de/kultur.1495.de.rss",
    "limit": 3,
    "free": true,
-   "verify": true
+   "verify": true,
+   "alt": [
+    "https://www.deutschlandfunk.de/kultur-104.rss",
+    "https://www.deutschlandfunkkultur.de/kultur-104.rss"
+   ]
   },
   {
    "id": "monopol",
@@ -389,10 +396,13 @@
    "name": "laut.de",
    "perspective": "Fachlich",
    "area": "musik",
-   "url": "https://www.laut.de/rss/news.xml",
+   "url": "https://www.laut.de/News/rss",
    "limit": 3,
    "free": true,
-   "verify": true
+   "verify": true,
+   "alt": [
+    "https://www.laut.de/rss.xml"
+   ]
   },
   {
    "id": "visions",
@@ -403,7 +413,9 @@
    "limit": 2,
    "free": true,
    "verify": true,
-   "sub": "Alternative"
+   "sub": "Alternative",
+   "enabled": false,
+   "_hinweis": "Antwortet mit 403 auf GitHub-Server (Bot-Schutz). Nicht loesbar ueber die URL."
   },
   {
    "id": "ox",
@@ -414,7 +426,9 @@
    "limit": 2,
    "free": true,
    "verify": true,
-   "sub": "Punk"
+   "sub": "Punk",
+   "enabled": false,
+   "_hinweis": "Antwortet mit 403 auf GitHub-Server (Bot-Schutz). Nicht loesbar ueber die URL."
   },
   {
    "id": "juice",
@@ -478,7 +492,9 @@
    "url": "https://www.sciencemediacenter.de/feed/",
    "limit": 2,
    "free": true,
-   "verify": true
+   "verify": true,
+   "enabled": false,
+   "_hinweis": "Kein Feed gefunden (404, Suche ohne Treffer). Feed-URL auf sciencemediacenter.de suchen, eintragen, enabled true."
   }
  ],
  "maxPerAreaPerDay": 5,

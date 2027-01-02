@@ -204,7 +204,19 @@ export function merge({ manual, previous, fresh, today, archiveDays }) {
 
 /* ---------- Netzwerk ---------- */
 async function fetchFeed(f) {
-  const res = await fetch(f.url, {
+  /* f.alt: weitere Adressen, falls die erste nicht antwortet. */
+  let lastErr;
+  for (const url of [f.url, ...(f.alt || [])]) {
+    try {
+      const items = await fetchOne(url);
+      if (url !== f.url) console.log(`  (${f.id}: Ersatz-URL ${url})`);
+      return items;
+    } catch (e) { lastErr = e; }
+  }
+  throw lastErr;
+}
+async function fetchOne(url) {
+  const res = await fetch(url, {
     headers: { 'user-agent': 'briefing-pwa/1.0 (personal feed reader)', accept: 'application/rss+xml, application/atom+xml, text/xml, */*' },
     signal: AbortSignal.timeout(15000)
   });
