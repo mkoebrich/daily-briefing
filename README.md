@@ -37,3 +37,10 @@ An jedem Thema gibt es 👍 und 👎. Die Wahl gilt für die **Quelle** der gera
 - 👍: Karten dieser Quelle erscheinen im Bereich weiter oben.
 - 👎 → „Weniger davon“: höchstens eine Karte dieser Quelle pro Bereich, ganz unten.
 - 👎 → „Nicht mehr zeigen“: Quelle wird ausgeblendet. Einstellungen → „Deine Auswahl“ macht das rückgängig.
+
+## Perspektiven und Quellen
+Tabs: Links | Mitte | Rechts | Fachlich | International. Ein Tab erscheint nur, wenn für das Thema ein echter Beitrag (Quelle + Link) dieser Perspektive existiert. Startansicht ist Mitte, sonst der erste vorhandene Tab.
+- Links: taz. Mitte: Tagesschau, rbb24. Rechts: Welt (Plus-Artikel per URL-Muster ausgefiltert), Achgut, Tichys Einblick, NIUS. Fachlich: OpenAI News, Pitchfork, heise und netzpolitik (Mastodon). International: Guardian.
+- Von dir freigegeben: Tichys Einblick und NIUS. Gesperrt bleiben u. a. Junge Freiheit.
+- Podcast-Vorlagen (Cicero, Stimmen der Kulturwissenschaften, BR „50 Jahre HipHop“) stehen deaktiviert in `sources.json`. Feed-URL eintragen, `enabled: true` setzen. Die bpb-Reihe „gestern ist jetzt“ ist laut bpb abgeschlossen (2020 bis 2023) und taugt nicht als laufender Feed.
+- Mit `verify: true` markierte URLs sind ungeprüft. Das Actions-Log zeigt pro Feed „N Einträge“ oder „FEHLER“.

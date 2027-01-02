@@ -1,11 +1,10 @@
 {
- "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel. Perspektiven: Links, Mitte, Rechts, Fachlich, International. blockedUrlRegex: Paywall-Muster (Welt plus). maxAgeDays pro Feed erlaubt selten erscheinende Podcasts. Tichys Einblick steht auf der Sperrliste und NIUS ist nicht eingetragen, bis du beides ausdruecklich freigibst.",
+ "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel. Perspektiven: Links, Mitte, Rechts, Fachlich, International. blockedUrlRegex: Paywall-Muster (Welt plus). maxAgeDays pro Feed erlaubt selten erscheinende Podcasts. Tichys Einblick und NIUS sind von dir ausdruecklich freigegeben (Perspektive Rechts). Junge Freiheit bleibt gesperrt.",
  "archiveDays": 5,
  "maxItemAgeDays": 3,
  "maxNewPerArea": 6,
  "blockedDomains": [
   "jungefreiheit.de",
-  "tichyseinblick.de",
   "anti-spiegel.ru",
   "compact-online.de",
   "pi-news.net",
@@ -272,6 +271,26 @@
    "free": true,
    "enabled": false,
    "_hinweis": "Feed-URL aus der BR-Mediathek-Seite des Podcasts eintragen, enabled auf true."
+  },
+  {
+   "id": "tichy",
+   "name": "Tichys Einblick",
+   "perspective": "Rechts",
+   "area": "allgemein",
+   "url": "https://www.tichyseinblick.de/feed/",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "nius",
+   "name": "NIUS",
+   "perspective": "Rechts",
+   "area": "allgemein",
+   "url": "https://www.nius.de/feed",
+   "limit": 2,
+   "free": true,
+   "verify": true
   }
  ],
  "maxPerAreaPerDay": 5,
