@@ -116,7 +116,7 @@ export function buildTopics(fetched, existing, cfg, today) {
 
   const fresh = [];
   const perArea = {};
-  /* Tageslimit: schon heute übernommene Feed-Themen zählen mit (zwei Läufe pro Tag). */
+  /* Tageslimit zählt Themen (nicht Artikel). Schon heute übernommene Feed-Themen zählen mit (zwei Läufe pro Tag). */
   const keyOf = (x) => (x.kind === 'background' ? 'bg:' + x.bg : x.area);
   for (const t of existing) if (t.date === today && String(t.id).startsWith('f-')) perArea[keyOf(t)] = (perArea[keyOf(t)] || 0) + 1;
   const maxDay = (key) => (key.startsWith('bg:') ? 1 : cfg.maxPerAreaPerDay ?? Infinity);
@@ -125,13 +125,23 @@ export function buildTopics(fetched, existing, cfg, today) {
     if (known.has(it.link) || seen.has(it.link)) continue; /* ein Artikel nur in einem Bereich */
     if (isBlocked(it, cfg)) continue;
     if (it.published && daysBetween(it.published.slice(0, 10), today) > (it.maxAge ?? cfg.maxItemAgeDays)) continue;
-    if ((perArea[keyOf(it)] || 0) >= maxDay(keyOf(it))) continue;
-    perArea[keyOf(it)] = (perArea[keyOf(it)] || 0) + 1;
     seen.add(it.link);
     fresh.push(it);
   }
 
-  return cluster(fresh).map((g) => {
+  /* Themen mit mehreren Perspektiven zuerst, dann die Reihenfolge der (abwechselnden) Quellen. */
+  const groups = cluster(fresh)
+    .map((g, i) => ({ g, i }))
+    .sort((a, b) => b.g.members.length - a.g.members.length || a.i - b.i)
+    .map((x) => x.g)
+    .filter((g) => {
+      const key = keyOf(g.members[0]);
+      if ((perArea[key] || 0) >= maxDay(key)) return false;
+      perArea[key] = (perArea[key] || 0) + 1;
+      return true;
+    });
+
+  return groups.map((g) => {
     const members = g.members.slice().sort((a, b) => TITLE_PRIORITY.indexOf(a.perspective) - TITLE_PRIORITY.indexOf(b.perspective));
     return {
       id: 'f-' + shortId(g.area + members[0].link),
@@ -146,6 +156,13 @@ export function buildTopics(fetched, existing, cfg, today) {
       }))
     }; /* sub optional */
   });
+}
+
+/* Quellen abwechselnd mischen, damit keine einzelne Quelle das Tageslimit allein füllt. */
+export function interleave(lists) {
+  const out = [];
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i]);
+  return out;
 }
 
 export function merge({ manual, previous, fresh, today, archiveDays }) {
@@ -182,7 +199,7 @@ async function main() {
     .map((t) => ({ ...t, perspectives: (t.perspectives || []).map((p) => (p.p === 'Konservativ' ? { ...p, p: 'Rechts' } : p)) }));
   const today = berlinDate();
 
-  const fetched = [];
+  const perFeed = [];
   if (!offline) {
     for (const f of cfg.feeds) {
       if (f.enabled === false) continue;
@@ -197,14 +214,14 @@ async function main() {
           .slice(0, f.limit || 4)
           .map((i) => ({ ...i, area: f.area, sub: f.sub, kind: f.kind, bg: f.bg, maxAge: f.maxAgeDays, perspective: f.perspective, source: f.name }));
         console.log(`- ${f.id}: ${items.length} Einträge`);
-        fetched.push(...items);
+        perFeed.push(items);
       } catch (e) {
         console.log(`- ${f.id}: FEHLER ${e.message}${f.verify ? ' (URL ungeprüft)' : ''}`);
       }
     }
   }
 
-  const fresh = buildTopics(fetched, previous, cfg, today);
+  const fresh = buildTopics(interleave(perFeed), previous, cfg, today);
   const topics = merge({ manual, previous, fresh, today, archiveDays: cfg.archiveDays || 5 });
   const out = { generated: new Date().toISOString(), today, topics };
   await writeFile(path.join(ROOT, 'data/content.json'), JSON.stringify(out, null, 1) + '\n');

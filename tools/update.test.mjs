@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseFeed, plain, clip, isBlocked, cluster, buildTopics, merge, daysBetween } from './update.mjs';
+import { interleave, parseFeed, plain, clip, isBlocked, cluster, buildTopics, merge, daysBetween } from './update.mjs';
 
 const RSS = `<?xml version="1.0"?><rss><channel>
 <item><title><![CDATA[Haushaltssperre in Sachsen-Anhalt &amp; Folgen]]></title><link>https://example.org/a</link>
@@ -91,6 +91,22 @@ test('Platzhalter (seed) werden nie übernommen, Hintergrund: höchstens 1 pro T
   assert.equal(t[0].bg, 'essay');
   const out = merge({ manual: [{ id: 's', date: '2026-12-15', seed: true, perspectives: [] }], previous: [], fresh: t, today: '2026-12-15', archiveDays: 5 });
   assert.equal(out.length, 1);
+});
+test('Tageslimit zählt Themen und lässt andere Perspektiven durch', () => {
+  const mk = (n, persp, title) => ({ title, area: 'allgemein', perspective: persp, link: 'https://x.de/' + n, source: persp, summary: '' });
+  const c = { ...cfg, maxPerAreaPerDay: 2 };
+  const fetched = interleave([
+    [mk(1, 'Mitte', 'Haushaltssperre Sachsen-Anhalt Regierung'), mk(2, 'Mitte', 'Zweites Thema ganz anders'), mk(3, 'Mitte', 'Drittes Thema wieder anders')],
+    [mk(4, 'Links', 'Sachsen-Anhalt Haushaltssperre Kritik')],
+    [mk(5, 'Rechts', 'Etwas völlig Fremdes Wichtiges')]
+  ]);
+  const t = buildTopics(fetched, [], c, '2026-12-15');
+  assert.equal(t.length, 2);
+  assert.deepEqual(t[0].perspectives.map((p) => p.p).sort(), ['Links', 'Mitte']);
+  assert.ok(t[1].perspectives.some((p) => p.p === 'Rechts'));
+});
+test('interleave mischt abwechselnd', () => {
+  assert.deepEqual(interleave([['a1', 'a2'], ['b1'], ['c1', 'c2']]), ['a1', 'b1', 'c1', 'a2', 'c2']);
 });
 test('merge: 5 Tage Archiv, Handpflege gewinnt', () => {
   const mk = (id, date, title = id) => ({ id, date, title, perspectives: [] });

@@ -287,10 +287,12 @@
    "name": "NIUS",
    "perspective": "Rechts",
    "area": "allgemein",
-   "url": "https://www.nius.de/feed",
+   "url": "",
    "limit": 2,
    "free": true,
-   "verify": true
+   "verify": true,
+   "enabled": false,
+   "_hinweis": "https://www.nius.de/feed liefert 404. Richtige Feed-URL auf nius.de suchen (Fusszeile/RSS), eintragen, enabled auf true."
   }
  ],
  "maxPerAreaPerDay": 5,
