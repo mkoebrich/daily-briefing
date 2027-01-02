@@ -1,7 +1,586 @@
 {
- "generated": "2027-01-02T15:28:58.939Z",
+ "generated": "2027-01-02T15:32:43.484Z",
  "today": "2027-01-02",
  "topics": [
+  {
+   "id": "f-3b39f2ddb2",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Liveblog: ++ Trump spricht von \"Narco-Regime\" in Iran ++",
+   "also": [
+    "https://www.dw.com/de/europäische-union-eskalation-in-nahost-bedroht-den-weltfrieden/a-80335322?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/iran-reagiert-mit-vergeltungsschlaegen-unter-anderem-auf-saudi-arabien-102.html",
+    "https://www.zdfheute.de/politik/ausland/iran-usa-donald-trump-israel-luftangriffe-100.html",
+    "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+    "https://www.welt.de/politik/ausland/video6b3910685a25007e0a37528c/trump-ueber-angriff-auf-iran-entwaffnung-und-vernichtung-der-bedrohung-durch-dieses-frenetische-terroristische-regime.html",
+    "https://www.achgut.com/artikel/ukraine_2027_die_zeit_als_waffe",
+    "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/usa-iran-trump-plan/",
+    "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+    "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+    "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/trump-werden-bis-zum-vollstaendigen-sieg-weitermachen-100.html",
+    "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+    "https://www.nd-aktuell.de/artikel/1204894.kuba-trump-braucht-einen-erfolg.html",
+    "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+    "https://taz.de/Auf-die-finnische-Art/!6235972/",
+    "https://www.welt.de/politik/deutschland/article6b390b6a1ea98c6233cb6659/teures-tanken-heidi-reichinnek-kritisiert-spritpreisdeckel-und-fordert-uebergewinnsteuer-auf-kriegsgewinne.html",
+    "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+    "https://www.dw.com/de/luftverkehr-wegen-nahost-eskalation-stark-beeinträchtigt/a-80335571?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/mutter-aller-bomben-von-der-us-armee-im-iran-eingesetzt-100.html",
+    "https://www.zdfheute.de/politik/ausland/usa-israel-iran-angriffe-bombe-100.html",
+    "https://www.nd-aktuell.de/artikel/1204895.kuba-stimmen-aus-havanna.html",
+    "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+    "https://www.tichyseinblick.de/daili-es-sentials/25-jahre-euro-target-salden-bundesbank-sinn/",
+    "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+    "https://www.dw.com/de/russland-und-ukraine-nehmen-kampfhandlungen-wieder-auf/a-80334889?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/internationale-besorgnis-nach-eskalation-im-nahen-osten-eu-fordert-rueckkehr-zur-diplomatie-100.html",
+    "https://www.zdfheute.de/politik/ausland/iran-usa-israel-luftangriffe-100.html",
+    "https://www.nd-aktuell.de/artikel/1204896.geschichte-des-antizionismus-molly-crabapple-hier-wo-wir-leben-das-radikale-erbe-des-juedischen-bundes.html",
+    "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+    "https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-irgendwann-ist-die-geduld-am-ende-erklaert-trump-kommandeur-dementiert-tod-von-chamenei.html",
+    "https://www.achgut.com/artikel/die_maulheldin_am_samstag_2027_01_02_der_grosse_jahres_vorausblick",
+    "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+    "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+    "https://www.dw.com/de/d-you-deutschlands-nächster-digitalisierungsschritt/a-80335104?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/wirtschaftsweise-schnitzer-neuer-energiepreisschock-droht-100.html",
+    "https://www.zdfheute.de/politik/ausland/usa-iran-angriffe-tel-aviv-reportage-israel-nahost-100.html",
+    "https://www.tagesschau.de/video/video-1709692.html",
+    "https://taz.de/Kostendruck-in-der-Therapie/!6239139/",
+    "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+    "https://www.achgut.com/artikel/goering_eckardt_will_zu_euch_kommen",
+    "https://www.tichyseinblick.de/kolumnen/lichtblicke-kolumnen/offshore-windkraft-energiewende/",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+    "https://www.dw.com/de/bundeswehr-2027-diese-probleme-muss-die-truppe-lösen/a-80108703?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/sea-watch-mindestens-25-tote-migranten-im-mittelmeer-100.html",
+    "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
+    "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+    "https://www.welt.de/wirtschaft/article6b38fbbccbe659b12d7800be/spritpreise-erst-faellt-der-tankrabatt-jetzt-droht-der-iran-schock.html",
+    "https://www.achgut.com/artikel/sie_wollen_den_waehlern_drohen_herr_kanzler",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+    "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "https://www.deutschlandfunk.de/csu-landesgruppe-fordert-kopftuchverbot-an-deutschen-schulen-100.html",
+    "https://www.tagesschau.de/video/video-1709646.html",
+    "https://taz.de/Krieg-zwischen-den-USA-Iran-und-Israel/!6242693/",
+    "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+    "https://www.welt.de/politik/ausland/article6b38fb7e5a25007e0a375125/iran-krieg-wie-ein-verwundetes-tier-internationale-presse-kritisiert-trumps-erneuten-angriff.html",
+    "https://www.achgut.com/artikel/ausgestossene_der_woche_kein_handball_in_blau",
+    "https://www.tichyseinblick.de/kolumnen/herles-faellt-auf/der-maechtigen-ohnmacht/",
+    "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+    "https://www.dw.com/de/mord-an-neunjährigem-roma-mädchen-erschüttert-ungarn/a-80331199?maca=de-rss-de-all-1119-rdf",
+    "https://www.zdfheute.de/video/panorama-bruchlandung-flugzeug-florida-100.html",
+    "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+    "https://www.welt.de/kultur/article6b34c573a11b8fcd3184e992/raetselhafter-todesfall-kaspar-hauser-war-langweiliger-als-erhofft.html",
+    "https://www.tichyseinblick.de/kolumnen/aus-aller-welt/erneut-us-grossangriff-auf-den-iran-wird-alles-noch-teurer/",
+    "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+    "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+    "https://www.zdfheute.de/video/politik-usa-israel-iran-angriffe-video-100.html",
+    "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257",
+    "https://www.tagesschau.de/wirtschaft/verbraucher/iran-usa-israel-energiepreise-sorge-100.html",
+    "https://taz.de/Neue-private-Altersvorsorge/!6242349/",
+    "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+    "https://www.welt.de/politik/ausland/video6b38f9c8cbe659b12d7800a2/iran-krieg-jetzt-ist-es-von-minute-eins-gleich-schon-wieder-ein-regionaler-konflikt.html",
+    "https://www.achgut.com/artikel/die_neujahresansprache_2027_an_den_bundeskanzler",
+    "https://www.tichyseinblick.de/podcast/wecker-am-2-januar-2027/",
+    "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+    "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+    "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf",
+    "https://www.zdfheute.de/video/politik-iran-krieg-neue-angriffe-video-100.html",
+    "https://www.tagesschau.de/video/video-1709742.html",
+    "https://taz.de/Krieg-zwischen-USA-Iran-und-Israel/!6242686/",
+    "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+    "https://www.welt.de/politik/ausland/video6b38f95ea11b8fcd318529a0/angriff-auf-chamenei-die-bisherige-erfahrung-sagt-dass-sich-die-fuehrung-im-iran-relativ-reibungslos-erneuern-kann.html",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+    "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/ueberschwemmungen-und-schlammlawinen-im-us-bundesstaat-kalifornien-100.html",
+    "https://www.spektrum.de/video/jahresrueckblick-2026-projekte-einnahmen-ausgaben-wie-gehts-wei/2360787",
+    "https://www.tagesschau.de/video/video-1709738.html",
+    "https://taz.de/Krieg-zwischen-Iran-USA-und-Israel/!6242688/",
+    "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+    "https://www.achgut.com/artikel/die_achse_hymne_des_jahres_2027_da_da_da",
+    "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+    "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-rdf",
+    "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+    "https://www.zdfheute.de/video/panorama-nairobi-megacity-nacht-video-100.html",
+    "https://www.spektrum.de/kolumne/schlichting-girlanden-aus-schnee/2351600"
+   ],
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+     "text": "US-Präsident Trump hat die iranische Führung als \"fanatisch, krank und blutrünstig\" bezeichnet. Er sprach von einem \"Narco-Regime\". Experten warnen vor Folgen der Eskalation für den Ölpreis und die Wirtschaft.",
+     "published": "2027-01-02T15:05:17.000Z"
+    },
+    {
+     "p": "Fachlich",
+     "source": "Spektrum.de",
+     "url": "https://www.spektrum.de/news/aktuelles-am-himmel-januar-2027/2349570",
+     "text": "Im Januar sind helle Planeten und Deep-Sky-Objekte sind attraktive Ziele. Hinzu kommt einer der schönsten Meteorströme des Jahres.",
+     "published": "2027-01-01T11:00:00.000Z"
+    },
+    {
+     "p": "International",
+     "source": "NPR",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+     "text": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad.",
+     "published": "2027-01-02T15:07:59.000Z"
+    },
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Israel-und-USA-greifen-Iran-an/!6242681/",
+     "text": "USA und Israel bombardieren erneut Ziele im Iran. Teheran schlägt zurück und attackiert Golfstaaten. EU und Bundesregierung fordern Rückkehr zur Diplomatie. Iran meldet Tod von Ex-Außenminister. mehr...",
+     "published": "2027-01-02T05:35:00.000Z"
+    },
+    {
+     "p": "Rechts",
+     "source": "Welt",
+     "url": "https://www.welt.de/politik/ausland/video6b39111c5a25007e0a3752a5/rubio-ueber-angriff-auf-iran-kein-land-auf-der-welt-in-dem-es-einen-groesseren-unterschied-zwischen-menschen-und-regierung-gibt.html",
+     "text": "US-Außenminister Marco Rubio verteidigt Trumps Vorgehen gegen den Iran. Dabei unterscheidet er ausdrücklich zwischen dem iranischen Volk und dessen Führung: Die Menschen seien wunderbar, das Regime hingegen eine Gefahr für die Welt.",
+     "published": "2027-01-02T15:22:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-18ee398b31",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Bilanz nach einem Jahr Mamdani in New York",
+   "also": [
+    "https://www.spektrum.de/kolumne/psychische-gesundheit-die-risiken-von-selbstdiagnosen/2352676",
+    "https://www.tichyseinblick.de/daili-es-sentials/nuernberg-silverster-festnahmen/",
+    "https://www.welt.de/politik/deutschland/article6b3907d75a25007e0a375205/insa-trend-afd-verliert-in-umfrage-an-zustimmung-gruene-holen-gegenueber-spd-auf.html",
+    "https://www.dw.com/de/cdu-meldet-hackerangriff-auf-mitgliedernetz/a-80331726?maca=de-rss-de-all-1119-rdf",
+    "https://www.welt.de/sport/darts/article6b38e112cbe659b12d77fec8/darts-ist-mehr-als-genug-van-leuven-meldet-sich-von-psychiatrischer-station.html"
+   ],
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "ZDF heute",
+     "url": "https://www.zdfheute.de/video/mamdani-buergermeister-newyork-video-100.html",
+     "text": "Zohran Mamdani will das Leben in New York bezahlbarer machen. Kritiker zweifeln an der Finanzierbarkeit seiner Politik. Was ist die Bilanz nach einem Jahr als Bürgermeister?",
+     "published": "2026-12-30T15:59:30.000Z"
+    },
+    {
+     "p": "Fachlich",
+     "source": "Spektrum.de",
+     "url": "https://www.spektrum.de/news/warum-sie-ihre-ziele-auch-ohne-starke-willenskraft-erreichen/2296546",
+     "text": "Oft geben wir mangelnder Selbstkontrolle die Schuld an gescheiterten Vorsätzen – doch so einfach ist es nicht. Wie man mit mehr Leichtigkeit an seinen Zielen dranbleibt.",
+     "published": "2027-01-02T13:30:00.000Z"
+    },
+    {
+     "p": "International",
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237?maca=de-rss-de-all-1119-rdf",
+     "text": "Wahlen in Nigeria, Kenia und Südsudan, mehrere Gipfeltreffen in Äthiopien, ein historischer Afrika-Cup in Ostafrika - 2027 stehen wichtige Entscheidungen an. Der Kontinent präsentiert sich selbstbewusst.",
+     "published": "2027-01-01T20:40:00.000Z"
+    },
+    {
+     "p": "Links",
+     "source": "nd (neues deutschland)",
+     "url": "https://www.nd-aktuell.de/artikel/1204882.bundesverfassungsgericht-asylverfahren-im-flughafen-verfassungsbeschwerde-erfolgreich.html",
+     "text": "In beschleunigten Grenzverfahren wurden die Asylanträge von zwei genitalverstümmelten Frauen abgelehnt. Karlsruhe sieht ihre Grundrechte verletzt.",
+     "published": "2026-12-30T11:05:51.000Z"
+    },
+    {
+     "p": "Rechts",
+     "source": "Tichys Einblick",
+     "url": "https://www.tichyseinblick.de/daili-es-sentials/brandenburg-stromausfall-potsdam-blackout-vorsorge/",
+     "text": "Das neue Jahr war noch keinen Tag alt, als in Brandenburg für Zehntausende Menschen der Strom ausfiel. Erst zwei Wochen zuvor hatte die Bundesnetzagentur der Bundesregierung bescheinigt, dass selbst bei Erreichen ihrer energiepolitischen Ausbauziele ohne zusätzliche Erzeugungskapazitäten ab 2032 …",
+     "published": "2027-01-02T15:22:54.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-c3a9ce286b",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Bundespolitik - Dröge (Grüne) wirft Merz \"Gestümper\" im Kanzleramt vor",
+   "also": [
+    "https://www.tichyseinblick.de/wirtschaft/merz-china-protektionismus-statt-wettbewerb/",
+    "https://www.tichyseinblick.de/daili-es-sentials/mdr-wollte-neujahrsrede-von-ulrich-siegmund-einordnen/",
+    "https://taz.de/AfD-und-rechtsextreme-Identitaere/!6241901/"
+   ],
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Deutschlandfunk",
+     "url": "https://www.deutschlandfunk.de/droege-gruene-wirft-merz-gestuemper-im-kanzleramt-vor-102.html",
+     "text": "Die Fraktionsvorsitzende der Grünen, Dröge, hat Bundeskanzler Merz vorgeworfen, er agiere als Regierungschef dilettantisch.",
+     "published": "2027-01-02T15:21:39.000Z"
+    },
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/taz-Spendenaufrufe-nach-Sachsen-Anhalt/!6235954/",
+     "text": "Nach der Wahl Ulrich Siegmunds hat die taz ihre Le­se­r*in­nen aufgerufen, zu spenden. Das war richtig, kann aber künftig nicht die Norm sein. mehr...",
+     "published": "2027-01-02T14:33:00.000Z"
+    },
+    {
+     "p": "Rechts",
+     "source": "Achgut",
+     "url": "https://www.achgut.com/artikel/dienstwagen_tobias_und_sein_tourag",
+     "text": "(Gastautor) Meinrad Müller/ Nachdem BMW sein Leasingangebot zurückgezogen hat, fährt Sachsen-Anhalts Landtagspräsident Tobias Rausch jetzt VW Touareg. Ein Fahrzeug mit der nötigen Bodenfreiheit für die Untiefen der deutschen Politik.",
+     "published": "2027-01-02T13:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-e278d93b10",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "also": [
+    "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+   ],
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+     "text": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of …",
+     "published": "2027-01-01T15:49:49.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5017a89b33",
+   "date": "2027-01-02",
+   "area": "allgemein",
+   "kind": "topic",
+   "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+     "text": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+     "published": "2027-01-02T13:33:15.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-8768aa98e6",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "also": [
+    "https://www.theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger"
+   ],
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "text": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+     "published": "2027-01-01T12:00:59.000Z"
+    },
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/commentisfree/2027/jan/02/patriarchy-awards-2027-trump-fifa-democrats-republicans",
+     "text": "Obviously I’ve got to give Trump an award here. It would be disrespectful not to As you will have heard, the extremely distinguished, not-at-all dodgy, Fifa peace prize seems to have come to an untimely end .",
+     "published": "2027-01-02T14:00:50.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-82aa431ab6",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+     "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+     "published": "2027-01-02T07:59:46.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-617c312494",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Linux 7.4: Neues für KI, GPUs und eBPF Linux-Kernel 7.4 kommt mit HDMI 2.1 auf …",
+   "also": [
+    "https://social.heise.de/@heiseonline/117892255820752199",
+    "https://social.heise.de/@heiseonline/117887592656238705",
+    "https://social.heise.de/@heiseonline/117885115543497554",
+    "https://social.heise.de/@heiseonline/117881989344025681"
+   ],
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "heise online (Mastodon)",
+     "url": "https://social.heise.de/@heiseonline/117892424908145770",
+     "text": "Linux 7.4: Neues für KI, GPUs und eBPF Linux-Kernel 7.4 kommt mit HDMI 2.1 auf AMD-Grafikkarten, stellt sich für KI auf und schraubt an Scheduler und eBPF. https://www.",
+     "published": "2027-01-02T13:14:03.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-3562e63028",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Ausbeuterische Chef*innen hassen diese Tricks: Wenn sogenannte KI-Tools Angestellte …",
+   "also": [
+    "https://www.golem.de/news/game-jam-asmongold-lobt-100-000-us-dollar-fuer-bessere-spiele-als-concord-aus-2701-216870.html",
+    "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
+    "https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html"
+   ],
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "netzpolitik.org (Mastodon)",
+     "url": "https://chaos.social/@netzpolitik_feed/117874260182324761",
+     "text": "Ausbeuterische Chef*innen hassen diese Tricks: Wenn sogenannte KI-Tools Angestellte überwachen, triezen oder ersetzen sollen, dann können Menschen im Betriebsrat helfen. Beim # 40C3 stellt die Vorsitzende eines Betriebsrats die wichtigsten Werkzeuge vor.",
+     "published": "2026-12-30T08:14:32.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-db793143d3",
+   "date": "2027-01-02",
+   "area": "ai",
+   "kind": "topic",
+   "title": "Sicherheitsbeschr�nkungen f�r KI-Modelle: Google begrenzt Kryptoanalyse mit Gemini",
+   "also": [
+    "https://www.golem.de/news/google-gemini-diebstahl-von-ki-code-laesst-das-fbi-einschreiten-2701-216866.html"
+   ],
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "golem.de",
+     "url": "https://www.golem.de/news/sicherheitsbeschraenkungen-fuer-ki-modelle-google-begrenzt-kryptoanalyse-mit-gemini-2701-216872.html",
+     "text": "Neue Gemini-Filter sollen Angriffe auf Kryptografieverfahren stoppen, k�nnten aber auch legitime Forschung sperren. ( KI , Google )",
+     "published": "2027-01-02T12:50:02.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-a8cbfe3fee",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Bahn, Forschung, Gas: Der Strukturwandel in der Lausitz soll 2027 Fahrt aufnehmen",
+   "also": [
+    "https://www.rbb24.de/politik/beitrag/2027/01/berlin-hackerangriff-software-crowdstrike-senat-kritik-it-sicherheit.html"
+   ],
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/wirtschaft/beitrag/2027/01/brandenburg-lausitz-strukturwandel-bahn-forschung-gaskraftwerke-leag.html",
+     "text": "2020 hat der Bundestag den Kohleausstieg und Unterstützung für die betroffenen Reviere beschlossen. Die Ängste in der Lausitz waren damals groß. Sechs Jahre später zeichnet sich für die monostrukturierte Region eine Zukunft nach der Kohle ab.",
+     "published": "2027-01-02T13:30:34.000Z"
+    },
+    {
+     "p": "Rechts",
+     "source": "Welt",
+     "url": "https://www.welt.de/politik/deutschland/article6b38df7dd034db398dbab4fd/koalitionsverhandlungen-milliardenloecher-und-teure-wahlversprechen-linke-soll-berlins-finanzen-uebernehmen.html",
+     "text": "SPD und Grüne wollen der Linken offenbar die Verantwortung für den hoch verschuldeten Berliner Haushalt übertragen. Medienberichten zufolge soll die Entscheidung am Sonntag fallen. Auch die Vergabe weiterer Senatsposten zeichnet sich ab.",
+     "published": "2027-01-02T11:58:18.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-5f5ff54483",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Ausstellung über Dichterin Mascha Kaléko: Verborgen glüht der freie Weltblick",
+   "perspectives": [
+    {
+     "p": "Links",
+     "source": "taz",
+     "url": "https://taz.de/Ausstellung-ueber-Dichterin-Mascha-Kaleko/!6235976/",
+     "text": "Berlin muss geglänzt haben. Eine Ausstellung im Centrum Judaicum über die Dichterin Mascha Kaléko, die von den Nazis vertrieben wurde, kann traurig machen. mehr...",
+     "published": "2027-01-02T08:27:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-db9ea084f0",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Berlin-Lichterfelde: Schulgebäude durch Pyrotechnik beschädigt",
+   "also": [
+    "https://www.rbb24.de/wirtschaft/beitrag/2026/10/ab-januar-keine-berliner-taxis-ber.html",
+    "https://www.rbb24.de/panorama/beitrag/2027/01/berlin-baustellen-ringbahnbruecke-westbahnbruecke-stadtbahn.html"
+   ],
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/berlin-lichterfelde-mercator-grundschule-pyrotechnik-silvester-sprengung.html",
+     "text": "In der Silvesternacht dringen Unbekannte in ein Schulgebäude in Berlin-Lichterfelde ein und zünden dort Pyrotechnik. Die Fensterfront eines Klassenraums wird weggesprengt.",
+     "published": "2027-01-02T15:03:57.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-ec9c7f5da1",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "Krieg im Nahen Osten: Flüge am BER in den Nahen Osten teilweise gestrichen",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/flughafen-ber-fluege-naher-osten-krieg-.html",
+     "text": "Der Angriff der USA und Israels auf den Iran hat auch Konsequenzen für den Flugverkehr in der Region: Flüge in den Nahen Osten wurden gestrichen.",
+     "published": "2027-01-02T14:58:40.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-cd86dcd105",
+   "date": "2027-01-02",
+   "area": "berlin",
+   "kind": "topic",
+   "title": "BSR verzeichnet deutlich mehr Silvestermüll als im Vorjahr",
+   "perspectives": [
+    {
+     "p": "Mitte",
+     "source": "rbb24",
+     "url": "https://www.rbb24.de/panorama/beitrag/2027/01/berlin-silvester-muell-880-kubikmeter-bsr-stadtreinigung.html",
+     "text": "Im Vergleich zu den Vorjahren und besonders zum letzten Jahr haben die BSR weitaus mehr abgebrannte Raketen, Böller und anderen Silvestermüll eingesammelt. Am Samstag geht die Reinigung der Straßen weiter.",
+     "published": "2027-01-02T14:37:55.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bc0e7b71cb",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Pitchfork",
+     "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+     "text": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online",
+     "published": "2027-01-02T02:21:22.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-b5aa640b3b",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "title": "Lyricist Bernie Taupin: ‘After surviving my youth, nothing scares me about ageing’",
+   "perspectives": [
+    {
+     "p": "International",
+     "source": "Guardian",
+     "url": "https://www.theguardian.com/lifeandstyle/2027/jan/02/bernie-taupin-lyricist-elton-john-collaborator-album-sea-has-no-mercy",
+     "text": "The Elton John collaborator on being saved from drowning, X-ray vision, and splitting his pants in front of Princess Margaret Born in Lincolnshire, Bernie Taupin, 76, began collaborating with Elton John in 1967.",
+     "published": "2027-01-02T10:00:45.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-2728cb605d",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "sub": "Jazz",
+   "title": "House of Jazz Berlin",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Jazzthing",
+     "url": "https://www.jazzthing.de/feature/house-of-jazz-berlin-aus-der-traum-vom-eigenen-haus/",
+     "text": "Mit dem House of Jazz in Berlin – Zentrum für Jazz und improvisierte Musik sollte der Jazz in Deutschland eine stärkere institutionelle Verankerung erfahren. Das Scheitern des Projekts wirft auch für die Jazzstadt Köln grundsätzliche kulturpolitische Fragen auf.",
+     "published": "2027-01-02T12:09:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-1e18a372b7",
+   "date": "2027-01-02",
+   "area": "musik",
+   "kind": "topic",
+   "sub": "Jazz",
+   "title": "Kalnein / Herbert / Krizanic – Probably Possible",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Jazzthing",
+     "url": "https://www.jazzthing.de/review/kalnein-herbert-krizanic-probably-possible/",
+     "text": "Es war einmal ein Schlagzeugstudent, der seinen Professor zum gemeinsamen freien Improvisieren einlud … So ist diese Grazer Formation entstanden, die sich selbst auch Polycrisis nennt. Der Grazer Professor ist natürlich Heinrich von Kalnein (Saxofone, Flöte).",
+     "published": "2026-12-31T06:59:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-7bd309d819",
+   "date": "2027-01-02",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Herrscher über das Bolschoi-Ballett",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Deutschlandfunk Kultur",
+     "url": "https://www.deutschlandfunk.de/02-01-1927-ballett-ikone-juri-nikolajewitsch-grigorowitsch-geboren-100.html",
+     "text": "Juri Grigorowitsch prägte drei Jahrzehnte lang als Direktor des Bolschoi-Balletts die Tanzkunst des Ostblocks. Mit seiner Monumental-Choreografie \"Spartakus\" schuf er eine Ikone des russischen Balletts. Vor 100 Jahren wurde Grigorowitsch geboren. Strecker, Nicole",
+     "published": "2027-01-02T07:44:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-bddcba14db",
+   "date": "2027-01-02",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Wohin im Januar?",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Monopol",
+     "url": "https://www.monopol-magazin.de/wohin-im-januar-1",
+     "text": "Wohin im Januar? Redaktion2 Sat, 01/02/2027 - 11:21",
+     "published": "2027-01-02T10:21:19.000Z"
+    }
+   ]
+  },
+  {
+   "id": "f-90ceebf095",
+   "date": "2027-01-02",
+   "area": "kultur",
+   "kind": "topic",
+   "title": "Der Weltbürger: Zum 200. Todestag von Ludwig van Beethoven",
+   "perspectives": [
+    {
+     "p": "Fachlich",
+     "source": "Deutschlandfunk Kultur",
+     "url": "https://www.deutschlandfunk.de/energisch-und-innig-zum-200-todestag-von-ludwig-van-beethoven-100.html",
+     "text": "Beethoven war einer der ersten großen Megastars der Musikgeschichte. Wer ist dieser Komponist, der so viele Werke hinterlassen hat? Museumsmacher, Experten und Interpreten wie Igor Levit und Fabian Müller rücken ein teilweise falsches Bild zurecht. Köhler, Michael",
+     "published": "2027-01-01T06:05:00.000Z"
+    }
+   ]
+  },
   {
    "id": "f-9d7a5b1ab8",
    "date": "2027-01-01",
