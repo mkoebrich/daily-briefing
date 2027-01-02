@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { interleave, parseFeed, plain, clip, isBlocked, cluster, buildTopics, merge, daysBetween } from './update.mjs';
+import { coverage, interleave, parseFeed, plain, clip, isBlocked, cluster, buildTopics, merge, daysBetween } from './update.mjs';
 
 const RSS = `<?xml version="1.0"?><rss><channel>
 <item><title><![CDATA[Haushaltssperre in Sachsen-Anhalt &amp; Folgen]]></title><link>https://example.org/a</link>
@@ -104,6 +104,24 @@ test('Tageslimit zählt Themen und lässt andere Perspektiven durch', () => {
   assert.equal(t.length, 2);
   assert.deepEqual(t[0].perspectives.map((p) => p.p).sort(), ['Links', 'Mitte']);
   assert.ok(t[1].perspectives.some((p) => p.p === 'Rechts'));
+});
+test('Auswahl bevorzugt Themen, die fehlende Perspektiven abdecken', () => {
+  const mk = (n, persp, title) => ({ title, area: 'allgemein', perspective: persp, link: 'https://x.de/' + n, source: persp, summary: '' });
+  const c = { ...cfg, maxPerAreaPerDay: 2 };
+  const fetched = [
+    mk(1, 'Mitte', 'Alpha Bravo Charlie Delta'), mk(2, 'Mitte', 'Echo Foxtrot Golf Hotel'),
+    mk(3, 'Rechts', 'Indigo Juliett Kilo Lima')
+  ];
+  const t = buildTopics(fetched, [], c, '2026-12-15');
+  assert.deepEqual(t.flatMap((x) => x.perspectives.map((p) => p.p)).sort(), ['Mitte', 'Rechts']);
+});
+test('coverage zählt Perspektiven je Bereich', () => {
+  const t = [{ date: 'd', area: 'ai', kind: 'topic', perspectives: [{ p: 'Mitte' }, { p: 'Konservativ' }] }, { date: 'd', area: 'ai', kind: 'topic', perspectives: [{ p: 'Mitte' }] }];
+  const c = coverage(t, 'd');
+  assert.equal(c.rows.ai.n, 2);
+  assert.equal(c.rows.ai.p.Mitte, 2);
+  assert.equal(c.rows.ai.p.Rechts, 1);
+  assert.equal(c.avg, 1.5);
 });
 test('interleave mischt abwechselnd', () => {
   assert.deepEqual(interleave([['a1', 'a2'], ['b1'], ['c1', 'c2']]), ['a1', 'b1', 'c1', 'a2', 'c2']);

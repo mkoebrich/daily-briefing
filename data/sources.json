@@ -1,5 +1,5 @@
 {
- "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel. Perspektiven: Links, Mitte, Rechts, Fachlich, International. blockedUrlRegex: Paywall-Muster (Welt plus). maxAgeDays pro Feed erlaubt selten erscheinende Podcasts. Tichys Einblick und NIUS sind von dir ausdruecklich freigegeben (Perspektive Rechts). Junge Freiheit bleibt gesperrt.",
+ "_hinweis": "Nur frei abrufbare Feeds. include = optionaler Regex auf Titel/Text, damit ein Sammelfeed auf einen Bereich zugeschnitten wird. Ein Perspektiv-Tab entsteht nur, wenn hier oder in manual.json eine echte Quelle dafuer steht. URLs mit verify:true sind ungeprueft. maxPerAreaPerDay begrenzt Feed-Themen pro Bereich und Tag. exclude = Regex auf den Titel. Perspektiven: Links, Mitte, Rechts, Fachlich, International. blockedUrlRegex: Paywall-Muster (Welt plus). maxAgeDays pro Feed erlaubt selten erscheinende Podcasts. Tichys Einblick und NIUS sind von dir ausdruecklich freigegeben (Perspektive Rechts). Junge Freiheit bleibt gesperrt. Neue Feeds (Bündel International, Mitte/Links, Fachlich) sind ungeprüft (verify:true). Die Auswahl pro Bereich bevorzugt Themen, die noch fehlende Perspektiven abdecken.",
  "archiveDays": 5,
  "maxItemAgeDays": 3,
  "maxNewPerArea": 6,
@@ -293,6 +293,192 @@
    "verify": true,
    "enabled": false,
    "_hinweis": "https://www.nius.de/feed liefert 404. Richtige Feed-URL auf nius.de suchen (Fusszeile/RSS), eintragen, enabled auf true."
+  },
+  {
+   "id": "bbc",
+   "name": "BBC News",
+   "perspective": "International",
+   "area": "allgemein",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "perspective": "International",
+   "area": "allgemein",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "npr",
+   "name": "NPR",
+   "perspective": "International",
+   "area": "allgemein",
+   "url": "https://feeds.npr.org/1001/rss.xml",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "dw",
+   "name": "Deutsche Welle",
+   "perspective": "International",
+   "area": "allgemein",
+   "url": "https://rss.dw.com/rdf/rss-de-all",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "deutschlandfunk",
+   "name": "Deutschlandfunk",
+   "perspective": "Mitte",
+   "area": "allgemein",
+   "url": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "zdf",
+   "name": "ZDF heute",
+   "perspective": "Mitte",
+   "area": "allgemein",
+   "url": "https://www.zdf.de/rss/zdf/nachrichten",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "nd",
+   "name": "nd (neues deutschland)",
+   "perspective": "Links",
+   "area": "allgemein",
+   "url": "https://www.nd-aktuell.de/rss.php",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "dlf-kultur",
+   "name": "Deutschlandfunk Kultur",
+   "perspective": "Fachlich",
+   "area": "kultur",
+   "url": "https://www.deutschlandfunkkultur.de/kultur-100.rss",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "monopol",
+   "name": "Monopol",
+   "perspective": "Fachlich",
+   "area": "kultur",
+   "url": "https://www.monopol-magazin.de/rss.xml",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "laut",
+   "name": "laut.de",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "https://www.laut.de/rss/news.xml",
+   "limit": 3,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "visions",
+   "name": "Visions",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "https://www.visions.de/rss",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "sub": "Alternative"
+  },
+  {
+   "id": "ox",
+   "name": "Ox-Fanzine",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "https://www.ox-fanzine.de/rss.xml",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "sub": "Punk"
+  },
+  {
+   "id": "juice",
+   "name": "Juice",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "https://juice.de/feed/",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "sub": "Hip-Hop"
+  },
+  {
+   "id": "jazzthing",
+   "name": "Jazzthing",
+   "perspective": "Fachlich",
+   "area": "musik",
+   "url": "https://www.jazzthing.de/feed/",
+   "limit": 2,
+   "free": true,
+   "verify": true,
+   "sub": "Jazz"
+  },
+  {
+   "id": "golem",
+   "name": "golem.de",
+   "perspective": "Fachlich",
+   "area": "ai",
+   "url": "https://rss.golem.de/rss.php?feed=RSS2.0",
+   "limit": 3,
+   "free": true,
+   "verify": true,
+   "include": "\\b(KI|Künstliche Intelligenz|AI|OpenAI|LLM|Chatbot|ChatGPT|Sprachmodell\\w*)\\b"
+  },
+  {
+   "id": "arstechnica",
+   "name": "Ars Technica",
+   "perspective": "Fachlich",
+   "area": "ai",
+   "url": "https://feeds.arstechnica.com/arstechnica/index",
+   "limit": 3,
+   "free": true,
+   "verify": true,
+   "include": "\\b(KI|Künstliche Intelligenz|AI|OpenAI|LLM|Chatbot|ChatGPT|Sprachmodell\\w*)\\b"
+  },
+  {
+   "id": "spektrum",
+   "name": "Spektrum.de",
+   "perspective": "Fachlich",
+   "area": "allgemein",
+   "url": "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406",
+   "limit": 2,
+   "free": true,
+   "verify": true
+  },
+  {
+   "id": "smc",
+   "name": "Science Media Center",
+   "perspective": "Fachlich",
+   "area": "allgemein",
+   "url": "https://www.sciencemediacenter.de/feed/",
+   "limit": 2,
+   "free": true,
+   "verify": true
   }
  ],
  "maxPerAreaPerDay": 5,

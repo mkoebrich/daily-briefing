@@ -129,17 +129,28 @@ export function buildTopics(fetched, existing, cfg, today) {
     fresh.push(it);
   }
 
-  /* Themen mit mehreren Perspektiven zuerst, dann die Reihenfolge der (abwechselnden) Quellen. */
-  const groups = cluster(fresh)
-    .map((g, i) => ({ g, i }))
-    .sort((a, b) => b.g.members.length - a.g.members.length || a.i - b.i)
-    .map((x) => x.g)
-    .filter((g) => {
-      const key = keyOf(g.members[0]);
-      if ((perArea[key] || 0) >= maxDay(key)) return false;
+  /* Auswahl pro Bereich: zuerst Themen, die im Bereich noch fehlende Perspektiven abdecken (weniger ausgegraute Tabs),
+     dann Themen mit mehr Perspektiven, dann die Reihenfolge der (abwechselnden) Quellen. */
+  const covered = {};
+  for (const t of existing) {
+    if (t.date !== today || !String(t.id).startsWith('f-')) continue;
+    const s = (covered[keyOf(t)] ??= new Set());
+    (t.perspectives || []).forEach((p) => s.add(p.p));
+  }
+  const byKey = {};
+  cluster(fresh).forEach((g, i) => (byKey[keyOf(g.members[0])] ??= []).push({ g, i }));
+  const groups = [];
+  for (const [key, cands] of Object.entries(byKey)) {
+    const cov = (covered[key] ??= new Set());
+    while (cands.length && (perArea[key] || 0) < maxDay(key)) {
+      const score = (c) => new Set(c.g.members.map((m) => m.perspective).filter((p) => !cov.has(p))).size;
+      cands.sort((a, b) => score(b) - score(a) || b.g.members.length - a.g.members.length || a.i - b.i);
+      const best = cands.shift();
+      best.g.members.forEach((m) => cov.add(m.perspective));
       perArea[key] = (perArea[key] || 0) + 1;
-      return true;
-    });
+      groups.push(best.g);
+    }
+  }
 
   return groups.map((g) => {
     const members = g.members.slice().sort((a, b) => TITLE_PRIORITY.indexOf(a.perspective) - TITLE_PRIORITY.indexOf(b.perspective));
@@ -163,6 +174,22 @@ export function interleave(lists) {
   const out = [];
   for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) out.push(l[i]);
   return out;
+}
+
+/* Abdeckung: wie viele Themen haben einen Beitrag je Perspektive (für das Log). */
+export function coverage(topics, today) {
+  const P = ['Links', 'Mitte', 'Rechts', 'Fachlich', 'International'];
+  const rows = {};
+  let cards = 0, filled = 0;
+  for (const t of topics) {
+    if (t.date !== today || t.kind === 'background') continue;
+    const r = (rows[t.area] ??= { n: 0, p: Object.fromEntries(P.map((x) => [x, 0])) });
+    r.n++;
+    const have = new Set((t.perspectives || []).map((p) => (p.p === 'Konservativ' ? 'Rechts' : p.p)));
+    have.forEach((x) => { if (x in r.p) r.p[x]++; });
+    cards++; filled += have.size;
+  }
+  return { rows, avg: cards ? filled / cards : 0, cards };
 }
 
 export function merge({ manual, previous, fresh, today, archiveDays }) {
@@ -226,6 +253,11 @@ async function main() {
   const out = { generated: new Date().toISOString(), today, topics };
   await writeFile(path.join(ROOT, 'data/content.json'), JSON.stringify(out, null, 1) + '\n');
   console.log(`content.json: ${topics.length} Themen (${fresh.length} neu aus Feeds)`);
+  const cov = coverage(topics, today);
+  console.log(`Abdeckung heute (Themen je Bereich, davon mit Beitrag je Perspektive); Ø belegte Tabs pro Karte: ${cov.avg.toFixed(1)} von 5`);
+  for (const [area, r] of Object.entries(cov.rows)) {
+    console.log(`  ${area.padEnd(10)} ${String(r.n).padStart(2)} Themen | ` + Object.entries(r.p).map(([k, v]) => `${k} ${v}`).join(' | '));
+  }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
