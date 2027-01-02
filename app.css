@@ -112,3 +112,5 @@ button.ghost{font-size:13px;padding:0 12px;min-height:44px;border-radius:10px;bo
 .choice button{font-size:13px;padding:0 12px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
 .pref-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;padding:4px 0}
 .pref-row button{font-size:13px;padding:0 12px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+
+.tabs button:disabled{opacity:.35;cursor:default}

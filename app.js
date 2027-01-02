@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var APP_VERSION = '1.3.0';
+  var APP_VERSION = '1.4.0';
   var BUDGET_MS = 30 * 60 * 1000;
   var STATE_KEY = 'briefing.state.v1';
   var CONTENT_KEY = 'briefing.content.v1';
@@ -239,25 +239,30 @@
       link.href = p.url;
     }
 
-    if (persp.length > 1) {
-      var tabs = el('div', 'tabs');
-      tabs.setAttribute('role', 'tablist');
-      persp.forEach(function (p, i) {
-        var b = el('button', null, p.p);
-        b.type = 'button';
-        b.setAttribute('role', 'tab');
-        b.setAttribute('aria-selected', i === startIdx ? 'true' : 'false');
+    /* Alle Perspektiven sind immer sichtbar. Ohne echten Beitrag ist der Tab ausgegraut und nicht wählbar. */
+    var tabs = el('div', 'tabs');
+    tabs.setAttribute('role', 'tablist');
+    PERSPECTIVES.forEach(function (name) {
+      var p = persp.filter(function (x) { return x.p === name; })[0];
+      var b = el('button', null, name);
+      b.type = 'button';
+      b.setAttribute('role', 'tab');
+      if (!p) {
+        b.disabled = true;
+        b.setAttribute('aria-disabled', 'true');
+        b.setAttribute('aria-selected', 'false');
+        b.title = 'Keine Quelle für diese Perspektive';
+      } else {
+        b.setAttribute('aria-selected', p === cur ? 'true' : 'false');
         b.addEventListener('click', function () {
           Array.prototype.forEach.call(tabs.children, function (x) { x.setAttribute('aria-selected', 'false'); });
           b.setAttribute('aria-selected', 'true');
           show(p);
         });
-        tabs.appendChild(b);
-      });
-      card.appendChild(tabs);
-    } else {
-      card.appendChild(el('div', 'src', 'Quelle: ' + persp[0].source + ' · ' + persp[0].p));
-    }
+      }
+      tabs.appendChild(b);
+    });
+    card.appendChild(tabs);
     show(cur);
     card.appendChild(panel);
 
